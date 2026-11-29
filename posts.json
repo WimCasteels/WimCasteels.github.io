@@ -1,5 +1,47 @@
 [
  {
+  "date": "2026-11-29 10:28",
+  "text": "Datacenters groeien met twee derde, toch staat bijna niets leeg\n\nHet nieuwste kwartaalrapport van datacenterHawk toont hoe snel de vraag naar rekenkracht stijgt. De wereldwijde colocatiecapaciteit groeide in een jaar met bijna twee derde, tot 77,6 GW.\n\nToch daalde de leegstand van 3,5% naar 1,8%. Nieuwe capaciteit wordt verhuurd zodra ze klaar is. In Noord-Amerika staat nog 0,87% leeg.\n\nIn het derde kwartaal werd 18 GW verhuurd, een record. Elke regio heeft nu al meer verhuurd dan in heel 2025.\n\nEén contract springt eruit: OpenAI huurt 8 GW op een voormalige uraniumverrijkingssite in Ohio. Dat is meer dan de helft van het Noord-Amerikaanse kwartaalcijfer. Op het terrein komen 9,2 GW aan nieuwe gascentrales.\n\nVoor 2027 staat er wereldwijd nog meer dan 26 GW op de planning.\n\nPS: Elke week ontleed ik zulke ontwikkelingen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIinfrastructuur #AI #datacenters #rekenkracht #energie #OpenAI",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7532737211134443520/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-11-29 10:25",
+  "text": "Een datacenter, een rivier en een hittezomer\n\nGoogle heeft de werken aan zijn datacenter in Farciennes, de armste gemeente van Wallonië, stilgelegd. Kathleen Heylen schrijft voor VRT NWS dat het Waals Gewest ingreep nadat Greenpeace dronebeelden van lopende bouwwerken publiceerde.\n\nDe kern van het conflict is water. Google wilde overschakelen van luchtkoeling naar koeling met water uit de Samber.\n\nDie plannen vielen samen met de heetste zomer ooit gemeten in België, met drie hittegolven. In juli viel in Ukkel amper 10,6 mm regen, tegenover normaal 76,9 mm.\n\nOmwonenden vreesden voor hun watervoorziening en stapten naar de rechter. Minister François Desquesnes trok de vergunning in: door de klimaatverandering valt niet te garanderen dat de rivier genoeg water levert.\n\nGoogle ging in beroep bij de Raad van State en stelt dat de recente werken wel vergund waren.\nBij de aankondiging in 2024 luidde het plan nog: geen waterkoeling, wel restwarmte voor een lokaal warmtenet. Googles datacenter in Saint-Ghislain gebruikt jaarlijks een miljoen kubieke meter water voor de koeling.\n\nPS: Zulke verhalen over wat AI fysiek nodig heeft, ontleed ik elke week in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIinfrastructuur #Google #datacenters #water #klimaat #Wallonië",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7532736532219244545/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-11-29 10:21",
+  "text": "21 miljoen chatgeschiedenissen gaan onder de hamer\n\nCharacter.ai, het platform waar gebruikers chatten met zelfgemaakte personages, vroeg in oktober het faillissement aan. Volgens TechCrunch wil het bedrijf nu de chatgeschiedenissen van meer dan 21 miljoen Amerikaanse accounts veilen, waarvan 2,1 miljoen van minderjarigen.\n\nEerder beloofde Character.ai zijn gebruikers nochtans dat hun gegevens niet verkocht zouden worden.\n\n42 Amerikaanse procureurs-generaal willen de verkoop tegenhouden. Een koper hoeft het privacybeleid niet na te leven en mag de data zonder melding doorverkopen.\n\nDe enige bekende bieder is een anonieme vennootschap die pas op 13 november werd opgericht. Wat die met de gesprekken wil doen, is niet bekend.\n\nWie een chatbot vertrouwelijke dingen toevertrouwt, levert data aan een bedrijf. En die data kan van eigenaar wisselen.\n\nDe veiling staat gepland op 1 december.\n\nPS: Elke week leg ik zulke AI-verhalen bloot in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #privacy #chatbots #CharacterAI #data",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7532735490308030464/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-11-29 10:17",
+  "text": "Een oorlogsdagboek van 1940, getranscribeerd in een halfuur\n\nKristof Clerix vond na de dood van zijn opa diens potloodschriftje uit 1940, toen hij als achttienjarige naar Zuid-Frankrijk trok. In Knack beschrijft hij hoe Claude Code de onleesbare tekst in minder dan een halfuur omzette naar een transcript, een samenvatting en zelfs een landkaart.\n\nAnderhalf jaar eerder leverde Transkribus voor hetzelfde dagboek nog onbruikbare tekst op.\n\nClerix controleerde het transcript daarna woord voor woord, een werk van dagen. Ongeveer één woord op tien bleek fout.\n\nHistoricus Pieter Serrien noemt AI een enorm hulpmiddel, op voorwaarde dat je er kritisch mee omgaat. Koen Aerts (UGent) vreest dat mensen de output blind gaan vertrouwen.\n\nEen vlotte, overtuigende tekst zegt niets over de juistheid. Wie de controle overslaat, bewaart een familiebron waarin elk tiende woord kan afwijken van wat opa schreef.\n\nPS: Zulke verhalen ontleed ik elke week in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIethiek #AI #ClaudeCode #AIgeletterdheid #geschiedenis #erfgoed",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7532734595939631104/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-11-28 18:29",
+  "text": "Het Duitse BSI waarschuwt voor een lawine aan aanvallen\n\nHet BSI (Bundesamt für Sicherheit in der Informationstechnik) is het federale cyberveiligheidsagentschap van Duitsland, vergelijkbaar met ons Centrum voor Cybersecurity België. Deze week publiceerde het een opvallende waarschuwing.\n\nSoftware zoals Artex, CAIRN en PentAGI stuurt AI-agents aan die cyberaanvallen grotendeels automatiseren. Het BSI onderzocht deze 'Agentic Offensive Frameworks' en bevestigt dat ze werken.\n\nEen duur frontier-model is daarvoor niet nodig. Vrij beschikbare open-weight modellen volstaan om doelwitten grotendeels zelfstandig aan te vallen.\n\nDe frameworks zetten pentestingtools in om kwetsbaarheden op te sporen en te misbruiken. Levert een poging een foutmelding op, dan schakelt de software automatisch over naar een andere bekende techniek, aan machinesnelheid.\n\nLagere kosten betekenen meer aanvallers. BSI-voorzitter Claudia Plattner houdt rekening met \"een lawine aan nieuwe cyberaanvallen\".\n\nOrganisaties die nog aan de basis werken, raadt het BSI een noodprogramma aan: eerst de eenvoudigste aanvalswegen afsluiten en de reactie op incidenten inoefenen.\n\nPS: Meer van dit soort ontwikkelingen ontleed ik wekelijks in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #cybersecurity #agenticAI #openweights #BSI",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7532495864011972608/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-11-28 18:26",
+  "text": "Werkende code, maar wie begrijpt ze nog?\n\nDe inschrijvingen voor IT-opleidingen aan Vlaamse hogescholen dalen dit academiejaar met 10 tot 60 procent. Jongeren vrezen dat AI hun toekomstige job overneemt.\n\nMaarten Anckaert van icapps schrijft in een opiniestuk in Trends dat ze deels gelijk hebben. Het uitvoerende werk waarmee IT-bachelors vroeger startten, verdwijnt.\n\nBij zijn stagiairs ziet hij nog iets anders. Ze leveren werkende code af, maar het is moeilijk in te schatten of ze ook begrijpen wat ze afleveren.\n\nEen taalmodel voorspelt het meest waarschijnlijke antwoord. Meestal klopt dat, soms niet. Een goede IT'er herkent het verschil.\n\nDaarom blijft een IT-opleiding zinvol, al verschuift de focus. Een functionele analyse maken of een probleem analytisch ontleden kwam vroeger pas na enkele jaren. Nu verwachten bedrijven dat al bij de eerste job.\n\nPS: Zulke verschuivingen in onderwijs en werk ontleed ik elke week in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#Onderwijs #AI #ITonderwijs #AIgeletterdheid #generatieveAI #stages",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7532495126456373249/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
   "date": "2026-11-28 09:00",
   "text": "Editie 54 staat online!\n\nDeze week gaat het over controle, en over hoe snel we die kwijtraken:\n➜ AI bewijst de Riemann-hypothese, maar nog geen mens begrijpt het bewijs volledig\n➜ Signal moet zich verdedigen tegen AI-assistenten die je scherm uitlezen\n➜ Google bouwt in Wallonië verder aan een datacenter, terwijl de vergunning is ingetrokken\n➜ Een Nederlands hackerscollectief wordt gehackt met AI-agents en maakt alles openbaar\n➜ Werk je in IT? Vul de IT & AI barometer van AP Hogeschool in\n\nZoals altijd met een kritische, wetenschappelijke blik op wat achter het masker zit.\n\n#AI #HetMaskerVanAI #Privacy #Datacenters #Cybersecurity",
   "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532180200973934592/",
