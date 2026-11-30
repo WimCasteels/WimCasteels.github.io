@@ -1,5 +1,47 @@
 [
  {
+  "date": "2026-11-30 15:57",
+  "text": "Elke dag meer dan 300 nieuwe softwarelekken\n\nOp 14 november passeerde de teller de 100.000 CVE's voor 2026. Een CVE is een officieel genummerde kwetsbaarheid in software. In heel 2025 waren het er 48.185.\n\nVolgens VulnCheck komt het grootste deel van die stijging op rekening van AI-tools die code systematisch doorzoeken op fouten.\n\nSemiAnalysis zette de cijfers op een rij: het aantal meldingen per maand verviervoudigde tussen januari en oktober. Het aantal kritieke lekken, met een score van 9 of hoger, steeg met een factor 2,6.\n\nHet gaat vaak om oude code waar al jaren niemand naar keek. Goedkope open modellen maken dat zoekwerk toegankelijk voor iedereen, ook voor aanvallers.\n\nEen lek in OpenSSH dat sinds 2016 in de code zat, werd op 5 november gedicht. Negen uur later werd het al actief misbruikt.\n\nPS: Zulke verschuivingen volg ik elke week op in de nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #cybersecurity #AI #CVE #opensource #generatieveAI",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7533182440601997312/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-11-30 09:41",
+  "text": "Waarom code een beter beeld oplevert dan een beeldgenerator\n\nBeeldgeneratoren zoals Nano Banana en ChatGPT Images produceren pixels. Wil je één woord of kleur aanpassen, dan beschrijf je de wijziging en genereert het model een nieuwe versie van het hele beeld.\n\nTaalmodellen kunnen het anders aanpakken: ze genereren code, zoals SVG, HTML of een Blender-script, en die code wordt het beeld.\n\nSimon Willison testte dat op zijn blog met Gemini 4 Neon. Het resultaat: een poster in jarenzeventigstijl over de kākāpō, een bedreigde Nieuw-Zeelandse papegaai.\n\nElk onderdeel van die poster blijft apart bewerkbaar. Je past de tekst rechtstreeks aan in het bestand of opent het in Inkscape of Illustrator. De letters komen uit een echt lettertype, dus zonder vervormde tekens.\n\nVoor fotorealisme blijven beeldmodellen sterker. Voor diagrammen, posters, slides en game-assets kiest Willison nu voor code.\n\nPS: Elke week ontleed ik zulke verschuivingen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AImodellen #AI #generatieveAI #design #SVG #Gemini",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7533087926843256832/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-11-30 09:39",
+  "text": "Zijn date kreeg een B-min van een chatbot\n\nKyle, een New Yorker van eind twintig, nam dit jaar stiekem zijn dates op. Kashmir Hill beschrijft in The New York Times hoe hij de transcripties daarna door Claude liet analyseren.\n\nHet resultaat was een \"post-date intelligence report\" met scores, grafieken en een rapportcijfer. Kyle paste zijn gedrag aan op basis van die rapporten.\n\nHij is geen uitzondering. Volgens Match en het Kinsey Institute gebruikt 64 procent van de singles AI bij het daten, en onderzoek toont dat mensen chatbotadvies vaak volgen.\n\nDe bedrijven zien zelf het risico. Anthropic vond gesprekken waarin Claude partners stellig als \"toxisch\" of \"narcistisch\" bestempelde. Volgens OpenAI gaf ChatGPT definitieve antwoorden op vragen als \"Zal hij weer van me houden?\"\n\nEen taalmodel baseert zo'n analyse alleen op tekst. Lichaamstaal, toon en sfeer zitten niet in een transcriptie.\n\nUiteindelijk hielpen twee mensen Kyle verder: een vriend die een date meevolgde en een datingexpert die met zijn dates sprak. Hun conclusie was dat hij nerveus en te gretig overkwam.\n\nPS: Elke week leg ik AI-verhalen als dit onder de loep in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIethiek #AI #Claude #ChatGPT #AIgeletterdheid #relaties",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7533087212377325569/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-11-30 09:36",
+  "text": "Cryptografen bereiden zich voor op een doorbraak die nog niemand zag\n\n21 academische en industriële cryptografen richtten de Cryptography Incident Review Group op. De groep wil organisaties helpen reageren als encryptie onverwacht breekt.\n\nDe timing valt op. Op sociale media circuleren geruchten over grote stappen bij AI-labs in de wiskunde achter encryptie. Publiek bewijs ontbreekt.\n\nHet risico is concreet: een snelle methode om grote getallen te ontbinden in factoren zou RSA-encryptie kraken. Privésleutels, communicatie en data liggen dan open.\n\nCoinbase ziet geen aanwijzingen voor een onmiddellijke dreiging. Wel bracht AI-ondersteund onderzoek al zwaktes aan het licht in een voorgesteld post-quantumontwerp, nog voor het in gebruik ging.\n\nOverheden en bedrijven werken al aan de overstap naar post-quantumencryptie, uit vrees voor quantumcomputers. Als AI het wiskundige onderzoek versnelt, kan die deadline vroeger vallen.\n\nPS: Wekelijks ontleed ik zulke AI-ontwikkelingen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #cybersecurity #encryptie #postquantum #cryptografie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7533086605260148736/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-11-29 20:47",
+  "text": "llama.cpp bereikt versie 1.0, en lokale AI wordt volwassen\n\nGeorgi Gerganov schreef llama.cpp in maart 2023, een week nadat Meta's eerste LLaMA-model online lekte. Het doel: een taalmodel laten draaien op een gewone laptop, zonder Nvidia-kaart en zonder cloud.\n\nOp 13 november verscheen versie 1.0. Het team, intussen onderdeel van Hugging Face, kondigt voortaan elke wijziging die bestaande software breekt aan met een nieuw hoofdversienummer.\n\nDat telt, want populaire tools als Ollama en LM Studio draaien op llama.cpp. Wie erop bouwt, krijgt een stabiele basis.\n\nHet praktische gevolg: je gebruikt een model op je eigen machine. Je documenten verlaten je computer niet, je werkt zonder internet en je betaalt geen cloudprovider per token.\n\nQuantisatie maakt dat mogelijk. De getallen van een model worden opgeslagen met minder precisie, bijvoorbeeld 4 bit in plaats van 32, zodat het minder geheugen vraagt, soms ten koste van de nauwkeurigheid.\n\nOp Hugging Face staan al duizenden modellen die je zo met llama.cpp kan laden.\n\nPS: Wil je elke week zulke ontwikkelingen helder uitgelegd? Abonneer je op 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AImodellen #AI #lokaleAI #opensource #HuggingFace #LLM",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7532893035869716480/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-11-29 17:40",
+  "text": "Wiskundige bewijzen komen sneller dan iemand ze kan nalezen\n\nOpenAI publiceerde op 24 november een preprint die stelt dat de exponent van matrixvermenigvuldiging precies 9/4 is. Geen enkele vakgenoot heeft die claim al grondig gecontroleerd.\n\nHet is geen alleenstaand geval. De nieuwsbrief AINews van Latent Space telde dit jaar 64 wiskundige doorbraken met hulp van AI, waarvan 20 in november alleen.\n\nDe catalogus van OpenAI bevat 730 manuscripten. In oktober trok het bedrijf er drie terug, nadat een tekenfout in één paper ook twee andere onderuit haalde.\n\nFormele verificatie in Lean helpt, maar vraagt experts die nagaan of de code echt bewijst wat het paper beweert. Johan Commelin van het Mathlib Initiative ziet aanwijzingen dat sommige formalisaties een zwakkere stelling bewijzen dan geclaimd.\n\nPS: Wil je elke week zulke ontwikkelingen helder ontleed zien? Volg 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#Wetenschap #AI #wiskunde #OpenAI #peerreview #generatieveAI",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7532846036004802560/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
   "date": "2026-11-29 10:28",
   "text": "Datacenters groeien met twee derde, toch staat bijna niets leeg\n\nHet nieuwste kwartaalrapport van datacenterHawk toont hoe snel de vraag naar rekenkracht stijgt. De wereldwijde colocatiecapaciteit groeide in een jaar met bijna twee derde, tot 77,6 GW.\n\nToch daalde de leegstand van 3,5% naar 1,8%. Nieuwe capaciteit wordt verhuurd zodra ze klaar is. In Noord-Amerika staat nog 0,87% leeg.\n\nIn het derde kwartaal werd 18 GW verhuurd, een record. Elke regio heeft nu al meer verhuurd dan in heel 2025.\n\nEén contract springt eruit: OpenAI huurt 8 GW op een voormalige uraniumverrijkingssite in Ohio. Dat is meer dan de helft van het Noord-Amerikaanse kwartaalcijfer. Op het terrein komen 9,2 GW aan nieuwe gascentrales.\n\nVoor 2027 staat er wereldwijd nog meer dan 26 GW op de planning.\n\nPS: Elke week ontleed ik zulke ontwikkelingen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIinfrastructuur #AI #datacenters #rekenkracht #energie #OpenAI",
   "url": "https://www.linkedin.com/feed/update/urn:li:share:7532737211134443520/",
