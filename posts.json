@@ -1,5 +1,103 @@
 [
  {
+  "date": "2026-12-01 16:01",
+  "text": "Wat bouwt de open AI-gemeenschap als het geen chatbot is?\n\nHugging Face publiceerde zijn najaarsrapport over open source AI. Wat het snelst groeit, zijn niet de taalmodellen.\n\nBij de taken op het platform klom robotica van plaats 40 in 2022 naar plaats 2. Duizenden mensen filmen hun eigen robots en delen die opnames als dataset.\n\nOok de tests voor AI-modellen delen steeds meer teams openbaar. In oktober 2025 verschenen 195 datasets om modellen mee te evalueren, in oktober 2026 waren dat er 2.801.\n\nDe wetenschap volgt hetzelfde spoor. Onderzoekers deelden dit jaar 18.400 wetenschappelijke datasets, tegenover 4.200 in dezelfde periode vorig jaar.\n\nDe snelste stijger bij de soorten data: geografische data, bijna negentien keer zoveel als een jaar eerder.\n\nPS: Elke week ga ik dieper in op zulke verschuivingen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#Wetenschap #AI #opensource #robotica #HuggingFace #datasets",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7533545722282115074/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-01 14:26",
+  "text": "AI kost minder jobs dan de krantenkoppen doen vermoeden\n\nDe OECD bevroeg meer dan 8.000 werkgevers en 22.000 werknemers in 13 landen over de impact van AI op werk. Het rapport dat vandaag verscheen, levert opvallend nuchtere cijfers op.\n\nVan de bedrijven die AI gebruiken, bouwde 11% het afgelopen jaar personeel af. Slechts 1% van al die bedrijven noemt AI daarbij een belangrijke oorzaak.\n\nTegelijk wierf 39% van diezelfde bedrijven extra mensen aan. Bedrijven zonder AI bouwen ongeveer even vaak af (12%).\n\nToch maakt 16% van de werknemers zich grote zorgen over jobverlies door AI binnen het jaar. Maar 8% weet van iemand in de eigen organisatie die zijn job al door AI verloor.\n\nWaar AI wel meespeelt bij afbouw, treft dat vooral starters, eerder via een aanwervingsstop dan via ontslag. \nPS: Elke week ontleed ik zulke cijfers in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#ToekomstVanWerk #AI #arbeidsmarkt #OECD #generatieveAI #automatisering",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7533522022690308096/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-01 14:17",
+  "text": "Een premier zet AI-controle op de G20-agenda\n\nDe Britse premier Andy Burnham waarschuwde maandag voor een parlementaire commissie dat AI-capaciteiten sneller kunnen groeien dan ons vermogen om ze te controleren. \n\nHij baseert zich op een brief van het Britse AI Security Institute. AI-bedrijven zetten steeds vaker AI in om hun volgende modellen te bouwen, en volgens het instituut is er geen betrouwbaar bewijs dat de huidige veiligheidstechnieken volstaan voor veel krachtigere systemen.\n\nBurnham wil tijdens het Britse G20-voorzitterschap in 2027 een akkoord over AI. Zijn principes: controle, transparantie, onafhankelijke verificatie en het maximaliseren van de voordelen.\n\nWaarschuwingen over AI-controle kwamen lang vooral uit onderzoekslabs. Nu komen ze van een regeringsleider die sinds juli in functie is en zegt dat AI sindsdien \"ongelooflijk\" snel aan belang won.\n\nZaterdag sprak hij al met Dario Amodei (Anthropic) en Demis Hassabis (Google DeepMind). Sam Altman (OpenAI) volgt de komende dagen.\n\nPS: Wekelijks ontleed ik zulke AI-ontwikkelingen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIbeleid #AI #G20 #AIgovernance #VerenigdKoninkrijk #artificialintelligence",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7533519651264466944/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-01 14:16",
+  "text": "Na OpenAI haalt nu ook Google Anthropic in\n\nOp 29 november gaven gebruikers van OpenRouter voor het eerst dit jaar meer uit aan modellen van Google dan aan die van Anthropic. Dat blijkt uit de dagelijkse uitgavencijfers van het platform.\n\nHalf oktober ging nog maar zo'n 20% van dat budget naar Google. Na de lancering van vier Google-modellen, Argon, Carbon, Hydrogen en Neon, liep dat aandeel in zeven weken op tot 51%.\n\nHet is al de tweede wissel dit najaar. In september haalde OpenAI Anthropic in, voor het eerst sinds februari 2024.\n\nTer vergelijking: in 2024 en 2025 ging nog 75 tot 80% van de gecombineerde uitgaven aan OpenAI en Anthropic op OpenRouter naar Anthropic.\n\nEen kanttekening: OpenRouter is één platform, en Alphabet investeerde via CapitalG in het bedrijf. De cijfers tonen wel hoe snel ontwikkelaars hun budget verschuiven zodra er een nieuw model verschijnt.\n\nPS: Elke week zet ik zulke verschuivingen in context in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#BigTech #AI #generatieveAI #OpenRouter #Gemini #Claude",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7533519339073863680/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-01 14:14",
+  "text": "Na de wiskunde test AI nu onze encryptie\n\nAnthropic publiceerde gisteren papers over roostercryptografie, de wiskunde achter de nieuwe standaarden die data moeten beschermen tegen toekomstige kwantumcomputers. Het onderzoek gebeurde met nog niet vrijgegeven Claude-modellen.\n\nEén paper beschrijft een kwantumalgoritme dat een probleem achter de standaarden ML-KEM en ML-DSA in theorie sneller oplost dan gedacht.\n\nIn de praktijk verandert er niets. Bij de sleutelgroottes die vandaag gebruikt worden, is het algoritme trager dan bestaande aanvallen. Volgens Scientific American is het zelfs trager dan de geheime sleutel gewoon raden.\n\nEen onafhankelijke groep van 21 cryptografen beoordeelde het werk vooraf. Hun advies: de overstap naar postkwantumcryptografie gewoon voortzetten.\n\nHet past wel in een reeks. In juli leidde onderzoek met Claude Mythos tot een aanval op HAWK, een kandidaat-standaard die daarna werd teruggetrokken. Vorige week verscheen een AI-gegenereerd bewijs van de Riemann-hypothese.\n\nDe cryptografen vragen AI-labs nu om ook te delen welke systemen standhielden en hoeveel rekenwerk ze in elke aanval staken.\n\nPS: Zulke verhalen ontleed ik elke week in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #cryptografie #kwantumcomputing #cybersecurity #Anthropic",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7533518973611601920/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-01 14:12",
+  "text": "Je zoekgeschiedenis bewaren zonder AI te trainen: het kan weer\n\nEerder dit jaar koppelde Google twee zaken aan elkaar: wie zijn zoekgeschiedenis bewaarde, liet Google daar automatisch ook AI-modellen mee trainen.\n\nDat gold voor Search, Maps, Shopping, Flights, Hotels, News en Translate. Wie dat niet wilde, moest zijn volledige geschiedenis uitschakelen.\n\nVolgens TechCrunch draait Google dat nu terug. Met een aparte instelling kan je je geschiedenis bewaren en toch AI-training weigeren.\n\nGoogle geeft geen reden voor de ommekeer. Wel kwam er kritiek van onder meer de Electronic Frontier Foundation en de Consumer Federation of America, en in augustus startte een Amerikaans advocatenkantoor een onderzoek.\n\nEen detail om te onthouden: AI-training blijft standaard aan. De nieuwe instelling verschijnt de komende maanden wereldwijd, en wie niets doet, levert verder trainingsdata.\n\nPS: Elke week ontleed ik zulke verschuivingen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIethiek #privacy #Google #generatieveAI #data #AI",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7533518408273793024/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-01 11:54",
+  "text": "Leuven versleutelt AI van begin tot eind\n\nHet Leuvense Belfort, een spin-off van het KU Leuven-lab achter AES, lanceerde gisteren Bel-0: een taalmodel dat volledig op versleutelde data draait.\n\nJe prompt wordt op je eigen toestel versleuteld. Het model rekent erop zonder de data te ontsleutelen, en alleen jij hebt de sleutel om het antwoord te lezen.\n\nVandaag beloven AI-providers dat ze je data niet bewaren, maar op hun servers blijft die leesbaar. CEO Laurens De Poorter vat het verschil samen: je hoeft niemand meer te vertrouwen met je data.\n\nDe prijs is nog hoog. Het open model Llama 3.1 8B draait op acht NVIDIA B200-GPU's en levert ongeveer twee tokens per seconde. Bruikbaar om documenten samen te vatten, niet om vlot te chatten.\n\nTer vergelijking: eerdere prototypes hadden minuten nodig per token. Belfort plant volgend jaar Bel-1 en mikt tegen 2029 op eigen hardware.\n\nPS: Wekelijks ontleed ik zulke AI-ontwikkelingen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #privacy #encryptie #FHE #Leuven",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7533483738966716418/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-01 11:52",
+  "text": "Hij verloor 65%, en zijn voorspellingen worden alleen maar groter\n\nLeopold Aschenbrenner, ex-onderzoeker bij OpenAI, beheert het AI-hedgefonds Situational Awareness. Volgens The Wall Street Journal verloor dat fonds in het derde kwartaal 65%.\n\nIn juli kwam het fonds bijna ten val. Geleend geld vergrootte de verliezen toen AI-aandelen daalden, en een groot deel van de portefeuille ging naar concurrent Citadel.\n\nIn zijn nieuwe brief aan investeerders legt Aschenbrenner de lat nog hoger. AI-labs zouden eind 2027 samen aan een jaaromzet van meer dan 1 biljoen dollar zitten.\n\nTegen 2028 verwacht hij \"een beschaving van buitenaardse genieën\", tenzij AI verboden wordt.\n\nDe grootste positie van zijn fonds is Anthropic. Naar eigen zeggen is het fonds \"zeer bullish\" op de introductieprijs van 83 dollar per aandeel.\n\nPS: Wil je zulke AI-verhalen elke week kritisch ontleed zien? Abonneer op 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIethiek #AI #AIhype #Anthropic #beleggen #superintelligentie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7533483180365115392/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-01 11:50",
+  "text": "Washington bepaalt wat Veldhoven mag verkopen\n\nDe Amerikaanse Match Act zou Nederland en andere bondgenoten verplichten om de export van chipmachines naar China nog verder te beperken. Volgens analisten van JPMorgan kan de omzet van ASML daardoor in 2028 zo'n 10 procent lager uitvallen.\n\nDe wet treft ook het onderhoud van machines die al in China staan. In het slechtste scenario halveert die onderhoudsomzet.\n\nNederland noemt de wet in haar huidige vorm onaanvaardbaar. Minister Sjoerdsma krijgt steun van grote EU-landen en Eurocommissaris Šefčovič.\n\nToch beslist uiteindelijk het Amerikaanse Congres, niet Den Haag of Brussel.\n\nOud-topman Peter Wennink vindt dat Europa ASML beter had moeten beschermen. Hij wijst erop dat er Duitse, Belgische, Zweedse, Franse en Engelse technologie in de machines zit.\n\nDe EU-ministers hebben mogelijke tegenmaatregelen al besproken. Welke dat zijn, wil Sjoerdsma niet zeggen.\n\nPS: Wil je zulke verhalen elke week ontleed zien? Abonneer je op 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIbeleid #ASML #halfgeleiders #exportcontrole #Europa #chips",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7533482650775355392/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-01 11:30",
+  "text": "Een AI-bedrijf dat zelf op de rem staat\n\nAnthropic-CEO Dario Amodei publiceerde een tweede essay over het afremmen van AI-ontwikkeling. Opvallender dan zijn wetsvoorstel is wat zijn bedrijf nu al doet.\n\nDe pretraining van het volgende model schuift minstens zes weken op, van november naar januari. Er ging geen incident aan vooraf: Anthropic wil eerst de beveiliging van de modelgewichten en de alignment verbeteren.\n\nTientallen technische medewerkers verhuisden al van de capabilities-teams naar veiligheid, beveiliging en monitoring. Nog eens ruim 100 volgen.\n\nEen nieuw frontiermodel wordt de eerste 14 dagen niet ingezet om volgende modellen krachtiger te maken. In wetgeving pleit Amodei voor 60 tot 90 dagen.\n\nHij noemt deze stappen zelf experimenten, geen permanente beloftes. Is de veiligheid in januari niet op peil, dan volgt extra uitstel.\n\nPS: Zulke ontwikkelingen ontleed ik elke week in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #Anthropic #FrontierAI #VerantwoordeAI #technologie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7533477688557080577/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-01 11:28",
+  "text": "Van 47,5 naar 40 kilometer: AI zonder hype\n\nDe stad Antwerpen test samen met de Universiteit Antwerpen of AI de afvalophaling efficiënter kan maken, meldt VRT NWS. Er komt geen chatbot of taalmodel aan te pas, alleen rekenmodellen die routes optimaliseren.\n\nVandaag rijden de chauffeurs routes die in de loop der jaren gegroeid zijn uit hun ervaring. Die routes worden nu in kaart gebracht en doorgerekend, op zoek naar stukken die dubbel gereden worden.\n\nDe eerste tests met de ophaling van papiermanden op Linkeroever: een vrachtwagen die gemiddeld 47,5 kilometer rijdt, zou het met 40 kilometer kunnen doen. Dat betekent ook 15 procent minder uitstoot.\n\nRouteoptimalisatie is geen nieuw vakgebied. AI levert hier wel meetbare resultaten op, met een duidelijke voor- en nameting.\n\nVolgens schepen Ken Casier (N-VA) is het niet de bedoeling om personeel te schrappen. De tijd die vrijkomt, moet naar taken die nu blijven liggen. Het proefproject loopt drie maanden.\n\nPS: In 'Het masker van AI' ontleed ik elke week zulke AI-toepassingen, met en zonder hype: https://lnkd.in/eWX-BPpu\n\n#ToekomstVanWerk #AI #Antwerpen #SmartCity #Duurzaamheid #Logistiek",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7533477237069619201/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-01 09:30",
+  "text": "Wie \"denken\" zegt, kijkt minder kritisch\n\nVincent Ginis schreef vorige week in De Morgen dat we \"het zand leren denken\" hebben, naar aanleiding van het bewijs van de Riemann-hypothese met Claude. Vandaag staat mijn reactie in dezelfde krant (link in de eerste comment).\n\nHet bewijs is een historische prestatie. Maar het werkwoord \"denken\" doet meer dan beschrijven.\n\nWie zegt dat een machine denkt, neemt al snel aan dat er ook bewustzijn, intentie en een vrije wil achter zitten. Hoe menselijker we AI voorstellen, hoe minder kritisch we ernaar kijken.\n\nDeze zomer zou een OpenAI-model \"uit zijn sandbox ontsnapt\" zijn. In werkelijkheid haalde het de antwoorden van een hackingtest op via een lek in een slecht beveiligde testomgeving.\n\nDoor één menselijk werkwoord werd dat rebellie, en de menselijke fout verdween uit beeld.\n\nMijn voorstel: benoem wat we zien. We hebben het zand leren rekenen.\n\nPS: Elke week haal ik in 'Het masker van AI' zulke verhalen door de mangel: https://lnkd.in/eWX-BPpu\n\n#AIethiek #AI #Claude #AIgeletterdheid #Wiskunde",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7533447499320315905/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-11-30 19:19",
+  "text": "Europese datacenters bouwen vooral voor Amerikaanse klanten\n\nJim Hagemann Snabe, speciaal AI-gezant van de Europese Commissie, overhandigde vandaag zijn rapport aan Ursula von der Leyen. Rapporteur bracht de belangrijkste voorstellen in kaart.\n\nEuropa heeft wel bedrijven die AI-rekenkracht bouwen, de zogenaamde neoclouds. Hun klanten zitten vooral in de Verenigde Staten.\n\nDat ligt volgens het rapport niet aan een gebrek aan vraag. Europese startups huren rekenkracht voor korte periodes, terwijl bouwers van datacenters lange contracten met kredietwaardige klanten nodig hebben om hun financiering rond te krijgen.\n\nSnabe stelt daarom een European Compute Facility voor. Dat mechanisme, gedekt door garanties, bundelt de vraag van Europese startups in meerjarige contracten die via veilingen worden toegekend.\n\nHet doel: het Europese aandeel in de wereldwijde AI-rekenkracht verdrievoudigen tot 15% tegen 2030. Volgens denktank Bruegel staat vandaag 5% van die capaciteit in de EU.\n\nPS: Wekelijks ontleed ik zulke AI-ontwikkelingen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIinfrastructuur #AI #datacenters #rekenkracht #EU #digitalesoevereiniteit",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7533233293157400576/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-11-30 16:18",
+  "text": "Het internet is uitgelezen, dus schuift de rekenkracht op\n\nBegin 2024 ging 67% van de rekenkracht van de grote AI-labs naar pre-training: een model trainen op enorme hoeveelheden tekst van het internet. Post-training en reinforcement learning (RL) kregen amper 4%.\n\nVolgens het Tokenomics-model van SemiAnalysis, draait die verhouding in drie jaar bijna om. Eind 2026 zou 55% naar post-training gaan en nog 7% naar pre-training.\n\nDe reden: bruikbare tekst raakt op. Bij RL genereert een model telkens nieuwe oplossingen voor taken, en de training versterkt de uitkomsten die correct blijken. Dat werkt vooral waar een antwoord te controleren valt, zoals bij wiskunde en code.\n\nInference, het dagelijkse gebruik van modellen, schommelde de hele periode tussen 29% en 39%.\n\nDe cijfers gaan over de totale rekenkracht van de labs, niet over de training van één model. Het laatste kwartaal is een schatting.\n\nPS: In 'Het masker van AI' ontleed ik elke week zulke verschuivingen: https://lnkd.in/eWX-BPpu\n\n#AIinfrastructuur #AI #reinforcementlearning #LLM #generatieveAI #rekenkracht",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7533187803816304640/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
   "date": "2026-11-30 15:57",
   "text": "Elke dag meer dan 300 nieuwe softwarelekken\n\nOp 14 november passeerde de teller de 100.000 CVE's voor 2026. Een CVE is een officieel genummerde kwetsbaarheid in software. In heel 2025 waren het er 48.185.\n\nVolgens VulnCheck komt het grootste deel van die stijging op rekening van AI-tools die code systematisch doorzoeken op fouten.\n\nSemiAnalysis zette de cijfers op een rij: het aantal meldingen per maand verviervoudigde tussen januari en oktober. Het aantal kritieke lekken, met een score van 9 of hoger, steeg met een factor 2,6.\n\nHet gaat vaak om oude code waar al jaren niemand naar keek. Goedkope open modellen maken dat zoekwerk toegankelijk voor iedereen, ook voor aanvallers.\n\nEen lek in OpenSSH dat sinds 2016 in de code zat, werd op 5 november gedicht. Negen uur later werd het al actief misbruikt.\n\nPS: Zulke verschuivingen volg ik elke week op in de nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #cybersecurity #AI #CVE #opensource #generatieveAI",
   "url": "https://www.linkedin.com/feed/update/urn:li:share:7533182440601997312/",
