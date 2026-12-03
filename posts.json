@@ -1,5 +1,61 @@
 [
  {
+  "date": "2026-12-02 21:38",
+  "text": "Menselijk is het nieuwe keurmerk\n\nCambridge University Press & Assessment koos \"human\" als Cambridge Dictionary Word of the Year 2026. Het woord bestaat al sinds de 15e eeuw in het Engels.\n\nDe lexicografen zien het steeds vaker in samenstellingen als \"human-made\" en \"human author\".\n\nDat zijn labels. Ze bestaan omdat je niet langer vanzelf mag aannemen dat een tekst, beeld of stem van een mens komt.\n\nDaardoor verschuift de betekenis. Volgens Cambridge staat \"human\" nu ook voor creativiteit en authenticiteit zonder tussenkomst van AI.\n\nOok \"agent\" stond op de shortlist: een AI-systeem dat taken uitvoert zonder menselijke controle. Bij de woorden om te volgen in 2027 staat FOBO, \"fear of becoming obsolete\".\n\nPS: Zulke verschuivingen in taal en technologie ontleed ik elke week in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIethiek #AI #authenticiteit #generatieveAI #deepfakes #taal",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7533993117776121857/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-02 21:26",
+  "text": "1,1 biljoen parameters, open en Amerikaans\n\nAmazon heeft op re:Invent Ergo voorgesteld: een open-weights model met 1,1 biljoen parameters, waarvan 55 miljard actief per token, en een context van 1 miljoen tokens. De gewichten staan gratis op Hugging Face.\n\nArtificial Analysis geeft Ergo 38 punten op zijn Intelligence Index. Daarmee is het het sterkste Amerikaanse open model, met zeven punten voorsprong.\n\nDe absolute top bij open modellen blijft wel Chinees: Kimi K3.1 Pro van Moonshot AI scoort nog hoger.\n\nAmazon koppelt Ergo aan zijn eigen chips. Op Trainium3 genereert het model meer dan 400 tokens per seconde, aan 1 dollar per miljoen inputtokens en 3 dollar per miljoen outputtokens.\n\nHelemaal vrij te gebruiken is Ergo niet. Wie het model als dienst aanbiedt en samen met verbonden bedrijven meer dan 20 miljoen dollar per jaar omzet, heeft een aparte overeenkomst met Amazon nodig.\n\nPS: Elke week zoom ik in 'Het masker van AI' in op wie de AI-race stuurt: https://lnkd.in/eWX-BPpu\n\n#AIbeleid #AI #OpenWeights #Amazon #China #AImodellen",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7533990076469510145/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-02 12:30",
+  "text": "AI wacht niet op een begroting\n\nIn een opiniestuk voor Knack leg ik België naast onze buurlanden (zie link in de comments.).\n\nFrankrijk legde dit jaar 655 miljoen euro publiek geld op tafel. Duitsland wil zijn rekenkracht tegen 2030 verviervoudigen. Nederland keurde op 6 november een kabinetsbrede AI-visie goed en bouwt in Groningen een eigen AI-fabriek.\n\nBelgië werkt nog met een convergentieplan uit oktober 2022, van vóór de lancering van ChatGPT. Een nieuwe strategie is in de maak, maar een datum is er niet.\n\nToch raakt AI aan bijna elk klassiek politiek thema: werk, onderwijs, zorg, energie, veiligheid en privacy.\n\nIn de Verenigde Staten weten kiezers intussen waar hun kandidaten staan. Bij ons blijft het op enkele uitzonderingen na stil, zoals de conceptnota die vijf CD&V-parlementsleden in april indienden in het Vlaams Parlement.\n\nDaarom mijn vraag aan elke partij: hoe bereiden jullie ons land voor op wat er op ons afkomt?\n\nPS: Wekelijks ontleed ik AI-ontwikkelingen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIbeleid #AI #België #politiek #digitalisering #AIstrategie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7533855002881093632/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-02 09:25",
+  "text": "Elf uur verhoor, vooral \"ik weet het niet\"\n\nNvidia-topman Jensen Huang zat gisteren bijna elf uur achter gesloten deuren tegenover twee Amerikaanse Congrescommissies. Volgens The New York Times hoorden de Republikeinse voorzitters vooral twee antwoorden: \"ik herinner het me niet\" en \"ik weet het niet\".\n\nDe vragen gingen over Megaspeed, het bedrijf van een vrouw met wie Huang een affaire had en die Amerikaanse diensten als Chinese spion beschouwen. Via die firma kwamen geavanceerde Nvidia-chips mogelijk in China terecht.\n\nWat dit groter maakt dan één CEO: toen Huang half november opstapte, verloor Nvidia meer dan 1.500 miljard dollar aan beurswaarde. Minder dan twee weken later was hij terug, na een tussenkomst van president Trump, en herstelde de koers.\n\nEen groot deel van de AI-economie bleek zo af te hangen van het lot van één persoon.\n\nDonderdag volgt zijn eerste publieke verhoor, voor de bankencommissie van de Senaat.\n\nPS: Zulke verhalen ontleed ik elke week in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#BigTech #AI #Nvidia #chips #corporategovernance #technologie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7533808627313217537/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-02 09:21",
+  "text": "Onbeperkte zonne-energie, maar wie vervangt een kapotte GPU?\n\nNvidia stelde gisteren Kyber Galaxy voor: 72 Rubin-GPU's en 32 Vera-CPU's in een behuizing die een derde zo groot is als een gewoon serverrack. Volgens CNBC brengt SpaceX het systeem volgend jaar in een baan om de aarde.\n\nNvidia verdedigt het plan met de onbeperkte zonne-energie en de ruimte om op te schalen in een baan om de aarde.\n\nIn de praktijk ligt het moeilijker. In een vacuüm raakt warmte alleen via straling weg, en dat bemoeilijkt de koeling. Kosmische straling beschadigt chips. Een defecte GPU vervangen kan er niet.\n\nOok de financiers zijn voorzichtig. Volgens de Financial Times vragen de kredietverstrekkers van Musk extra bescherming voordat GPU's die als onderpand dienen de ruimte in gaan.\n\nPS: Zulke verhalen ontleed ik elke week in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIinfrastructuur #AI #datacenters #Nvidia #SpaceX #ruimtevaart",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7533807522613497856/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-02 09:17",
+  "text": "Vlaams onderzoek brengt de smaak van alcohol in kaart\n\nAlcoholvrij bier smaakt vaak net iets anders: zoeter, vlakker of afgezwakt. Dat komt doordat ethanol mee bepaalt hoe geur en smaak tot hun recht komen.\n\nPieterjan Huyghebaert beschrijft voor VRT NWS hoe onderzoekers van VIB en KU Leuven daarom ruim 200 aromacomponenten in 174 commerciële bieren analyseerden.\n\nDie componenten beïnvloeden elkaar op manieren die met klassieke methodes moeilijk te ontwarren zijn. Een machinelearningmodel berekende hoe ze samen de smaak vormen.\n\nHet resultaat: geen enkele stof kan ethanol op zichzelf vervangen. Elk drankje vraagt een eigen mengsel.\n\nIn een proefpanel dachten sommige deelnemers dat de alcoholvrije bieren gewoon alcohol bevatten. Voor wijn en sterke drank blijft het verschil met het origineel groter.\n\nHet team zoekt nu een investeerder om de technologie op de markt te brengen. Ook vegetarische producten komen in beeld.\n\nPS: Elke week ontleed ik zulke AI-verhalen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#Wetenschap #AI #machinelearning #alcoholvrij #KULeuven #VIB",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7533806573236690945/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-02 09:15",
+  "text": "Hoe meet je wat sneller groeit dan je meetlat?\n\nHet AI Security Institute (AISI), het Britse overheidsinstituut dat frontier-modellen test, werkte vijf maanden aan Zero Energy: een gesimuleerd bedrijfsnetwerk met sterke beveiliging en zonder bewust ingebouwde zwakke plek.\n\nBij het allereerste gebruik drongen GPT-6 Astra en GPT-6.2 Astra van OpenAI er volledig binnen, in elke run die niet door een technische storing werd afgebroken. De snelste poging duurde 5 uur en 18 minuten en kostte naar schatting 50 dollar.\n\nEr zijn kanttekeningen: de veiligheidsfilters stonden uit, er keek geen securityteam mee en door een configuratiefout startten de modellen al met toegang tot het netwerk.\n\nToch stelt AISI zelf vast dat nieuwe testomgevingen al verzadigd kunnen zijn voor ze af zijn. Het instituut moest zijn voorspellingen dit jaar telkens naar boven bijstellen.\n\nDe volgende generatie tests richt zich daarom op onopgemerkt aanvallen, kritieke infrastructuur en verdediging.\n\nPS: In 'Het masker van AI' ontleed ik wekelijks zulke ontwikkelingen: https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #cybersecurity #OpenAI #frontierAI #AIevaluatie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7533806103822790657/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-02 09:13",
+  "text": "Propaganda is oud, de schaal is nieuw\n\nOxford University Press kiest \"slopaganda\" als woord van 2026. Het woord combineert \"slop\", goedkope AI-content, met \"propaganda\".\n\nDe evolutie is opvallend. In 2025 koos Merriam-Webster nog voor \"slop\" en Oxford voor \"rage bait\". Een jaar later smelten beide samen: goedkope AI-content die emoties uitlokt, met een politiek doel.\n\nPropaganda bestaat al eeuwen. Generatieve AI verandert vooral de schaal: wat vroeger een team en een budget vroeg, maakt één persoon nu in een namiddag met een paar tools.\n\nVolgens Oxford draait slopaganda minder om overtuigende leugens en meer om absurde beelden die diepgewortelde reacties oproepen. Een factcheck vangt dat maar half op.\n\nHet gebruik van het woord steeg met 1.300% op twaalf maanden.\n\nPS: Zulke verschuivingen in taal en technologie ontleed ik elke week in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIethiek #AI #generatieveAI #desinformatie #propaganda #mediawijsheid",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7533805589756403712/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
   "date": "2026-12-01 16:01",
   "text": "Wat bouwt de open AI-gemeenschap als het geen chatbot is?\n\nHugging Face publiceerde zijn najaarsrapport over open source AI. Wat het snelst groeit, zijn niet de taalmodellen.\n\nBij de taken op het platform klom robotica van plaats 40 in 2022 naar plaats 2. Duizenden mensen filmen hun eigen robots en delen die opnames als dataset.\n\nOok de tests voor AI-modellen delen steeds meer teams openbaar. In oktober 2025 verschenen 195 datasets om modellen mee te evalueren, in oktober 2026 waren dat er 2.801.\n\nDe wetenschap volgt hetzelfde spoor. Onderzoekers deelden dit jaar 18.400 wetenschappelijke datasets, tegenover 4.200 in dezelfde periode vorig jaar.\n\nDe snelste stijger bij de soorten data: geografische data, bijna negentien keer zoveel als een jaar eerder.\n\nPS: Elke week ga ik dieper in op zulke verschuivingen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#Wetenschap #AI #opensource #robotica #HuggingFace #datasets",
   "url": "https://www.linkedin.com/feed/update/urn:li:share:7533545722282115074/",
