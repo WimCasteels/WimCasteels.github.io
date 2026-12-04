@@ -1,5 +1,61 @@
 [
  {
+  "date": "2026-12-03 21:31",
+  "text": "Wachtwoorden, handtekeningen, bitcoin: allemaal hetzelfde fundament\n\nWiskundeprofessor Ann Dooms (VUB) beschrijft in haar column in De Tijd hoe AI-bedrijven hun eerste echte killerapplicatie lijken te vinden: de wiskunde achter onze digitale beveiliging.\n\nDeze week riep de NSA op om versneld over te schakelen op postkwantumcryptografie, nadat AI-bedrijven de overheid hadden ingelicht over nieuwe dreigingen. Amazon, Anthropic, Apple, Google, Microsoft, OpenAI en anderen steunden die oproep.\n\nMinder aandacht ging naar SHA-256. Die hashfunctie beschermt opgeslagen wachtwoorden, digitale handtekeningen en de blockchain achter bitcoin.\n\nWiskundige Omer Goldzweig vond met commercieel beschikbare AI een collision: twee verschillende berichten met dezelfde hash, na 38 van de 64 rekenstappen.\n\nDe volledige functie houdt voorlopig stand. Dooms vraagt zich wel af wat krachtigere, gesloten modellen met dezelfde zwakte kunnen aanvangen.\n\nEén en dezelfde hashfunctie beveiligt de login bij je webshop, je digitaal ondertekende contract en je bitcoin.\n\nPS: Wil je zulke verhalen elke week ontleed zien? Volg 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #cybersecurity #cryptografie #postkwantum #AI #bitcoin",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7534353744377974784/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-03 09:20",
+  "text": "Het grootste datalek typen we zelf\n\nMatthias Dobbelaere-Welvaert schrijft in Knack dat onze privacy dood is. Hackers en overheden dragen daar schuld aan, maar wij ook: we geven zelf heel veel weg.\n\nDenk eens na over wat je al aan een chatbot hebt gevraagd. Over je relatie, je baas, je gezondheid, je dromen. Dat is informatie die je nooit in een formulier zou invullen.\n\nDat heet de privacyparadox. We zeggen dat privacy belangrijk is, maar we ruilen ze in zodra een tool ons tijd bespaart.\n\nVorige maand stal een hacker gegevens van 1,2 miljoen Vlamingen via de recyclageparken. Die gegevens hadden we niet zelf gedeeld. Wat we in een chatvenster typen, delen we wel zelf. Het bedrijf achter de chatbot bewaart het en gebruikt het vaak om modellen te trainen.\n\nBij de meeste chatbots kun je in de instellingen je gesprekken uitsluiten van training. Dat duurt een minuut.\n\nPS: Zulke verhalen ontleed ik elke week in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #privacy #AI #chatbots #privacyparadox #generatieveAI",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7534169580282232833/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-03 09:17",
+  "text": "AI schept de meeste jobs en schrapt er evenveel\n\nHet World Economic Forum vroeg voor zijn nieuwe Future of Jobs Report meer dan 1.500 grote werkgevers naar hun verwachtingen. Volgens hen creëert generatieve en agentic AI tegen 2032 zo'n 19 miljoen jobs en verdwijnen er door dezelfde technologie 18 miljoen.\n\nGeen enkele andere trend brengt zoveel banen in beweging. Netto blijft er amper 0,4 miljoen over.\n\nAchter dat nulsaldo zitten winnaars en verliezers. Bij de snelst krimpende jobs horen administratief personeel en kassamedewerkers, maar ook webdevelopers en softwaretesters. AI-specialisten en automatiseringsexperts groeien het snelst.\n\nOverstappen is niet eenvoudig. Van de jobs die het dichtst bij een krimpende functie liggen, krimpt 44% zelf ook. Zes op de tien overstappen vragen een sprong naar een andere jobfamilie.\n\nWerkgevers verwachten dat 14 op de 100 werknemers tegen 2032 geen passende opleiding krijgen. In het vorige rapport waren dat er nog 11.\n\nPS: Hoe AI de arbeidsmarkt hertekent, ontleed ik elke week in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#ToekomstVanWerk #AI #arbeidsmarkt #generatieveAI #reskilling #WEF",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7534169039879806976/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-03 09:13",
+  "text": "Een Amerikaanse wet, een Nederlands bedrijf, een Europees probleem\n\nHet Amerikaanse Congres stemt deze maand over de MATCH Act. Die wet verbiedt bondgenoten om DUV-chipmachines naar China te exporteren, precies de machines die ASML het vaakst verkoopt.\n\nHet voorstel hangt vast aan de Amerikaanse defensiebegroting en krijgt steun van Republikeinen en Democraten. Washington ziet het als een rem op Chinese AI en militaire technologie.\n\nSanne van der Lugt van het Leiden Asia Centre wijst erop dat een land zich volgens het internationaal recht alleen met andermans exportbeleid mag bemoeien als zijn nationale veiligheid op het spel staat. Ze ziet weinig consistentie: Nvidia mag wel geavanceerde chips aan China verkopen, in ruil voor 25 procent van de opbrengst.\n\nWashington heeft ook drukmiddelen in handen. De lasers voor DUV-machines komen van Cymer in San Diego, een dochterbedrijf van ASML.\n\nJPMorgan schat dat ASML tot 10 procent van zijn omzet kan verliezen. Premier Jetten wil het voorstel deze maand op de G20-top met Trump bespreken.\n\nPS: Wil je elke week zulke verhalen ontleed zien? Volg 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIbeleid #ASML #halfgeleiders #exportcontrole #digitalesoevereiniteit #geopolitiek",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7534167818578079745/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-03 09:06",
+  "text": "Een Nederlandse rechter mag nu oordelen over scraping door AI\n\nOpen Icecat - free data for the ecommerce channel, een Nederlands bedrijf dat productdata verkoopt aan webwinkels, daagt OpenAI voor de rechtbank van Amsterdam. Het is voor zover bekend de eerste Nederlandse scrapingzaak tegen het AI-bedrijf.\n\nVolgens Icecat haalde de crawler GPTBot tot 1,4 miljoen pagina's per dag op, ondanks expliciete opt-outs. ChatGPT zou daardoor productfiches genereren met dezelfde indeling en inhoud als de betalende databank van Icecat. Sommige antwoorden boden zelfs een export in Icecat-XML aan.\n\nOpenAI beroept zich op de Europese uitzondering voor tekst- en datamining. Icecat stelt dat die uitzondering geen herkenbare reproductie van beschermd materiaal dekt.\n\nDat argument haalde al eerder slag: in november 2025 oordeelde een rechter in München in de GEMA-zaak dat ChatGPT songteksten niet toevallig letterlijk reproduceerde.\n\nIcecat eist een verbod, verwijdering van de data uit de trainingsset en 155 miljoen euro schadevergoeding. Ter vergelijking: het bedrijf haalde vorig jaar 15 miljoen euro omzet.\n\nPS: Zulke rechtszaken volg ik elke week op in de nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIethiek #OpenAI #auteursrecht #databankenrecht #ChatGPT #AI",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7534166205792980993/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-03 09:03",
+  "text": "Europa verbiedt nudify-apps, maar niemand houdt toezicht\n\nSinds 2 december verbiedt de Europese AI-act apps die met AI valse naaktbeelden van echte mensen maken. Toch vonden Jens Van Reet en Lara Richir van de checkredactie van VRT NWS na enkele minuten zoeken al meer dan tien zulke websites en apps.\n\nHet probleem stopt niet aan de Belgische grens. Volgens het onderzoeksplatform Indicator zijn dezelfde apps ook in Duitsland en Italië nog met een paar muisklikken bereikbaar.\n\nEuropa schrijft de regel, maar elke lidstaat moet zelf een toezichthouder aanstellen om ze af te dwingen. In België is daarvoor het BIPT aangeduid, maar die aanstelling is nog niet wettelijk goedgekeurd.\n\nZolang dat niet rond is, riskeren aanbieders hier geen boete. Op papier loopt die op tot 7 procent van hun wereldwijde omzet.\n\nSlachtoffers kunnen intussen wel al terecht bij Child Focus (116 000) of, als volwassene, bij het Instituut voor de gelijkheid (0800 12 800).\n\nPS: Wekelijks ontleed ik zulke AI-ontwikkelingen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIbeleid #AIAct #deepfakes #EuropeseUnie #AI #onlineveiligheid",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7534165275621900290/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-03 09:01",
+  "text": "Wie bepaalt de regels: Google of Wallonië?\n\nGoogle bouwt in Farciennes, de armste gemeente van Wallonië, een datacenter van 1 miljard euro. Een deel ervan staat er \"volstrekt illegaal\", zegt de Waalse overheid tegen Vincent Merckx van VRT NWS.\n\nMinister Desquesnes vernietigde in augustus de vergunning voor de herwerkte plannen, uit vrees dat de koeling met water uit de Samber te veel water zou verbruiken. Google bouwde intussen verder aan een gebouw van 30.000 m².\n\nNadat Greenpeace met drone- en satellietbeelden aantoonde dat de werken doorliepen, legde het Waals Gewest de werf op 26 november stil. Google houdt vol dat het wel een geldige vergunning heeft.\n\nHet beroep van Google bij de Raad van State schort de beslissing van de minister niet op, benadrukt de bevoegde ambtenaar.\n\nHet parket van Charleroi heeft nu 90 dagen om te beslissen over strafrechtelijke vervolging. In januari behandelt de Raad van State het beroep van Google.\n\nPS: Elke week neem ik zulke AI-verhalen onder de loep in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIbeleid #Google #datacenters #Wallonië #BigTech #AI",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7534164787065171968/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-03 08:21",
+  "text": "Waarom techreuzen plots haast maken met encryptie\n\nAmazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI en Oracle roepen samen op om zo snel mogelijk over te stappen op post-kwantumcryptografie. Die oproep komt er niet zomaar.\n\nVolgens de NSA hebben AI-bedrijven de Amerikaanse overheid vertrouwelijk ingelicht over ontdekkingen die bepaalde encryptie kwetsbaar maken. Welke algoritmes, welke bedrijven en wat er precies gevonden is, blijft voorlopig geheim.\n\nCloudflare-CEO Matthew Prince bevestigt dat er een briefing was en noemt het \"a big deal\". Volgens hem is \"post-AI\" misschien een betere naam dan \"post-kwantum\".\n\nHij zegt niet dat RSA gekraakt is. Wel raadt hij aan ervan uit te gaan dat alles wat RSA of elliptische-curvecryptografie gebruikt, getroffen is.\n\nOp die technieken draaien vandaag beveiligde websites, online bankieren en versleutelde berichtenapps.\n\nPS: Elke week ontleed ik zulke AI-verhalen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #cybersecurity #encryptie #postkwantum #AI",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7534154947375071232/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
   "date": "2026-12-02 21:38",
   "text": "Menselijk is het nieuwe keurmerk\n\nCambridge University Press & Assessment koos \"human\" als Cambridge Dictionary Word of the Year 2026. Het woord bestaat al sinds de 15e eeuw in het Engels.\n\nDe lexicografen zien het steeds vaker in samenstellingen als \"human-made\" en \"human author\".\n\nDat zijn labels. Ze bestaan omdat je niet langer vanzelf mag aannemen dat een tekst, beeld of stem van een mens komt.\n\nDaardoor verschuift de betekenis. Volgens Cambridge staat \"human\" nu ook voor creativiteit en authenticiteit zonder tussenkomst van AI.\n\nOok \"agent\" stond op de shortlist: een AI-systeem dat taken uitvoert zonder menselijke controle. Bij de woorden om te volgen in 2027 staat FOBO, \"fear of becoming obsolete\".\n\nPS: Zulke verschuivingen in taal en technologie ontleed ik elke week in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIethiek #AI #authenticiteit #generatieveAI #deepfakes #taal",
   "url": "https://www.linkedin.com/feed/update/urn:li:share:7533993117776121857/",
