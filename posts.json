@@ -1,5 +1,82 @@
 [
  {
+  "date": "2026-12-05 09:00",
+  "text": "Het masker van AI #55 staat online!\n\nDeze week draait alles om vertrouwen en verantwoording:\n🔐 De NSA en negen techgiganten slaan alarm over encryptie. Wat zit erachter?\n 🤷 Jensen Huang getuigt twee keer voor het Congres en herinnert zich opvallend weinig.\n 💧 Google bouwt in Farciennes verder zonder op de rechter te wachten.\n ⚖️ De MATCH Act: wie beslist over Europese chipmachines?\n 🧠 Mijn opiniestukken in Knack en De Morgen: politici moeten zeggen waar ze staan, en wij moeten benoemen wat AI echt doet.\n\nPlus een vraag voor jou: weet je waar jouw partij staat over AI?\n\n#AI #HetMaskerVanAI #Encryptie #Nvidia #ASML",
+  "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534717006806290433/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-04 20:05",
+  "text": "Google lanceert een medisch AI-model dat volledig offline draait\n\nGoogle bracht deze week MedGemma 2 uit, een open model voor ontwikkelaars die toepassingen bouwen voor de zorg. Ziekenhuizen kunnen het aanpassen aan hun eigen richtlijnen en taal.\n\nDe kleinste versie draait op een laptop, tablet of smartphone, zonder internetverbinding. Patiëntgegevens hoeven het ziekenhuis dus niet te verlaten.\n\nToepassingen op basis van MedGemma 2 kunnen een patiëntendossier doorzoeken, klinische scores berekenen en antwoorden koppelen aan passages uit richtlijnen of medische literatuur.\n\nDie bronvermelding maakt het verschil. Het systeem levert een voorstel met bron, de arts controleert en beslist. Google stelt zelf dat elke toepassing toezicht en validatie door zorgverleners vereist.\n\nIn India gebruikt het AIIMS-ziekenhuis in New Delhi MedGemma al voor de triage van ambulante patiënten en voor screening van huidaandoeningen.\n\nPS: Elke week ontleed ik zulke AI-ontwikkelingen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#Wetenschap #AI #gezondheidszorg #MedGemma #opensource #Google",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7534694478515752962/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-04 20:04",
+  "text": "Mistral traint een model op autocrashes in plaats van op tekst\n\nHet Franse Mistral lanceerde deze week Crashtral, een model dat getraind is op 40.000 volledige crashsimulaties van voertuigen. \n\nDe architectuur is dezelfde als bij taalmodellen. Alleen zet het systeem nu numerieke simulatiedata om in tokens, in plaats van woorden.\n\nAutobouwers zoals BMW en Stellantis kunnen er ontwerpaanpassingen mee doorrekenen in seconden. Een klassieke simulatie heeft daar uren voor nodig.\n\nEchte crashtests blijven wel nodig. Bovendien moeten autobouwers het model eerst verfijnen met simulatiedata van hun eigen voertuigen.\n\nOpvallend is de strategie. Amerikaanse labs racen naar één model dat alles kan. Mistral zoekt een industriële niche, in een sector waar Europa sterk staat.\n\nDe basis daarvoor legde Mistral in mei met de overname van Emmi AI, een startup die AI bouwt voor fysica en engineering.\n\nPS: Wekelijks ontleed ik zulke AI-ontwikkelingen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIbeleid #AI #MistralAI #Europa #autoindustrie #industrieleAI",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7534694134725410817/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-04 20:02",
+  "text": "Het boegbeeld van open AI trekt een grens\n\nDeepSeek schudde begin 2025 de techwereld wakker met een goedkoop, krachtig model dat iedereen vrij kon downloaden. Nu legt het Chinese bedrijf vast wanneer het zijn sterkste modellen niet meer vrijgeeft.\n\nHet nieuwe kader telt drie risiconiveaus. Evenaart of overtreft een model de beste systemen ter wereld op een van vier domeinen, dan volgt een publieke release pas als een interne analyse een veiligheidsmarge documenteert.\n\nDie domeinen zijn cyberaanvallen, chemische en biologische dreigingen, schadelijke manipulatie van mensen en het verlies van menselijke controle over AI-systemen.\n\nDeepSeek test zulke modellen zonder de extra filters van zijn eigen online diensten. Wie een model downloadt, kan die filters immers gewoon weglaten.\n\nOok Alibaba, Tencent en Moonshot AI kondigden recent maatregelen tegen misbruik aan.\n\nIn oktober toonden onafhankelijke tests aan dat een DeepSeek-model software kon uitschakelen die bedoeld was om het stil te leggen.\n\nPS: Zulke verschuivingen in het AI-landschap ontleed ik elke week in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #DeepSeek #OpenSource #AI #China #generatieveAI",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7534693657220673536/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-04 19:59",
+  "text": "Tweedehandsboeken verdwijnen met duizenden tegelijk in AI-datasets\n\nKleine boekhandels krijgen plots tientallen bestellingen per dag voor obscure titels. Wie koopt, blijft vaak onbekend, maar veel verkopers vermoeden AI-bedrijven die gedrukte tekst zoeken om taalmodellen te trainen.\n\nDat vermoeden heeft een basis. 404 Media volgde een boek met een AirTag tot in een Amazon-magazijn in Nevada, en Amazon bevestigde dat het gedrukte boeken koopt om zijn AI-modellen te ontwikkelen.\n\nOok antiquariaten in Nederland en Duitsland meldden deze zomer zulke bulkbestellingen.\n\nAli Watkins beschrijft in The New York Times het dilemma van de verkopers: weigeren kost omzet, leveren voedt een technologie die velen als bedreiging zien.\n\nJessica DuPont koos voor leveren. Zo hoefde ze haar laatste twee medewerkers niet te ontslaan.\n\nDe Ierse boekhandelaar Tomás Kenny vindt het oneerlijk dat die keuze bij hem belandt. Volgens hem hoort het Amerikaanse gerecht te beslissen, niet een boekhandel in het westen van Ierland.\n\nPS: Zulke verhalen ontleed ik elke week in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIethiek #AI #auteursrecht #generatieveAI #boeken #boekhandel",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7534692984056115202/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-04 09:31",
+  "text": "Belgen gebruiken AI massaal, maar vertrouwen het niet\n\nVolgens de nieuwste cijfers van Statbel (Statistics Belgium) heeft 56% van de 16- tot 74-jarigen in 2026 AI-tools gebruikt. Bij de 16- tot 24-jarigen loopt dat op tot 85%.\n\nVoor veel gebruikers is het een vaste gewoonte: bijna twee op de drie gebruiken AI minstens één keer per week, een derde zelfs dagelijks.\n\nHet vertrouwen houdt geen gelijke tred. 71% verwacht dat AI veel banen zal doen verdwijnen en 66% vreest dat de technologie op termijn aan menselijke controle ontsnapt.\n\nOver de eigen job zijn Belgen iets geruster: 32% ziet AI als een bedreiging. In de financiële sector stijgt dat aandeel tot 62%, in de zorg blijft het bij 24%.\n\nPS: Wekelijks ontleed ik zulke AI-cijfers in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIethiek #AI #artificiëleintelligentie #België #Statbel #digitalisering",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7534534813144469505/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-04 09:28",
+  "text": "Acht CEO's schrijven mee aan Europees AI-beleid\n\nOp 2 december ondertekenden zes regeringsleiders in Parijs een gezamenlijke oproep met de CEO's van Mistral, ASML, SAP, Siemens, Airbus, BMW, Nokia en Ericsson. De volledige tekst staat op de website van het Élysée.\n\nDe bedrijven brengen vijf projecten in, waaronder een Europese hyperscaler, een eigen ontwerphuis voor chips en een netwerk dat via mobiele masten objecten in het luchtruim detecteert.\n\nTegelijk vragen ze eenvoudigere regels, snellere vergunningen, betaalbare energie en een mededingingsbeleid dat bedrijven ruimte geeft om te groeien.\n\nDe regeringen beloven vlottere toegang tot kapitaal. Bij overheidsaankopen willen ze criteria invoeren die investeringen binnen de EU belonen.\n\nFrankrijk, Duitsland, Nederland, Zweden, Finland en Kroatië tekenden. België staat niet op de lijst.\n\nSamen stellen de acht bedrijven bijna 958.000 mensen te werk. Zweden organiseert de volgende bijeenkomst, waar de voortgang op tafel komt.\n\nPS: Elke week zoek ik in 'Het masker van AI' uit wat zulke verhalen betekenen: https://lnkd.in/eWX-BPpu\n\n#AIbeleid #AI #DigitaleSoevereiniteit #EuropeseUnie #Halfgeleiders #IndustriëleAI",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7534534036954775553/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-04 09:26",
+  "text": "Frankrijk bouwt aan de stroom voor zijn AI-ambities\n\nEmmanuel Macron bevestigt in een interview met POLITICO dat hij binnenkort acht nieuwe EPR-kernreactoren aankondigt. Die komen bovenop de zes reactoren die al gepland zijn.\n\nHij geeft drie argumenten: een stabiel net, een betrouwbare bevoorrading en koolstofarme stroom. Datacenters voor AI vragen precies dat.\n\nOp de AI-top in Parijs, begin 2025, presenteerde Macron de Franse kernenergie al als troef om datacenters aan te trekken.\n\nOpvallend is hoe breed die keuze gedragen wordt. Op Jean-Luc Mélenchon na steunen alle grote kandidaten voor de presidentsverkiezingen van 2027 de bouw van nieuwe reactoren.\n\nDe discussie gaat over het aantal en de kosten. Les Républicains en het Rassemblement National willen zich niet vastleggen op meer dan zes reactoren. Raphaël Glucksmann wil eerst duidelijkheid over planning en prijs.\n\nDe eerste nieuwe reactor, in Penly, moet volgens de huidige planning in 2038 draaien.\n\nPS: Wekelijks zoek ik uit wat er achter het AI-nieuws zit in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIinfrastructuur #AI #kernenergie #datacenters #energie #Frankrijk",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7534533633974419456/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-04 09:25",
+  "text": "In Kazachstan geven robothonden pootjes en scannen ze gezichten\n\nIn winkelcentra en treinstations in Astana patrouilleren robothonden van de politie. Voorbijgangers zien ze zitten, opspringen en pootjes geven.\n\nHun camera's met gezichtsherkenning sturen intussen gegevens door naar een commandocentrum. Vindt het systeem een match, dan stuurt het centrum agenten op pad.\n\nThe Economist beschrijft het in een stuk dat De Standaard vertaalde. Kazachstan telt 1,8 miljoen camera's op 20 miljoen inwoners.\n\nElders spoort dezelfde technologie lekken in pijpleidingen of kapotte verkeerslichten op. Welke rol ze krijgt, hangt af van wie ze inzet en wie daar toezicht op houdt.\n\nIn Kazachstan is dat toezicht er nauwelijks. Wie de machthebbers bekritiseert, riskeert er de gevangenis.\n\nTot nu toe vangen de robothonden vooral mensen met schulden en mensen die geen alimentatie betalen.\n\nPS: Elke week ontleed ik zulke verhalen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #surveillance #gezichtsherkenning #robotica #Kazachstan",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7534533213361250304/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-04 09:23",
+  "text": "Prelude: de eerste noot van een Europees AI-model\n\nOpenEuroLLM lanceert Prelude 9B, het eerste model van het Europese consortium. Het model is getraind op de Europese supercomputer Leonardo in Bologna, met zo'n 10 biljoen tokens uit 35 talen.\n\nOpvallend is hoe open het is. Naast het model zijn ook de trainingsdata, de code, de trainingslogs en tussentijdse checkpoints vrij beschikbaar onder Apache 2.0.\n\nVoor digitale soevereiniteit is dat belangrijk. Iedereen kan nagaan met welke data en op welke manier het model gebouwd is, iets wat bij de meeste Amerikaanse en Chinese modellen niet kan.\n\nWel een nuance: Prelude is een basismodel. Het voorspelt het volgende stukje tekst, maar is niet getraind om gesprekken te voeren en heeft geen veiligheidsfilters. Het is een fundament voor onderzoekers en ontwikkelaars, geen Europese ChatGPT.\n\nEen versie die getraind is om instructies op te volgen, staat gepland voor de komende weken.\n\nPS: Elke week ontleed ik zulke ontwikkelingen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIbeleid #OpenEuroLLM #opensource #LLM #digitalesoevereiniteit #AI",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7534532820958920704/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-04 09:21",
+  "text": "Waarom het verbruik per prompt het verkeerde getal is\n\nOpenAI en Google rekenden het zelf uit: een tekstprompt kost 0,34 of 0,24 wattuur. Dat staat gelijk aan een ledlampje dat enkele minuten brandt, plus amper vijf druppels water.\n\nIn De Standaard plaatst AI-onderzoeker Alex de Vries-Gao (VU Amsterdam) daar kanttekeningen bij. De bedrijven publiceren enkel een gemiddelde. Uitschieters zoals AI-video blijven buiten beeld.\n\nBelangrijker: dat gemiddelde zegt weinig over het totaal. Google meldt dat de uitstoot per prompt op een jaar tijd met een factor 33 daalde, terwijl het aantal interacties intussen oploopt tot miljarden per dag.\n\nDe Vries-Gao schat het verbruik daarom in via de datacenters zelf. Zijn conclusie: AI verbruikt wereldwijd evenveel energie als het Verenigd Koninkrijk en stoot evenveel CO2 uit als New York.\n\nHet Internationaal Energieagentschap verwacht dat het energieverbruik van datacenters elk jaar met 15 procent stijgt.\n\nPS: Elke week haal ik in 'Het masker van AI' zulke cijfers onder de loep: https://lnkd.in/eWX-BPpu\n\n#AIinfrastructuur #AI #generatieveAI #datacenters #duurzaamheid #energie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7534532393911721984/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
   "date": "2026-12-03 21:31",
   "text": "Wachtwoorden, handtekeningen, bitcoin: allemaal hetzelfde fundament\n\nWiskundeprofessor Ann Dooms (VUB) beschrijft in haar column in De Tijd hoe AI-bedrijven hun eerste echte killerapplicatie lijken te vinden: de wiskunde achter onze digitale beveiliging.\n\nDeze week riep de NSA op om versneld over te schakelen op postkwantumcryptografie, nadat AI-bedrijven de overheid hadden ingelicht over nieuwe dreigingen. Amazon, Anthropic, Apple, Google, Microsoft, OpenAI en anderen steunden die oproep.\n\nMinder aandacht ging naar SHA-256. Die hashfunctie beschermt opgeslagen wachtwoorden, digitale handtekeningen en de blockchain achter bitcoin.\n\nWiskundige Omer Goldzweig vond met commercieel beschikbare AI een collision: twee verschillende berichten met dezelfde hash, na 38 van de 64 rekenstappen.\n\nDe volledige functie houdt voorlopig stand. Dooms vraagt zich wel af wat krachtigere, gesloten modellen met dezelfde zwakte kunnen aanvangen.\n\nEén en dezelfde hashfunctie beveiligt de login bij je webshop, je digitaal ondertekende contract en je bitcoin.\n\nPS: Wil je zulke verhalen elke week ontleed zien? Volg 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #cybersecurity #cryptografie #postkwantum #AI #bitcoin",
   "url": "https://www.linkedin.com/feed/update/urn:li:share:7534353744377974784/",
