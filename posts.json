@@ -1,5 +1,68 @@
 [
  {
+  "date": "2026-12-05 17:50",
+  "text": "Op Buckingham Palace tekent Big Tech voor principes die het zelf mee formuleerde\n\nKoning Charles III stelde vrijdag tien principes voor AI-ontwikkeling voor: de Dumfries House Principles. Volgens POLITICO Europe werkte de Ditchley Foundation ze sinds september uit, samen met de AI-sector.\n\nGoogle DeepMind, OpenAI en Anthropic zaten mee aan tafel. Dat zijn precies de bedrijven waarvoor de principes moeten gelden.\n\nSommige punten zijn concreet. Bij ingrijpende beslissingen in zorg, justitie, onderwijs en veiligheid moet iedereen beroep kunnen aantekenen bij een mens. Kinderen en kwetsbare volwassenen krijgen extra bescherming.\n\nToch bindt de tekst niemand. Er is geen toezicht en er zijn geen sancties.\n\nOpenAI en Google DeepMind verwelkomden de principes meteen, met lof voor het leiderschap van de koning.\n\nPremier Andy Burnham wil via het Britse G20-voorzitterschap internationale afspraken over AI-regels maken. Volgens hem komt de G20-top van november 2027 al te laat.\n\nPS: Zulke verhalen ontleed ik elke week in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#BigTech #AI #AIregulering #verantwoordeAI #zelfregulering",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7535022867269263360/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-05 17:48",
+  "text": "OpenAI en Anthropic delen een cijfer dat ze anders geheim houden\n\nVorige maand publiceerde OpenAI-hoofdwetenschapper Jakub Pachocki hoe de pretraining loss van zijn modellen sinds GPT-3.5 daalde. Dat cijfer meet hoe goed een basismodel tekst voorspelt, en Pachocki stelde voor om er gezamenlijke limieten op te bouwen.\n\nAnthropic volgt nu met een eigen curve. Chief Science Officer Jared Kaplan plaatst er wel een kanttekening bij.\n\nLoss meet enkel de eerste trainingsfase, niet het reinforcement learning dat modellen nadien traint om te programmeren en problemen op te lossen. GPT-4.5 had een lagere loss dan o3, maar scoorde zwakker op een brede capaciteitsindex.\n\nEen limiet op loss alleen zou labs dus naar meer reinforcement learning duwen. Volgens Anthropic belonen net in die fase slecht ontworpen trainingsomgevingen het snelst ongewenst gedrag.\n\nKaplan pleit daarom voor meerdere meters, waaronder één die bijhoudt hoeveel AI het AI-onderzoek zelf versnelt. Beide labs hebben zich al geëngageerd om onafhankelijke evaluatoren intern te laten meekijken.\n\nPS: Wekelijks ontleed ik zulke AI-ontwikkelingen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #OpenAI #Anthropic #LLM",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7535022397595357184/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-05 17:46",
+  "text": "Bill Gates schrijft een AI-agenda voor het Congres\n\nBill Gates publiceerde vrijdag een open brief aan het nieuwe Amerikaanse Congres. Hij vraagt om AI de hoogste prioriteit te geven, met concrete wetten in de eerste 100 dagen.\n\nZijn plan telt zeven punten. Een greep:\n\nBelastingregels die menselijke arbeid bevoordelen boven automatisering, en sommige jobs, zoals lesgeven, voorbehouden aan mensen.\n\nVoorbereiding op grootschalig jobverlies, met overheidsingrepen op de schaal van de Grote Depressie of de coronacrisis.\n\nVerplichte veiligheidsevaluaties voor de krachtigste modellen vóór hun release, en een verbod op versies waarvan de beveiligingen te verwijderen zijn.\n\nFederale normen voor AI-companions die kinderen gebruiken, met leeftijdsverificatie.\n\nEen centraal orgaan dat het AI-beleid van alle federale agentschappen aanstuurt.\n\nGates vraagt ook samenwerking met China rond cyber- en biologische risico's. Hij wil daarin vooruitgang zien tegen de G7-top die Trump volgend jaar organiseert.\n\nPS: Elke week ontleed ik zulke ontwikkelingen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIbeleid #AI #AIregulering #BillGates #VerenigdeStaten",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7535021680289837056/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-05 17:35",
+  "text": "CIA, FBI en Landbouw: drie inbraken, één tool\n\nHackers met banden met China zitten volgens Amerikaanse functionarissen achter recente inbraken in systemen van de CIA, de FBI en het Amerikaanse ministerie van Landbouw.\n\nHet gemeenschappelijke spoor is Artex, een open-source AI-framework. Een Chinese ingenieur bracht het deze zomer uit als hulpmiddel voor cyberverdediging.\n\nArtex gebruikt geen nieuwe technieken. AI-agents automatiseren de stappen waar vroeger een menselijke hacker voor nodig was, en bestoken doelwitten met pogingen om bekende, niet-gedichte lekken te misbruiken.\n\nDaardoor gaan aanvallen veel sneller en op grotere schaal. Microsoft spreekt van enkele minuten tussen verkenning en toegang met verhoogde rechten. CrowdStrike zag één Chinese groep de tool inzetten tegen meer dan 200 organisaties wereldwijd.\n\nHoe diep de inbraken gingen, is nog onduidelijk. Volgens de FBI zetten aanvallers Artex al sinds augustus in, tegen organisaties over de hele wereld.\n\nPS: Wekelijks ontleed ik zulke AI-ontwikkelingen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #cybersecurity #AI #agenticAI #China #technologie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7535018961663356928/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-05 15:39",
+  "text": "Europa bouwt 800 datacenters, maar de cijfers blijven geheim\n\nSinds 2024 melden uitbaters aan de Europese Commissie hoeveel stroom en water hun datacenters verbruiken. Na lobbywerk van onder meer Microsoft en Amazon blijven die cijfers per site vertrouwelijk.\n\nNico Schmidt en zijn collega's van Investigate Europe deden daarom zelf het rekenwerk. Een jaar lang verzamelden ze gegevens over 2.900 bestaande en geplande datacenters in 32 landen, uit bouwplannen, commerciële bronnen en satellietbeelden.\n\nHet resultaat: als alle geplande projecten er komen, stijgt het stroomverbruik van 77 naar 733 TWh per jaar. Ter vergelijking: Duitsland verbruikte vorig jaar iets meer dan 500 TWh.\n\nMeer dan een op de vier geplande sites ligt in een regio met hoge waterstress. Bewoners die zich tegen zo'n project verzetten, krijgen vaak geen verbruikscijfers.\n\nDe Europese Commissie gaf geen reactie op de bevindingen. Volgens de Commissie kon dat niet omdat ze de gebruikte berekeningsmethode niet kende.\n\nPS: Elke week ontleed ik zulke verhalen in de nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIbeleid #AI #datacenters #transparantie #duurzaamheid",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7534989866808352768/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-05 15:37",
+  "text": "Een Europese AI-server, maar nog geen Europese Nvidia\n\nHet Franse SiPearl en het Nederlandse Axelera AI lanceren samen een AI-server die volledig in Europa ontworpen is. Ze combineren de Rhea1-processor van SiPearl met vier Europa-accelerators van Axelera.\n\nHet doel: overheden, onderzoekscentra en bedrijven minder afhankelijk maken van niet-Europese technologie voor gevoelige AI-toepassingen.\n\nDe specificaties tonen hoe groot de achterstand nog is. Volgens The Register halen de accelerators ongeveer de rekenkracht van de Nvidia A100 uit 2020, met slechts een tiende van de geheugenbandbreedte. Daar staat een verbruik van 45 watt per chip tegenover.\n\nVoor grote taalmodellen is die bandbreedte een rem. Voor toepassingen zoals computer vision volstaat ze wel.\n\nDe server past in een breder plan. Beide bedrijven zitten ook in Æther, een consortium dat AI-gigafactories bouwt in de regio Straatsburg.\n\nDe eerste servers worden de komende dagen geleverd. Vanaf 2027 is de server breed beschikbaar.\n\nPS: Wekelijks ontleed ik zulke AI-ontwikkelingen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIinfrastructuur #AI #DigitaleSoevereiniteit #chips #Europa #AxeleraAI",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7534989315685150720/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-05 15:35",
+  "text": "Wat gebeurt er met je chats als een AI-bedrijf failliet gaat?\n\nCharacter.AI, de app waarop miljoenen mensen gesprekken voeren met chatbotpersonages, verkoopt zijn platform in een faillissementsveiling. De winnende bieder betaalt 32 miljoen dollar.\n\nIn die koop zitten ook de chats van gebruikers, gekoppeld aan profielnamen en IP-adressen. Rest of World beschrijft hoe mensen er gesprekken voerden over zelfbeschadiging, relaties en hun mentale gezondheid.\n\n42 Amerikaanse procureurs-generaal verzetten zich tegen de verkoop. De gebruikers zelf hebben geen inspraak en zien niets van de opbrengst.\n\nVoor Europese gebruikers is de les concreet: wat je in een chatbot typt, is voor het bedrijf een bezit. Bij een overname of faillissement wisselt het mee van eigenaar.\n\nKijk in de privacyvoorwaarden wat er bij een verkoop met je gegevens gebeurt. Onder de GDPR kan je vragen om ze te laten wissen, voor iemand anders ze koopt.\n\nPS: Wekelijks ontleed ik zulke verhalen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #privacy #GDPR #CharacterAI #chatbots",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7534988938114039808/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-05 15:34",
+  "text": "AI zoekt stroom, nu ook op open zee\n\nHet Amerikaanse Panthalassa stuurt binnenkort een stalen boei van 52 meter de Stille Oceaan op. Die zet golfbeweging om in elektriciteit en voedt daarmee de GPU's aan boord, zo bericht The Wall Street Journal.\n\nBinnenin werkt het als een stuwdam: golven pompen zeewater naar een reservoir, en dat water drijft een turbine aan. De data gaan via satellieten heen en weer.\n\nDe boei ligt niet verankerd en heeft geen kabel naar land. Zo omzeilt het bedrijf wat datacenters op land vertraagt: vergunningen, een aansluiting op het stroomnet en protest van buurtbewoners.\n\nInvesteerders zetten er fors op in. Panthalassa haalde net 250 miljoen dollar op, bij een waardering van 1,95 miljard.\n\nVoorlopig blijft het klein. Deze testversie levert zo'n 30 kilowatt. De commerciële Ocean 4 staat gepland voor 2027 en moet 200 kilowatt halen, ongeveer wat een kleine woonwijk verbruikt.\n\nPS: Wekelijks ontleed ik zulke AI-ontwikkelingen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIinfrastructuur #AI #datacenters #energie #golfenergie #duurzaamheid",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7534988578834006016/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-05 15:33",
+  "text": "De klok voor bitcoin tikt sneller door AI\n\nKorneel Delbeke beschrijft in De Standaard hoe de beveiliging van bitcoin onder druk komt. Kwantumcomputers waren al langer een bekende dreiging, al verwacht Google ze pas tegen 2032 krachtig genoeg.\n\nNieuw is de rol van AI. Met AI-modellen raken wiskundige problemen opgelost die lang als onoplosbaar golden. Volgens veiligheidsexpert Justin Drake kunnen gewone computers de encryptie daardoor misschien ook kraken.\n\nHet risico is concreet: wie de private sleutel afleidt uit de publieke, kan het geld stelen. Een centrale bank die het verlies opvangt, bestaat niet.\n\nCryptograaf Bart Preneel (KU Leuven) ziet toch geen reden tot paniek. Het probleem is gekend sinds de jaren 90 en er ligt een traject klaar om het op te lossen.\n\nDe moeilijkheid zit in de uitvoering: zonder centrale beheerder moet elke portefeuille mee. Negen bitcoinontwikkelaars, onder wie de Belg Pieter Wuille, plannen daarom een voorstel voor een nieuw digitaal handtekeningsysteem.\n\nPS: Elke week ontleed ik zulke AI-ontwikkelingen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #bitcoin #cybersecurity #kwantumcomputers #encryptie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7534988204744081408/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
   "date": "2026-12-05 09:00",
   "text": "Het masker van AI #55 staat online!\n\nDeze week draait alles om vertrouwen en verantwoording:\n🔐 De NSA en negen techgiganten slaan alarm over encryptie. Wat zit erachter?\n 🤷 Jensen Huang getuigt twee keer voor het Congres en herinnert zich opvallend weinig.\n 💧 Google bouwt in Farciennes verder zonder op de rechter te wachten.\n ⚖️ De MATCH Act: wie beslist over Europese chipmachines?\n 🧠 Mijn opiniestukken in Knack en De Morgen: politici moeten zeggen waar ze staan, en wij moeten benoemen wat AI echt doet.\n\nPlus een vraag voor jou: weet je waar jouw partij staat over AI?\n\n#AI #HetMaskerVanAI #Encryptie #Nvidia #ASML",
   "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534717006806290433/",
