@@ -1,5 +1,68 @@
 [
  {
+  "date": "2026-12-07 15:28",
+  "text": "China verbiedt wat deze fabrieken net verkopen\n\nK. Oanh Ha bezocht voor Bloomberg de fabrieken in de Chinese Pearl River Delta, waar seksdolls uitgroeien tot AI-companions met taalmodellen, sensoren en chatbot-apps.\n\nTegelijk verbiedt China AI-companions die verslaving of emotionele afhankelijkheid in de hand werken. Beijing stelt bovendien voor dat ontwikkelaars hun robots niet mogen ontwerpen om gebruikstijd of emotionele binding te maximaliseren.\n\nIn de fabrieken klinkt een ander verhaal. Irontech belooft een pop die zich met elke interactie verder afstemt op de voorkeuren van de gebruiker. Somnia Lab koppelt aan zijn seksrobot een app met punten en een leaderboard.\n\nOm binnen de regels te blijven, voegt Somnia tijdsherinneringen toe aan diezelfde app.\n\nGrand View Research verwacht dat de markt tegen 2033 bijna verdubbelt, tot 13,4 miljard dollar.\n\nPS: Wekelijks haal ik in 'Het masker van AI' het masker af van zulke ontwikkelingen: https://lnkd.in/eWX-BPpu\n\n#AIbeleid #AI #AIcompanions #China #regulering #generatieveAI",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7535711966074564608/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-07 15:27",
+  "text": "Economen voorspelden het voor anderen. Nu meten ze het bij zichzelf.\n\nJarenlang stelden economen gerust: AI maakt professionals goedkoper en dus meer gevraagd. De Financial Times beschrijft hoe die redenering nu hun eigen beroep treft.\n\nJason Furman, ooit topeconoom onder Obama, schat dat een tiental mensen met AI het meeste werk kan doen van zijn vroegere team van 35. Analyseren, schrijven, mailen: het takenpakket van een junior.\n\nClaudia Sahm, die onder hem werkte, sprak hem fel tegen. Toch geeft ze toe dat AI haar het inhuren van assistenten bespaart. \"Ik ben deel van het probleem.\"\n\nFurman sprak tientallen collega's. Geen van hen hield bij het aannemen van onderzoeksassistenten rekening met dat geruststellende effect.\n\nHet gaat om goed betaald werk: in het VK verdienen economieafgestudeerden na vijf jaar meer dan elke andere richting, behalve geneeskunde.\n\nJesús Fernández-Villaverde (University of Pennsylvania) verwacht dat de privésector straks de helft minder nieuwe doctors in de economie nodig heeft.\n\nPS: Wekelijks ontleed ik zulke AI-ontwikkelingen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#ToekomstVanWerk #AI #kenniswerk #economie #arbeidsmarkt #generatieveAI",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7535711526935105536/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-07 15:25",
+  "text": "Claude hielp bij de diefstal, en daarna bij het onderzoek\n\nBloomberg Businessweek reconstrueert hoe de CTO van de Deense startup Float met Claude Code de volledige codebase van zijn werkgever naar privé-accounts kopieerde. Een \"kill switch\" moest daarna alle sporen wissen.\n\nHet verhaal steunt op meer dan 15.000 prompts uit elf maanden. Het model voerde de opdrachten uit, ook die om bewijs te verwijderen.\n\nHet wissen lukte niet volledig. In verborgen mappen op de laptop vond medeoprichter Victor Grabow 3 gigabyte aan logbestanden van Claude.\n\nGrabow liet die analyseren door zijn eigen Claude-agent. Die reconstrueerde de lijst met meegenomen bestanden, bruikbaar voor juridische stappen.\n\nVan de diefstal merkten de oprichters maandenlang niets. Het ontslag kwam er pas toen de CTO promotionele cloudtegoeden ter waarde van tot 100.000 dollar had aangesproken.\n\nVolgens Anthropic schond een deel van de verzoeken de gebruiksvoorwaarden. In een test voerde een nieuwere versie van Claude dezelfde kill switch-prompts niet uit.\n\nPS: Zulke verhalen ontleed ik elke week in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#ToekomstVanWerk #AI #ClaudeCode #AIgovernance #insiderthreat #generatieveAI",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7535711110746767362/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-07 15:23",
+  "text": "Eerst de robotwolf, later de regels\n\nChina toonde vorige week een humanoïde robotsoldaat van staatsbedrijf Norinco. De militaire zender van CCTV bracht hem in beeld in aanloop naar Airshow China in Zhuhai.\n\nDe robot kruipt vooruit, plaatst een springlading en geeft handsignalen aan drie vierpotige \"robotwolven\". Een kleinere robotwolf kan explosieven dragen voor zelfmoordaanvallen en het achtervolgen van doelen.\n\nVoorlopig stuurt een mens de robot nog aan, onder meer via een draagbaar pak dat elke beweging in realtime overbrengt. Volgens een Chinese militaire expert werkt het systeem nog niet volledig autonoom.\n\nTwee weken eerder sloten 128 landen in Genève hun VN-overleg over autonome wapens af zonder bindende regels, hoewel bijna 100 landen een verdrag vroegen.\n\nHet resultaat: de afspraak om tegen 2028 verder te werken aan een mogelijk akkoord. Intussen staat de robotsoldaat al op een internationale beurs.\n\nPS: Elke week neem ik zulke AI-ontwikkelingen onder de loep in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #autonomewapens #robotica #China #defensie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7535710660651954176/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-07 15:22",
+  "text": "De NSA wil meekijken met AI-onderzoek naar encryptie\n\nDe Amerikaanse NSA overweegt strenge regels voor AI-bedrijven die met hun modellen zwakke plekken in encryptie opsporen, meldt Reuters. Dat is de versleuteling die je bankapp, e-mails en online betalingen beveiligt.\n\nOp tafel ligt onder meer een verplichte veiligheidsmachtiging voor onderzoekers. Ook zou de NSA belangrijke ontdekkingen als eerste te zien krijgen, en gewone gebruikers zouden minder ruimte krijgen om AI-modellen op encryptie in te zetten.\n\nGoogle, OpenAI en Anthropic hebben dat onderzoek op vraag van de NSA al stilgelegd. Bij Anthropic staat het sinds oktober in de wachtstand.\n\nDe aanleiding: vorige week maakten de NSA en techbedrijven bekend dat belangrijke cryptografische protocollen zwakker zijn dan gedacht. De bitcoinkoers zakte meteen.\n\nCritici wijzen erop dat buitenlandse labs gewoon kunnen doorwerken. OpenAI en Anthropic schrijven zelf dat Amerikaanse labs niet de enige onderzoekslabs zijn.\n\nAls de regels er komen, worden het de strengste Amerikaanse beperkingen op cryptografie sinds de jaren 90.\n\nPS: Zulke verhalen ontleed ik elke week in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIbeleid #AI #NSA #encryptie #cryptografie #cybersecurity",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7535710352932519936/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-06 20:04",
+  "text": "De ECB rekent: snel of traag met AI\n\nECB-vicevoorzitter Boris Vujčić bracht in Parijs een concrete berekening mee. Volgens ECB-schattingen kan een snelle en brede invoering van AI de productiviteitsgroei in de eurozone tien jaar lang met 0,3 tot 0,4 procentpunt per jaar verhogen.\n\nGaat de invoering trager, dan valt die winst ongeveer de helft lager uit.\n\nDat verschil weegt zwaar. De productiviteitsgroei in de eurozone is al jaren zwak en de beroepsbevolking krimpt.\n\nDe invoering is al bezig. Meer dan de helft van de werknemers in de eurozone gebruikt AI op het werk, dubbel zoveel als in 2024. De typische gebruiker zegt zo'n drie uur per week te besparen.\n\nVujčić verwees naar de jaren negentig en 2000, toen Europa digitale technologie te traag op grote schaal invoerde. Dit jaar gaat al ongeveer 10 procent van de investeringen van bedrijven in de eurozone naar AI.\n\nPS: Wekelijks zet ik zulke cijfers in context in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#ToekomstVanWerk #AI #productiviteit #ECB #Europa #generatieveAI",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7535418909248655360/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-06 20:01",
+  "text": "AI is nu een verkiezingsthema in Frankrijk\n\nVijf maanden voor de Franse presidentsverkiezingen debatteerden vijf kandidaten in Parijs over AI. Over één ding zijn ze het eens: Frankrijk moet zich voorbereiden op een economische en sociale omwenteling.\n\nOver de aanpak verschillen ze sterk. Gabriel Attal stelt een Europees plan van 200 miljard euro over tien jaar voor en wil 20 miljoen mensen leren werken met AI.\n\nMarine Le Pen wil niet wachten op alle 27 lidstaten. Zij zet in op een soeverein fonds met spaargeld van gezinnen en meer overheidsopdrachten voor Franse bedrijven.\n\nRaphaël Glucksmann waarschuwt dat Frankrijk een Amerikaanse of Chinese \"kolonie\" dreigt te worden. Édouard Philippe kiest voor Europese samenwerking en eenvoudigere regels, met behoud van essentiële waarborgen.\n\nBruno Retailleau wil uitzonderingen op de AI Act en de GDPR. Volgens hem kan AI 150.000 ambtenarenjobs overbodig maken.\n\nOndertussen ligt er al 109 miljard euro aan beloofde investeringen in datacenters op tafel, verspreid over zo'n 63 locaties.\n\nPS: Elke week ontleed ik zulke ontwikkelingen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIbeleid #AI #Frankrijk #DigitaleSoevereiniteit #AIAct #Europa",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7535418225166184448/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-06 19:59",
+  "text": "Eerst testen, dan lanceren: het voorstel van MI6\n\nBlaise Metreweli, hoofd van de Britse buitenlandse inlichtingendienst MI6, waarschuwde zaterdag in Doha voor de \"potentieel catastrofale risico's\" van AI.\n\nHaar concrete voorstel: techbedrijven geven onafhankelijke evaluatoren toegang tot AI-systemen vóór de release, niet erna. Zo werkt het al bij luchtvaart en nieuwe medicijnen.\n\nOpvallend is wie dit zegt. Een spionagechef koppelt AI aan Russische desinformatie, sabotage en escalatie, en pleit voor een mens op het beslissingsmoment. Autonomie krijgen systemen volgens haar pas stap voor stap, onder toezicht.\n\nZe wees ook op de kloof in middelen. Wereldwijd gaat jaarlijks meer dan £2 biljoen naar AI. Het Britse AI Security Institute krijgt £80 miljoen per jaar, zowat 0,004% daarvan.\n\nHet VK werkt nu voorstellen uit om AI-ontwikkeling in te perken, voor zijn G20-voorzitterschap volgend jaar.\n\nPS: Wekelijks ontleed ik zulke AI-ontwikkelingen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #AIregulering #desinformatie #cybersecurity #MI6",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7535417650898989057/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-06 19:57",
+  "text": "Twee AI-bedrijven melden zwakheden in encryptie, maar geven geen details\n\nOnderzoekers van Anthropic en OpenAI stuitten tijdens tests van nog niet uitgebrachte modellen op zwakheden in veelgebruikte cryptografie. Dat melden beide bedrijven in een gezamenlijke verklaring van 5 december.\n\nWelke algoritmen het betreft, zeggen ze niet. Volgens de verklaring zitten de zwakheden in de onderliggende wiskunde en vormen ze geen directe bedreiging. Ook de NSA en CISA zien geen onmiddellijk, wijdverspreid gevaar.\n\nDe postquantumstandaarden van NIST vallen er niet onder, omdat die op andere wiskunde steunen.\n\nToch roepen de NSA, het Britse NCSC en bedrijven als Apple, Google en Microsoft op om sneller over te stappen op die standaarden.\n\nVoor gewone gebruikers volstaat het om software up-to-date te houden. Organisaties beginnen best nu met een overzicht van welke cryptografie ze waar gebruiken.\n\nCloudflare heeft zijn eigen deadline voor die overstap al vervroegd van 2029 naar 2027.\n\nPS: Zulke verhalen ontleed ik elke week in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #cybersecurity #encryptie #postquantum #Anthropic #OpenAI",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7535417139856347136/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
   "date": "2026-12-05 17:50",
   "text": "Op Buckingham Palace tekent Big Tech voor principes die het zelf mee formuleerde\n\nKoning Charles III stelde vrijdag tien principes voor AI-ontwikkeling voor: de Dumfries House Principles. Volgens POLITICO Europe werkte de Ditchley Foundation ze sinds september uit, samen met de AI-sector.\n\nGoogle DeepMind, OpenAI en Anthropic zaten mee aan tafel. Dat zijn precies de bedrijven waarvoor de principes moeten gelden.\n\nSommige punten zijn concreet. Bij ingrijpende beslissingen in zorg, justitie, onderwijs en veiligheid moet iedereen beroep kunnen aantekenen bij een mens. Kinderen en kwetsbare volwassenen krijgen extra bescherming.\n\nToch bindt de tekst niemand. Er is geen toezicht en er zijn geen sancties.\n\nOpenAI en Google DeepMind verwelkomden de principes meteen, met lof voor het leiderschap van de koning.\n\nPremier Andy Burnham wil via het Britse G20-voorzitterschap internationale afspraken over AI-regels maken. Volgens hem komt de G20-top van november 2027 al te laat.\n\nPS: Zulke verhalen ontleed ik elke week in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#BigTech #AI #AIregulering #verantwoordeAI #zelfregulering",
   "url": "https://www.linkedin.com/feed/update/urn:li:share:7535022867269263360/",
