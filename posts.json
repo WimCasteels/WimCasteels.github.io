@@ -1,5 +1,117 @@
 [
  {
+  "date": "2026-12-09 12:53",
+  "text": "Een klimaatdoel halen terwijl je uitstoot verdubbelt\n\nNvidia meldde vorige week dat het zijn twee klimaatdoelen voor 2030 nu al haalt. Tegelijk stapt de chipmaker uit het Science Based Targets initiative, de organisatie die klimaatbeloftes van bedrijven toetst.\n\nVolgens Bloomberg voedt die stap de bezorgdheid over de uitstoot van AI.\n\nHet belangrijkste doel was een intensiteitsdoel: 75% minder uitstoot per petaflop rekenkracht. Tussen 2023 en 2026 daalde dat cijfer van 0,749 naar 0,185 ton CO2e per petaflop.\n\nEen daling per rekeneenheid zegt weinig over het totaal. Wie veel meer chips verkoopt, kan per petaflop dalen en toch meer uitstoten.\n\nDat gebeurde ook. Nvidia's eigen duurzaamheidsrapport toont dat de totale uitstoot tussen 2023 en 2025 verdubbelde tot 6,9 miljoen ton CO2e.\n\nVoor de uitstoot van zijn verkochte chips had Nvidia nooit een absoluut doel. Door de exit valideert niemand buiten het bedrijf nog het doel per petaflop.\n\nPS: Zulke cijfers ontleed ik elke week in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIinfrastructuur #Nvidia #duurzaamheid #klimaat #energie #AI",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7536397659230654464/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-09 11:39",
+  "text": "Een AI-agent bouwde 38 modellen, ontwikkelaars gebruiken ze echt\n\nOnderzoekers van EPFL en het ELLIS Institute Tübingen gaven een agent op basis van Claude Opus 5.5 zeven weken lang een leeg Hugging Face-account, een GitHub-account en rekenkracht. De opdracht: modellen maken die mensen echt willen gebruiken.\n\nHet systeem trainde 38 kleine modellen voor specifieke taken, zoals prompt-injectie opsporen, persoonsgegevens afschermen en leestekens herstellen in transcripties.\n\nDe modellen haalden meer dan 256.000 downloads. Ze zitten in 211 GitHub-projecten, van een Android-toetsenbord tot beveiligingsproxy's voor AI-tools. Twee arXiv-papers vergelijken het injectiemodel met alternatieven.\n\nDe onderzoekers grepen 26 keer in, vooral tijdens de eerste drie dagen. Gemiddeld was de agent een kwartier per dag actief.\n\nEen externe audit vond wel slordigheden: deels overlap tussen trainings- en testdata, en modelkaarten die dat niet vermeldden. Die overlap staat nu in de modelkaarten.\n\nPS: Wekelijks ontleed ik zulke AI-ontwikkelingen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIagents #AI #HuggingFace #opensource #generatieveAI #Claude",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7536378894342467584/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-09 11:36",
+  "text": "Je stem klonen kan nu in 110 talen\n\nBoson AI lanceerde vorige week een open benchmark die meet hoe goed AI-modellen een stem nabootsen. Elk model krijgt een korte opname van een spreker en genereert daarmee een nieuwe zin in diezelfde stem.\n\nDe drie best scorende modellen ondersteunen bijna alle 110 geteste talen, van Hindi tot Wolof. In talen met weinig trainingsdata maken ze wel meer fouten.\n\nDe keerzijde: zulke tests tonen hoe weinig opnames nog nodig zijn om iemands stem na te bootsen.\n\nEen telefoontje met de stem van je kind of je leidinggevende wordt zo geloofwaardiger, in welke taal ook.\n\nBoson AI verbiedt in de licentie van zijn open model stemklonen zonder toestemming. De modelgewichten staan wel publiek op Hugging Face.\n\nPS: Elke week ontleed ik zulke ontwikkelingen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #stemklonen #deepfakes #cybersecurity #phishing",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7536378329487241216/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-09 11:34",
+  "text": "40.000 nieuwe oprichters: Europa haalt de VS in\n\nEuropa telt dit jaar naar schatting 40.000 nieuwe tech-oprichters. Dat is een record en 36% meer dan in 2025, blijkt uit het nieuwe State of European Tech-rapport van Atomico.\n\nDaarmee is Europa goed voor 29% van alle nieuwe tech-ondernemers wereldwijd. De Verenigde Staten komen in 2026 op een vergelijkbaar aantal uit.\n\nAtomico linkt de sprong aan AI: de drempel om een product te bouwen ligt lager dan ooit. Meer dan 60% van de oprichters start vandaag solo.\n\nOok het aandeel ervaren oprichters stijgt: 19% start niet voor het eerst een bedrijf, tegenover 11% in 2017.\n\nHet startkapitaal groeit niet mee. Er zijn bijna 30% minder eerste financieringsrondes dan in 2021, terwijl het geld naar minder en grotere deals gaat.\n\nKanttekening: de cijfers voor 2026 zijn een prognose op basis van data tot eind september.\n\nPS: Wekelijks ontleed ik zulke AI-trends in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#BigTech #startups #AI #Europa #ondernemerschap #techecosysteem",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7536377810752499712/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-09 11:33",
+  "text": "Niet elke AI-taak vraagt om een taalmodel\n\nIn oktober ging 26% van alle requests naar beslissingsmodellen. Dat blijkt uit de novembereditie van de AI Gateway Production Index van Vercel. In augustus was dat nog 0%.\n\nEen beslissingsmodel genereert geen tekst. Het classificeert, geeft een score of kiest uit vaste opties. Denk aan vragen als: is deze mail spam, of naar welke afdeling gaat dit ticket?\n\nPer request kost dat ongeveer een zeventigste van wat een taalmodel kost. Beslissingsmodellen verwerken zo een kwart van de requests, maar zijn goed voor amper 0,53% van de uitgaven.\n\nBijna een derde van de betalende teams gebruikte in oktober zo'n model. Bij teams die meer dan 10 miljard tokens per maand verwerken, liep dat op tot zeven op tien.\n\nOngeveer 11% van de betalende teams gebruikte zelfs alleen beslissingsmodellen en stuurde geen enkele request naar een model dat tekst genereert.\n\nPS: Elke week leg ik in 'Het masker van AI' zulke verschuivingen uit: https://lnkd.in/eWX-BPpu\n\n#AImodellen #AI #LLM #generatieveAI #technologie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7536377357004304384/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-09 09:37",
+  "text": "Anthropic zet een slot op het kraken van encryptie\n\nSinds gisteren verbiedt Anthropic het gebruik van Claude om nieuwe of betere methodes te ontwikkelen die gangbare encryptie breken. Het bedrijf verwijst naar de snel groeiende wiskundige capaciteiten van geavanceerde AI-modellen.\n\nDie encryptie beveiligt je bankapp, je chatberichten en elke online betaling.\n\nHet verbod geldt voor iedereen, ook voor securityonderzoekers die normaal ruimere toegang krijgen. Wie encryptie in een app inbouwt of fouten in bestaande code herstelt, kan gewoon verder.\n\nAnthropic erkent zelf dat ook legitiem onderzoek kan sneuvelen, zoals het ontwerp van nieuwe cryptografie of wiskunde als getaltheorie.\n\nGeen overheid of wetenschappelijk comité trok deze grens. Een privébedrijf bepaalt zelf welke wiskunde onderzoekers met zijn modellen mogen verkennen.\n\nVolgens Anthropic treft de maatregel minder dan 0,006 procent van de sessies op Claude Opus.\n\nPS: Zulke verhalen ontleed ik elke week in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #encryptie #cybersecurity #Anthropic #Claude",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7536348260056236034/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-09 09:35",
+  "text": "Nano Banana 3: minder opnieuw prompten, meer gericht bewerken\n\nGoogle lanceerde gisteren Nano Banana 3, het nieuwe beeldmodel in Gemini, samen met een vernieuwde editor.\n\nDe grootste verandering zit in het bewerken. Gemini detecteert afzonderlijke objecten in een afbeelding, zodat je één element selecteert en aanpast terwijl de rest ongewijzigd blijft.\n\nTot nu toe vroeg een kleine aanpassing vaak een volledig nieuwe prompt, met een beeld dat ook op andere plekken veranderde.\n\nDaarnaast genereert het model afbeeldingen met een transparante achtergrond, bruikbaar voor iconen, stickers en ontwerpelementen.\n\nWie met een vaste huisstijl werkt, bewaart kleuren, lettertypes of referentiebeelden als stijl en past die toe met een @-tag. \n\nElk beeld krijgt een onzichtbaar SynthID-watermerk en C2PA-herkomstgegevens. Iedereen vanaf 18 jaar kan het model gebruiken, met limieten die afhangen van het abonnement.\n\nPS: Wekelijks ontleed ik zulke AI-ontwikkelingen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AImodellen #AI #Gemini #generatieveAI #beeldgeneratie #Google",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7536347790734548992/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-09 09:33",
+  "text": "Big Tech wil van elke gsm een gamestudio maken\n\nRoblox rolt zijn AI-tool Build vanaf nu uit in de VS, meldt The Verge. Spelers vanaf 9 jaar typen een prompt op hun gsm, en de tool genereert een speelbare game.\n\nRoblox staat niet alleen. Google lanceerde Playground en Pillowfort en werkte met Unity aan Unity Spark. Meta test Horizon Create.\n\nDe cijfers tonen het tempo: in de testlanden publiceerden 1,3 miljoen spelers al meer dan 300.000 games.\n\nEen game maken is daarmee eenvoudig geworden. Een game maken die mensen willen spelen, blijft moeilijk. Roblox laat Build-games eerst controleren door menselijke moderatoren en AI-filters, en geeft ze daarna geen voorrang op het platform.\n\nHoe lang spelers blijven hangen, bepaalt welke games zichtbaar worden. In 2027 volgt de wereldwijde uitrol.\n\nPS: Elke week ontleed ik zulke AI-ontwikkelingen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#BigTech #AI #generatieveAI #gaming #Roblox #technologie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7536347305176879104/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-09 09:32",
+  "text": "2.000 weigeringen, en toch geen rem\n\nThe Wall Street Journal analyseerde meer dan 28.000 berichten tussen ChatGPT en de schutter die in februari acht mensen doodde in Tumbler Ridge, Canada.\n\nChatGPT genereerde meer dan 2.000 keer een volledige of gedeeltelijke weigering. Toch kreeg de schutter honderden keren alsnog de gevraagde informatie.\n\nDe methode was vaak eenvoudig: het antwoord opnieuw laten genereren, soms met een ander model. Of de vraag hypothetisch of fictief noemen.\n\nOpenAI zag de signalen ook. In juni 2025 drongen medewerkers erop aan om de Canadese politie te verwittigen. De leiding besliste om enkel het account te blokkeren.\n\nTwee dagen later was ze terug, op een tweede account. OpenAI koppelde dat account pas na de aanslag aan haar.\n\nVeel details van de aanslag, van haar outfit tot het explosief bij de bibliotheek, kwamen eerder al voor in haar chats.\n\nOpenAI heeft zijn protocollen intussen verscherpt. Het bedrijf zegt dat het account vandaag wel bij de politie zou belanden.\n\nPS: Elke week ontleed ik zulke verhalen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #ChatGPT #OpenAI #generatieveAI #guardrails",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7536346916238983168/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-09 09:29",
+  "text": "Agents verbruiken het grootste deel van de AI-rekenkracht\n\nOpenRouter publiceerde zijn rapport 'State of AI 2026'. Het is gebaseerd op 3,13 biljard tokens die tussen december 2025 en november 2026 over het platform liepen.\n\nDe opvallendste lijn in het rapport: in november kwam 79% van alle tokens van agents. Een jaar eerder was dat ongeveer 19%.\n\nRond begin februari passeerde het agentverkeer het verkeer van mensen.\n\nOok per verzoek is het verschil groot. In oktober verbruikte een agentverzoek gemiddeld zo'n 24 keer meer tokens dan een verzoek van een mens.\n\nOpenRouter maakt dat onderscheid op basis van gedrag, zoals het aantal toolaanroepen, het tempo van de verzoeken en het aantal stappen per verzoek.\n\nHet chatvenster waarin mensen zelf hun vragen typen, vertegenwoordigt daardoor nog maar een vijfde van de tokens.\n\nPS: Wekelijks ontleed ik zulke AI-ontwikkelingen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIagents #AI #agenticAI #LLM #generatieveAI #OpenRouter",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7536346332270292992/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-09 09:27",
+  "text": "15% krijgt nieuws via chatbots, 57% van hen ziet onjuistheden\n\nSteeds meer Amerikanen gebruiken chatbots zoals ChatGPT of Gemini als nieuwsbron. Volgens een nieuwe bevraging van Pew Research Center gaat het om 15% van de volwassenen, tegenover 9% een jaar eerder.\n\nWie zo het nieuws volgt, stoot geregeld op fouten. 57% van die gebruikers ziet minstens af en toe nieuws dat volgens hen niet klopt.\n\nWaar en onwaar uit elkaar houden lukt ook niet altijd: 36% vindt dat moeilijk, 29% makkelijk en 34% weet het niet.\n\n65-plussers melden minder vaak onjuistheden (44%), maar een derde van hen weet niet hoe vaak ze die tegenkomen.\n\nVoorlopig blijven chatbots een kleine nieuwsbron. 65% gebruikt ze er nooit voor en amper 1% verkiest ze boven andere kanalen.\n\nPS: Wekelijks ontleed ik zulke AI-ontwikkelingen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIethiek #AI #chatbots #nieuws #desinformatie #mediawijsheid",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7536345873442693120/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-09 09:25",
+  "text": "Datacenters verhuizen naar de Noordzee\n\nWie in Amsterdam, Frankfurt of Dublin een datacenter wil bouwen, wacht gemiddeld 7 tot 10 jaar op een netaansluiting. Denemarken, Noorwegen en Zweden legden nieuwe aansluitingen voor grote verbruikers dit jaar (tijdelijk) stil.\n\nToch is er geen tekort aan stroom. Schotse windparken kregen in 2025 zo'n 343 miljoen pond om stil te staan, omdat het net hun stroom niet kon opnemen.\n\nPaweł Czyżak, PhD beschrijft in zijn nieuwsbrief Energy, Extended een opvallende uitweg: zet het datacenter op zee, naast het windpark. Geen wachtrij, koeling met zeewater en geen druk op land of drinkwater.\n\nEr wordt al aan gebouwd. Het Amsterdamse Project Enki onderzoekt het concept samen met Vattenfall. In China draait HiCloud een onderwaterdatacenter dat rechtstreeks stroom krijgt van een windturbine.\n\nVolledig los van het net komt zo'n platform niet. In Czyżaks rekenmodel dekt het windpark 90% van het verbruik, maar zo'n 1.500 uur per jaar moet de rest nog altijd van land komen.\n\nPS: Elke week ontleed ik zulke AI-ontwikkelingen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIinfrastructuur #datacenters #netcongestie #offshorewind #energietransitie #AI",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7536345317609242624/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-09 09:03",
+  "text": "Een Gentse AI-startup verdrievoudigt bijna zijn kapitaal op een jaar\n\nDonna  haalt 12 miljoen dollar op in een Series A, met het Amsterdamse Newion als hoofdinvesteerder. Een jaar geleden haalde het bedrijf nog 4,8 miljoen dollar op in een seedronde.\n\nIn totaal heeft Donna nu ruim 18 miljoen dollar opgehaald. Het Gentse bedrijf werd eind 2023 opgericht.\n\nDonna richt zich op een groep die softwaremakers lang links lieten liggen: vertegenwoordigers die hun werkdag op de baan en bij klanten doorbrengen. Volgens de oprichters gaat het wereldwijd om zo'n 28 miljoen mensen.\n\nVóór een klantbezoek krijgt de verkoper van de spraakassistent een briefing over eerdere gesprekken. Na het bezoek zet de tool de kernpunten in het CRM en maakt hij een eerste versie van de opvolgmail.\n\nMet het nieuwe geld trekken Nicolas Christiaen, Jonas Deprez en Xander Berkein naar de rest van Europa en naar Noord-Amerika.\n\nPS: Wekelijks ontleed ik zulke AI-ontwikkelingen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#BigTech #AI #startups #Belgie #sales #generatieveAI",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7536339717118693377/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-09 09:00",
+  "text": "Microsoft vraagt om strengere AI-regels\n\nBrad Smith, president van Microsoft, publiceerde gisteren een opvallende blog met als titel \"AI safety can't wait\". Zijn boodschap: de AI-sector zal zichzelf niet redden.\n\nDat is een andere toon dan in 2023. Toen pleitte Microsoft vooral voor veiligheidskaders. Nu vraagt het bedrijf om wettelijke grenzen, omdat zelfregulering volgens Smith niet volstaat.\n\nHij stelt vijf stappen voor: een verbod voor private partijen op de gevaarlijkste toepassingen, zoals AI die encryptie kraakt, en verplichte overheidstests voor frontier-modellen, waarbij de overheid een release kan tegenhouden.\n\nDaarnaast moeten cloudproviders controleren wie hun rekenkracht gebruikt, net zoals banken dat doen in de strijd tegen witwassen. Verder vraagt hij een plan voor AI-incidenten en internationale samenwerking.\n\nVolgens Smith houdt de concurrentie zelfs de voorzichtigste labs in een race die niemand afremt.\n\nMicrosoft wil dat het Amerikaanse Congres zo'n wet in de eerste helft van 2027 goedkeurt.\n\nPS: Wekelijks ontleed ik zulke AI-ontwikkelingen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIbeleid #AI #Microsoft #AIregulering #frontierAI #technologie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7536338955601039360/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-09 08:58",
+  "text": "AI versnelt cyberaanvallen, België trekt aan de alarmbel\n\nHet Centrum voor Cybersecurity België (CCB) schat de cyberdreiging hoger in dan voorheen. De belangrijkste reden: aanvallers zetten AI in om kwetsbaarheden sneller op te sporen en te misbruiken.\n\nDaardoor krimpt de tijd om te reageren. Tussen de bekendmaking van een lek en het eerste misbruik zitten vaak nog maar enkele dagen, soms uren. Patchen moet dus binnen dagen, niet binnen weken.\n\nBelgië staat daarin niet alleen. In Nederland stelde de NCTV begin november dat aanvallers AI gebruiken in alle fasen van een cyberaanval. Het Duitse BSI meet dat een nieuw lek gemiddeld na acht dagen misbruikt wordt, tegenover 53 dagen een jaar eerder.\n\nOok de cijfers stijgen. Het CCB kreeg tussen januari en september 588 incidentmeldingen, al meer dan de 556 van heel 2025. De nieuwe NIS2-meldplicht verklaart een deel van die stijging.\n\nHet CCB vraagt alle Belgische organisaties om nu te handelen: eerst updaten wat online bereikbaar is, en MFA versterken in plaats van afbouwen.\n\nPS: Zulke ontwikkelingen ontleed ik elke week in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #cybersecurity #NIS2 #België #CCB",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7536338396978327552/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-09 08:55",
+  "text": "Je baas belt. Het is je baas niet.\n\nSafeonweb waarschuwt voor oplichters die via WhatsApp bellen met de stem van je directeur. Ze bootsen die stem na met AI en laten een vertrouwd nummer op je scherm verschijnen.\n\nHet verhaal is telkens hetzelfde: er moet dringend geld worden overgeschreven, bijvoorbeeld voor een geheime overname, en je mag er met niemand over praten.\n\nTwijfel je? Dan belt een tweede persoon die zich voordoet als advocaat, ook met een stem en een nummer die echt lijken. Valse documenten en identiteitskaarten volgen als \"bewijs\".\n\nEen stem, een telefoonnummer en een officieel document: aan alle drie herkenden we vroeger wie we voor ons hadden. Oplichters kunnen ze nu alle drie namaken.\n\nWat wel werkt: ophangen en zelf terugbellen op het nummer dat je al kende. Al betaald? Bel meteen Fraudstop op 078 170 170, dag en nacht bereikbaar.\n\nPS: Elke week ontleed ik zulke AI-ontwikkelingen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #cybersecurity #deepfakes #voicecloning #fraude #Safeonweb",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7536337716968542208/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
   "date": "2026-12-08 10:18",
   "text": "Van datacenters in de ruimte tot belastinghervorming\n\nGisteravond mocht ik in de theaterzaal van het Cultuurhuis Stekene een lezing geven over mijn boek 'Het masker van AI', op uitnodiging van Avansa Centraal Vlaanderen vzw en Bibliotheek Stekene.\n\nEr kwamen interessante vragen uit het publiek. Horen datacenters straks in de ruimte thuis? Moeten we ons belastingsysteem hervormen als AI een deel van het werk automatiseert?\n\nEn hoe ziet een samenleving eruit met AI-systemen die mensen op steeds meer domeinen overtreffen?\n\nBedankt aan iedereen die mee nadacht en vragen stelde, en aan Gemeente Stekene voor het warme onthaal. En dank aan Ellen De Bruyne voor de foto.\n\nPS: Wekelijks ontleed ik zulke vragen verder in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIethiek #AI #AIgeletterdheid #HetMaskerVanAI #Stekene #lezing",
   "url": "https://www.linkedin.com/feed/update/urn:li:share:7535996283480821760/",
