@@ -1,5 +1,61 @@
 [
  {
+  "date": "2026-12-11 17:39",
+  "text": "Terug naar offline, op advies van de NAVO\n\nTõnis Saar, directeur van het NAVO-centrum voor cyberdefensie in Tallinn, raadt aan om je meest kritieke gegevens offline te bewaren. \n\nZijn redenering: AI maakt complexe aanvallen goedkoper. Voor datadiefstal, financiële fraude en desinformatiecampagnes waren vroeger grote teams van hackers nodig. Nu volstaat een kleine groep met de juiste tools.\n\nSaar zet ook vraagtekens bij het Internet of Things. Elke koelkast, lamp of thermostaat die online gaat, is een extra toegangspoort.\n\nZijn advies richt zich tot particulieren, bedrijven en overheden. Een externe harde schijf in een lade, losgekoppeld van elk netwerk, is vanop afstand niet te bereiken.\n\nPS: Elke week ontleed ik zulke ontwikkelingen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #cybersecurity #InternetOfThings #NAVO #privacy",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7537194355640451072/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-11 17:37",
+  "text": "Hoe een Chinese beursgang Beijings chipplannen op de proef stelt\n\nDeepSeek mikt bij zijn beursgang in Shanghai op een waardering van ongeveer 250 miljard dollar, meldt Reuters. In oktober werd het bedrijf nog op zo'n 90 miljard dollar geschat.\n\nDie sprong valt samen met strengere regels uit Washington. Nieuwe Amerikaanse exportbeperkingen maken geavanceerde Nvidia-chips moeilijker te verkrijgen. Daarnaast treden de VS op tegen distillatie, een techniek waarbij ontwikkelaars modellen trainen op de antwoorden van sterkere modellen.\n\nDaardoor gebruikt DeepSeek steeds meer Chinese chips. Zo wordt het bedrijf een sleutelspeler in Beijings streven naar technologische zelfvoorziening. Het nationale AI-fonds van de Chinese staat investeerde in juni al mee.\n\nTegenover die waardering staat een jaaromzet van ongeveer 1 miljard dollar. Dat is een fractie van wat OpenAI en Anthropic binnenhalen.\n\nDeepSeek wil zijn beursaanvraag indienen tegen 6 februari. Halfweg 2027 blijkt dan hoeveel Chinese beleggers willen betalen voor een AI-bedrijf dat steeds meer op Chinese chips draait.\n\nPS: Wil je meer van deze verhalen? Elke week ontleed ik ze in de nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIbeleid #DeepSeek #China #chips #exportcontroles #AI",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7537193931680202752/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-11 17:36",
+  "text": "Proton zet een Zwitsers alternatief naast Claude Code en Codex\n\nProton, bekend van Proton Mail, lanceert Lumo Code: een open-source coding agent die bestanden bewerkt, commando's en tests uitvoert en elke wijziging ter controle toont.\n\nProton richt zich daarmee richt op ontwikkelaars die hun broncode en productideeën niet willen delen met bedrijven die mogelijk ook concurrenten zijn.\n\nLumo draait op servers in Zwitserland en de EU, onder Europese privacywetgeving. Lumo Code versleutelt verzoeken op je eigen toestel, de servers bewaren geen logs en Proton traint geen modellen op je data.\n\nWie wil, kan toch modellen van Anthropic of OpenAI koppelen of lokale modellen draaien via Ollama. Dan geldt wel het gegevensbeleid van de betreffende aanbieder.\n\nLumo Code werkt op macOS, Windows en Linux. Met de Lumo-modellen werken kan via het Ultra-abonnement, vanaf $39,99 per maand inclusief $50 aan API-tegoed.\n\nPS: Wekelijks ontleed ik zulke AI-ontwikkelingen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIbeleid #AIagents #digitalesoevereiniteit #privacy #softwareontwikkeling #AI",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7537193591543152641/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-11 17:34",
+  "text": "PyTorch wint, TensorFlow gaat in onderhoud\n\nGoogle bracht TensorFlow in 2015 uit als bibliotheek om AI-modellen te bouwen en te trainen. Vanaf versie 2.22 komen er geen nieuwe functies meer, alleen nog oplossingen voor kritieke bugs en updates van onderdelen waarop TensorFlow steunt.\n\nFacebook (nu Meta) bracht in 2017 PyTorch uit. Onderzoekers stapten massaal over: de code leest als gewoon Python en je kan een model stap voor stap bouwen en testen.\n\nGoogle paste TensorFlow in 2019 aan om die achterstand weg te werken. Toen was PyTorch al de standaard in AI-onderzoek.\n\nIn januari stopte Hugging Face met de ondersteuning van TensorFlow in Transformers, een van de meest gebruikte bibliotheken voor taalmodellen.\n\nGoogle zelf biedt intussen TorchTPU aan, zodat PyTorch-code ook op Googles eigen AI-chips draait.\n\nPS: Elke week ontleed ik zulke verschuivingen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIagents #AI #PyTorch #TensorFlow #Google #opensource",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7537193031293313024/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-11 17:32",
+  "text": "Wie beveiligt Europa als big AI de sloten levert?\n\nLaurence Van Elegem beschrijft in De Tijd een opvallende verschuiving: de AI-sector die het cyberrisico vergroot, bouwt nu ook het verdienmodel om dat risico te bestrijden.\n\nOpenAI haalde de voormalige topman van cybersecuritybedrijf Wiz binnen als chief revenue officer. Anthropic, Google en Nvidia zetten eveneens in op digitale defensie.\n\nZo groeit een nieuwe afhankelijkheid. Een handvol Amerikaanse bedrijven levert de modellen, de chips en straks ook de beveiliging waarop hele sectoren draaien.\n\nEuropese alternatieven bestaan. Het Gentse Aikido Security toont dat het kan, maar blijft eerder uitzondering dan regel.\n\nPS: Elke week ontleed ik zulke AI-verschuivingen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIbeleid #AI #cybersecurity #digitalesoevereiniteit #OpenAI #Europa",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7537192648676290560/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-11 17:30",
+  "text": "Microsofts codeermodel scoort als de top, voor een fractie van de prijs\n\nMicrosoft heeft MAI Code 2.1 uitgebracht, een AI-model voor programmeertaken in GitHub Copilot. Het benchmarkbureau Artificial Analysis geeft het een score van 53 op de Coding Agent Index. Dat is 14 punten meer dan de vorige versie van amper een maand geleden.\n\nDaarmee scoort het even hoog als GPT-6.2 Astra van OpenAI. Alleen Gemini 4 Neon, Claude Fable 5.2 en Claude Opus 5.5 scoren hoger.\n\nHet grote verschil zit in de prijs: gemiddeld 0,52 dollar per taak. Gemini 4 Neon scoort 6 punten hoger, maar kost 6,86 dollar per taak. Dat is ruim dertien keer zoveel.\n\nEr is wel een kanttekening. Die prijs is gebaseerd op een tijdelijk promotietarief.\n\nBovendien heeft MAI Code 2.1 gemiddeld 208 stappen per taak nodig. GPT-6.2 Astra haalt dezelfde score in 51 stappen.\n\nPS: Elke week zet ik zulke cijfers in context in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AImodellen #AI #Microsoft #GitHubCopilot #AIcoding #benchmarks",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7537192076812247041/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-11 17:27",
+  "text": "Open source groeit, AI zet het onder druk\n\nLibreOffice, het gratis alternatief voor Microsoft Office, haalde in november bijna 6 miljoen downloads. Een record, net als het aantal giften.\n\nJan Walraven ⁂ beschrijft in Apache hoe de zoektocht naar Europese digitale onafhankelijkheid open source in de lift zet.\n\nTegelijk brengt generatieve AI nieuwe problemen mee. Het kleine team achter SQLite, software die in browsers, apps en systemen van Airbus zit, krijgt een stroom aan AI-gegenereerde foutrapporten te verwerken.\n\nJuist of fout, elke melding vraagt analyse. Het team zet daarom zelf AI in om de meldingen te sorteren, maar mensen nemen de beslissing.\n\nOok het auteursrecht speelt mee: wie is eigenaar van code die een AI-model genereert, en mag je die zomaar open publiceren?\n\nNLnet, een belangrijke Europese financier van open source, verplicht projecten om te melden waar en hoe ze generatieve AI gebruiken, inclusief een log van de prompts.\n\nPS: Elke week ontleed ik zulke ontwikkelingen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIagents #opensource #AI #generatieveAI #digitalesoevereiniteit #auteursrecht",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7537191372345466880/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-10 20:45",
+  "text": "Wat AI-studenten bijdragen aan een citizen-science-app\n\nWoensdag waren we met de IT & AI-studenten van het tweede jaar van AP Hogeschool Antwerpen we te gast bij Cronos.AI.\n\nDaar hielden de studenten een generale repetitie van hun eindpresentatie. Voor het vak AI Project Analyse analyseerden ze wat er nodig is voor een update van de ATRAP-app voor het Koninklijk Museum voor Midden-Afrika .\n\nMet die app brengen burgers in Oeganda en DR Congo slakken in kaart. Sommige soorten kunnen een parasiet overdragen, dus het is belangrijk dat je de juiste soort herkent.\n\nDe teams zetten beeldherkenning in om slakken op foto's te determineren. Ze deden ook voorstellen om de app gebruiksvriendelijker te maken.\n\nIk ben trots op hoe ze hun werk voorstelden aan een publiek van professionals.\n\nBedankt Yorrick Schoonheydt en Rayen Ghordo om ons te ontvangen en voor de technische feedback. Bedankt ook Tine Huyse voor de feedback vanuit het museum. Zo krijgen de studenten input vanuit de praktijk en vanuit de opdrachtgever, net voor de finale.\n\n#Onderwijs #AI #Beeldherkenning #CitizenScience #GlobalHealth #HogerOnderwijs",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7536878770675392512/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
   "date": "2026-12-10 17:51",
   "text": "Geen ontslaggolf, wel ander werk\n\nHet UWV, de Nederlandse tegenhanger van VDAB en RVA samen, onderzocht voor het eerst hoe werkloosheidsuitkeringen, vacatures en werkgelegenheid evolueren in beroepen die sterk blootstaan aan AI.\n\nBij klantcontactmedewerkers, controllers, financieel analisten, marketeers en creatieve beroepen zoals vertalers en fotografen stijgt het aantal werklozen of dalen de vacatures.\n\nBij administratief medewerkers, loonadministrateurs en advocaten tonen de cijfers nauwelijks iets. Daar had digitalisering de efficiëntiewinst al grotendeels binnengehaald.\n\nDe grote ontslaggolf blijft uit. Het werk verschuift: chatbots handelen de standaardvragen af, medewerkers krijgen de complexere gesprekken.\n\nStarters merken het wel. In finance, marketing en ICT verdwijnen vooral de uitvoerende juniorfuncties.\n\nPS: Wekelijks ontleed ik zulke AI-ontwikkelingen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#ToekomstVanWerk #AI #arbeidsmarkt #UWV #generatieveAI #automatisering",
   "url": "https://www.linkedin.com/feed/update/urn:li:share:7536835031479091200/",
