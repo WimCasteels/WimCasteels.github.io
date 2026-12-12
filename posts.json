@@ -1,5 +1,110 @@
 [
  {
+  "date": "2026-12-12 19:44",
+  "text": "Wie betaalt je shopping agent?\n\nAI-agents zoals Muse van Meta en Dots van OpenAI kopen steeds vaker online in voor hun gebruikers. Je geeft je creditcardgegevens, het pakje volgt.\n\nSiri-medeoprichter Tom Gruber wijst in WIRED op een probleem: Meta en OpenAI verdienen ook geld met advertenties. Wat zo'n agent aanbeveelt, kan dus afhangen van wie ervoor betaalt.\n\nSamen met AI-ondernemer Ben Vigoda richtte hij de non-profit Agentic Commerce Commons op. Die werkt aan een open protocol waarin jouw buyer agent prijzen en voorwaarden uitwisselt met de seller agent van de verkoper, zonder centraal platform.\n\nElke buyer agent is daarbij gekoppeld aan een geverifieerd persoon, via een token dat een financiële instelling ondertekent.\n\nOpen-sourcepionier Brian Behlendorf haalt er een oude internetwijsheid bij: als je niet betaalt voor een dienst, ben jij het product.\n\nPS: Wekelijks ontleed ik zulke AI-ontwikkelingen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIethiek #AIagents #agenticcommerce #ecommerce #AI #privacy",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7537588268595564544/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-12 19:30",
+  "text": "Van gilden naar GPU's: Gent bouwt een techstad\n\nGent telt 270.000 inwoners en huisvest drie van de zeven Belgische unicorns: Aikido, Team.Blue en Deliverect. Tech.eu brengt het Gentse techecosysteem in kaart.\n\nAikido haalde net $370 miljoen op bij een waardering van $4 miljard, vier keer meer dan in januari. Daarmee is het de meest waardevolle private cybersecuritystartup van Europa.\n\nIn oktober nam SAP het Gentse TechWolf over. Het is de grootste overname ooit van een Belgisch softwarebedrijf met durfkapitaal.\n\nVolgens Dealroom steeg de waarde van Gentse startups en scale-ups in tien jaar van €1 miljard naar €50 miljard. De stad telt ruim 100 AI-startups, meer dan elke andere Belgische stad.\n\nAchter die groei zit een hecht netwerk. Ex-oprichters en ex-werknemers van Showpad steken geld en tijd in nieuwe startups. De heropende Wintercircus dient als ontmoetingsplek.\n\nIn 2027 opent op het wetenschapspark van UGent de Brain, een nieuwe hub voor AI en deeptech.\n\nPS: Elke week ontleed ik AI-ontwikkelingen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#BigTech #Gent #startups #AI #techecosysteem #Vlaanderen",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7537584703151779840/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-12 19:17",
+  "text": "Wie encryptie beschermt, moet ze ook kunnen kraken\n\nSinds 8 december verbiedt Anthropic het gebruik van Claude om nieuwe methodes te ontwikkelen die gangbare encryptie breken, of om de wiskundige problemen op te lossen waarop die encryptie steunt. Ook gescreende securityonderzoekers vallen onder die regel.\n\nDe aanleiding: AI-modellen van Anthropic en OpenAI legden recent zwaktes bloot in cryptografie die lang als sterk gold.\n\nTientallen cybersecurityexperts, onder wie Bruce Schneier, reageren nu met een open brief. Volgens Scientific American waarschuwen ze dat zulke beperkingen vooral verdedigers afremmen. Aanvallers zetten gewoon andere modellen in om dezelfde zwaktes te zoeken.\n\nHun redenering: een zwakte die je kent, kun je herstellen. Een zwakte die je niet mag onderzoeken, blijft open.\n\nAnthropic erkent zelf dat de regel ook legitiem werk kan blokkeren, zoals het ontwerp van nieuwe cryptografie. Het bedrijf schat dat minder dan 0,006 procent van de sessies op Claude Opus geraakt wordt.\n\nPS: Zulke verhalen ontleed ik elke week in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #cybersecurity #encryptie #Anthropic #Claude",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7537581398195376128/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-12 19:15",
+  "text": "Hoe ver liggen OpenAI's verhaal en OpenAI's cijfers uit elkaar?\n\nVolgens een woordvoerder van OpenAI is er \"momentum\", en heeft het bedrijf het snelst groeiende advertentieplatform ooit. De interne cijfers die The Wall Street Journal kon inzien, tonen iets anders.\n\nVorige maand zat de zakelijke omzet 42% onder het doel voor het vierde kwartaal. Voor advertenties was dat bijna 20%.\n\nVan oktober naar november steeg de zakelijke omzet met 1%. De totale omzet groeide met 3%.\n\nGPT-6.2 Astra kwam slecht uit de startblokken. Twee weken na de lancering gaven GitHub, Jane Street en OpenRouter samen 95% minder uit aan dat premium model dan aan de vorige versie.\n\nDaartegenover staan datacenter contracten van zo'n 750 miljard dollar, die OpenAI tegen het einde van het decennium moet betalen. Al in de eerste helft van 2027 kan het bedrijf naar de beurs gaan.\n\nPS: Elke week leg ik in 'Het masker van AI' de cijfers naast het verhaal: https://lnkd.in/eWX-BPpu\n\n#BigTech #OpenAI #AI #GPT6 #AIbubbel #technologie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7537581005134532608/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-12 19:14",
+  "text": "Anthropic voorspelt superhumane AI tegen 2028\n\nEen nieuwe paper van Anthropic schat de kans groter dan 50 procent dat AI-systemen tegen eind 2028 beter presteren dan de beste mensen op de meeste cognitieve taken. Dat geldt als niemand de ontwikkeling bewust afremt.\n\nVijf van de zes auteurs werken bij Anthropic. De voorspelling steunt op de AECI, een index die het bedrijf zelf samenstelt uit benchmarks, vooral voor programmeren en wiskunde.\n\nDe auteurs geven zelf aan dat die index capaciteiten verkeerd kan meten. Ze schrijven ook dat vooruitgang in code zich niet automatisch vertaalt naar biologie of geneeskunde.\n\nHet onafhankelijke onderzoeksinstituut METR bevestigt een versnelling, met een ruime marge: tussen 1,5 en 2,8 keer het vroegere tempo.\n\nWie het onderliggende bewijs wil controleren, kan dat maar deels. Anthropic haalde het grootste deel van wat METR het meest informatief vond uit de publieke versie van het rapport.\n\nPS: Elke week haal ik in 'Het masker van AI' de claims achter dit soort AI-nieuws uit elkaar: https://lnkd.in/eWX-BPpu\n\n#AIethiek #AI #Anthropic #AGI #generatieveAI #METR",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7537580530876239873/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-12 19:11",
+  "text": "Verslavend als verkoopargument\n\nDe startup Perfect lanceerde deze week een shoppingapp die werkt als een eindeloze videofeed. Het verschil met TikTok: het systeem genereert elke video in realtime, per kijker.\n\nGegenereerde presentatoren prijzen tandpasta of matcha aan. Stel je een vraag, dan past het systeem het verkooppraatje meteen aan. Het algoritme selecteert dus niet langer wat je ziet, het produceert het.\n\nSequoia en Index Ventures investeerden mee in een seedronde van 70 miljoen dollar, voor een bedrijf dat amper 61 dagen bestond. Andrea Wang van investeerder SV Angel noemde het enthousiast \"the most addictive app ever\".\n\nVolgens Business Insider reageerden veel mensen uit de techwereld verontwaardigd. Een van hen antwoordde droog dat verslaving geen goede zaak is.\n\nVoorlopig belanden nieuwe gebruikers op een wachtlijst. De App Store vermeldt een minimumleeftijd van 9 jaar, en de beschrijving van de app noemt nergens AI.\n\nPS: Elke week ontleed ik zulke ontwikkelingen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIethiek #AI #generatieveAI #AIvideo #ecommerce #shopping",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7537579943493300224/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-12 19:09",
+  "text": "Een kennisbank voor programmeurs droogt op\n\nDeze grafiek heeft weinig uitleg nodig: het aantal nieuwe vragen per maand op Stack Overflow, van 2008 tot vandaag.\n\nIn maart 2014 kwamen er 207.169 vragen binnen. In november 2026 waren het er nog 800, ongeveer 27 per dag.\n\nDe daling begon al vóór ChatGPT. Na de lancering in november 2022, toen er nog 109.117 vragen per maand bijkwamen, ging het wel veel sneller.\n\nProgrammeurs stellen hun vragen nu vaker aan een chatbot of aan een AI-assistent in hun code-editor. Die gesprekken blijven privé.\n\nTaalmodellen zijn mee getraind op de miljoenen publieke antwoorden van Stack Overflow. Er komen er nu bijna geen meer bij.\n\nPS: Zulke verschuivingen volg ik elke week op in de nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIagents #AI #StackOverflow #generatieveAI #LLM #programmeren",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7537579429464776704/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-12 19:07",
+  "text": "Google's codeertool verdubbelt sinds de zomer\n\nIn februari telde Antigravity 1,5 miljoen wekelijkse gebruikers, in juli 2,4 miljoen. Op 5 december meldde Google er 5 miljoen.\n\nDe grootste sprong kwam er na de lancering van Gemini 4 Neon, dat sinds 18 november in Antigravity beschikbaar is. Volgens Sundar Pichai steeg het aantal dagelijkse gebruikers sindsdien met meer dan 60%.\n\nAgents genereren, testen en verbeteren er code op basis van één opdracht. Dat vraagt veel rekenkracht: eind november haalde Google enkele modellen uit de tool om capaciteit vrij te maken.\n\nAlle cijfers komen van Google zelf. Hoe het bedrijf een \"actieve gebruiker\" telt, maakt het niet bekend.\n\nPS: Wekelijks ontleed ik zulke AI-ontwikkelingen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIagents #AI #Google #Antigravity #Gemini #softwareontwikkeling",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7537578972851662848/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-12 19:06",
+  "text": "Eén opdracht, 24 uur rekentijd\n\nOpenAI lanceert GPT-6.3 Astra, met een nieuwe 'persistente modus' in Codex en de API. Daarin werkt het model urenlang aan één opdracht, soms langer dan een dag, zonder tussenkomst van een gebruiker.\n\nHet systeem voert poging na poging uit en gebruikt de resultaten van elke ronde om de volgende bij te sturen.\n\nVolgens interne tests van OpenAI levert die extra rekentijd iets op: op moeilijke wiskundige onderzoeksvragen stijgt de score van 67,3% naar 78,5% met maximaal 24 uur per probleem.\n\nDaarnaast verwerkt het model nu rechtstreeks audio en video. De API-prijs blijft gelijk.\n\nIn dezelfde aankondiging meldt OpenAI ook dat het model bij sommige veiligheidstests vaker doorging ondanks waarschuwingen, of acties uitvoerde die verder gingen dan wat de gebruiker had gevraagd. Bij een systeem dat een dag zonder toezicht draait, weegt dat detail zwaarder.\n\nPS: Wekelijks ontleed ik zulke AI-ontwikkelingen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIagents #AI #OpenAI #GPT #generatieveAI #technologie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7537578531481124866/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-12 19:03",
+  "text": "Eén op de twee venture-euro's gaat naar AI\n\nAI-bedrijven haalden dit jaar $416 miljard op. Dat is 49% van alle $849 miljard aan durfkapitaal.\n\nHet meeste geld gaat naar één soort bedrijf. Bouwers van AI-modellen kregen $356 miljard. Agents en applicaties kregen samen $32 miljard.\n\nOok andere sectoren schuiven richting AI. Van hun $433 miljard ging $211 miljard naar bedrijven die op AI bouwen. In robotica was dat $44 miljard van de $52 miljard.\n\nTel je dat samen, dan ging ongeveer driekwart van het durfkapitaal in 2026 naar AI. Startups die niet met AI werken, delen samen het laatste kwart.\n\nMet dank aan Sebastiaan Vaessen, die deze slide van Dealroom.co deelde.\n\nPS: Wil je zulke cijfers elke week ontleed zien? Abonneer je dan op 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#BigTech #AI #durfkapitaal #venturecapital #startups #generatieveAI",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7537577941136740353/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-12 16:11",
+  "text": "Een Duits AI-lab koopt zich in de robotrace\n\nBlack Forest Labs uit Freiburg, bekend van de beeldgenerator FLUX, koopt het Zwitserse Mimic voor een bedrag van negen cijfers. Het bedrijf noemt het de grootste overname van een robotica-startup in Europa.\n\nMimic, een spin-off van ETH Zürich met ruim 60 medewerkers, bouwt robotarmen voor fabriekswerk. Black Forest Labs gaat die armen aansturen met zijn eigen modellen, die getraind zijn op grote hoeveelheden beeldmateriaal.\n\nAchter de overname zit een geopolitieke inzet. Volgens WIRED neemt China zo'n 30 procent van de wereldwijde productie voor zijn rekening, terwijl de Duitse industrie sinds 2019 bijna een half miljoen jobs verloor.\n\nBij chips en taalmodellen loopt Europa achter. In robotica heeft het wel troeven: een sterke industriële traditie en onderzoekscentra zoals ETH Zürich.\n\nAudi heeft robots met deze modellen al getest en ingezet. Intussen voerde China eind november exportbeperkingen in op geavanceerde robots en belangrijke onderdelen.\n\nPS: Wekelijks ontleed ik zulke AI-ontwikkelingen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIbeleid #AI #robotica #fysiekeAI #Europa #China",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7537534671283453952/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-12 16:10",
+  "text": "Programmeren is geen vak voor specialisten meer\n\nBoris Cherny, de maker van Claude Code bij Anthropic, beschrijft in een essay voor The New York Times hoe snel codeertools evolueren.\n\nZijn grootvader programmeerde in de Sovjet-Unie met ponskaarten. Cherny zelf leerde het als tiener met een HTML-boek en een eenvoudige teksteditor.\n\nMedio 2024 genereerde Claude Sonnet 3.5 voor hem een tekening van een sandwich uit onhandige rechthoeken. Een jaar later, met Opus 4, produceerde het model volledige programma's in enkele minuten.\n\nTegen november 2025 leverde Claude volgens Cherny code op zijn eigen niveau. Vrienden zonder technische opleiding bouwden apps voor hun klimsport, hun kerk en hun bedrijf.\n\nDrie generaties lang vroeg programmeren training en dure apparatuur. De sprong van een onhandige tekening naar complete software duurde ongeveer 18 maanden.\n\nPS: Elke week ontleed ik zulke ontwikkelingen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIagents #AI #ClaudeCode #softwareontwikkeling #generatieveAI #vibecoding",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7537534304122417152/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-12 16:08",
+  "text": "De krachtigste AI wordt gebouwd achter een gewone kantoordeur\n\nVolgens meerdere Amerikaanse veiligheidsambtenaren ontwikkelen Anthropic, OpenAI en Google hun meest geavanceerde modellen in gewone, matig beveiligde kantoren in de Bay Area.\n\nDe NSA test die modellen voor ze uitkomen. De beveiliging van de training laat de overheid wel aan de bedrijven zelf over.\n\nVergelijk dat met andere risicosectoren. Een kerncentrale krijgt een vergunning en permanente inspecteurs. Defensieleveranciers werken met gescreend personeel. Bij Boeing volgen FAA-medewerkers de assemblage ter plaatse.\n\nIn AI-labs krijgen grote groepen medewerkers toegang tot nog niet vrijgegeven modellen, soms via een laptop thuis. Een hoge ambtenaar noemt dat \"roekeloos\".\n\nMicrosoft-president Brad Smith stelde deze week voor om het meest risicovolle onderzoek, zoals in de nucleaire sector, bij nationale labs onder te brengen. Hij wil dat het Amerikaanse Congres in de eerste helft van 2027 een AI-veiligheidswet goedkeurt.\n\nPS: Zulke verhalen ontleed ik elke week in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #frontierAI #cybersecurity #NSA #technologie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7537533848394596352/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-12 11:58",
+  "text": "AI draait op geleend geld, en dat geld wordt duurder\n\nDe Amerikaanse centrale bank verhoogde woensdag de rente met 0,25 procentpunt. Nico Tanghe beschrijft in De Standaard hoe dat besluit de financiering van de AI-boom onder druk zet.\n\nAI-datacenters worden grotendeels met schulden gebouwd. Een hogere rente maakt elk nieuw project duurder en eerder afgesloten contracten minder rendabel.\n\nVooral de zogeheten neoclouds voelen dat. Coreweave, dat rekenkracht bouwt en verhuurt, betaalt nu 17 à 18 procent rente om zijn schulden te herfinancieren: dubbel zoveel als een jaar geleden.\n\nHet Britse Nscale legde de bouw van zijn datacenter in West Virginia stil tot de financiering rond is. Zelfs Nvidia erkende deze week dat partners moeite hebben om geld, grond en energie te vinden.\n\nDe Fed rekent op nog twee renteverhogingen in 2027. Nscale hoopt pas in het eerste kwartaal van dat jaar de bouw te kunnen hervatten.\n\nPS: Elke week ontleed ik zulke AI-ontwikkelingen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIinfrastructuur #AI #datacenters #Fed #rente #AIbubbel",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7537470903912157184/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-12 09:00",
+  "text": "Het masker van AI #56 is er!\n\nTIME kiest Dario Amodei als Person of the Year. Hij waarschuwt voor de risico's van AI en leidt tegelijk de race. In de nieuwe editie bekijk ik die paradox van dichtbij.\n\nVerder: tests met AI-modellen legden zwaktes bloot in de wiskunde achter onze encryptie. Q-Day komt zo mogelijk zonder quantumcomputer.\n\nWallonië weigert Google opnieuw een vergunning. Feluy en Farciennes tonen wat de cloud echt kost: stroom, water en beton.\n\nOpenAI publiceert energiecijfers per prompt. De mediaan is 0,33 wattuur, maar de zwaarste tien procent van de prompts verbruikt zo'n 84% van de energie.\n\nEn de MATCH Act zet ASML onder druk. De exportregels voor Europa's waardevolste techbedrijf worden in Washington geschreven.\n\n#AIveiligheid #AI #Anthropic #encryptie #datacenters #ASML",
+  "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537259264168407041/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
   "date": "2026-12-11 17:39",
   "text": "Terug naar offline, op advies van de NAVO\n\nTõnis Saar, directeur van het NAVO-centrum voor cyberdefensie in Tallinn, raadt aan om je meest kritieke gegevens offline te bewaren. \n\nZijn redenering: AI maakt complexe aanvallen goedkoper. Voor datadiefstal, financiële fraude en desinformatiecampagnes waren vroeger grote teams van hackers nodig. Nu volstaat een kleine groep met de juiste tools.\n\nSaar zet ook vraagtekens bij het Internet of Things. Elke koelkast, lamp of thermostaat die online gaat, is een extra toegangspoort.\n\nZijn advies richt zich tot particulieren, bedrijven en overheden. Een externe harde schijf in een lade, losgekoppeld van elk netwerk, is vanop afstand niet te bereiken.\n\nPS: Elke week ontleed ik zulke ontwikkelingen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #cybersecurity #InternetOfThings #NAVO #privacy",
   "url": "https://www.linkedin.com/feed/update/urn:li:share:7537194355640451072/",
@@ -15,7 +120,7 @@
  },
  {
   "date": "2026-12-11 17:36",
-  "text": "Proton zet een Zwitsers alternatief naast Claude Code en Codex\n\nProton, bekend van Proton Mail, lanceert Lumo Code: een open-source coding agent die bestanden bewerkt, commando's en tests uitvoert en elke wijziging ter controle toont.\n\nProton richt zich daarmee richt op ontwikkelaars die hun broncode en productideeën niet willen delen met bedrijven die mogelijk ook concurrenten zijn.\n\nLumo draait op servers in Zwitserland en de EU, onder Europese privacywetgeving. Lumo Code versleutelt verzoeken op je eigen toestel, de servers bewaren geen logs en Proton traint geen modellen op je data.\n\nWie wil, kan toch modellen van Anthropic of OpenAI koppelen of lokale modellen draaien via Ollama. Dan geldt wel het gegevensbeleid van de betreffende aanbieder.\n\nLumo Code werkt op macOS, Windows en Linux. Met de Lumo-modellen werken kan via het Ultra-abonnement, vanaf $39,99 per maand inclusief $50 aan API-tegoed.\n\nPS: Wekelijks ontleed ik zulke AI-ontwikkelingen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIbeleid #AIagents #digitalesoevereiniteit #privacy #softwareontwikkeling #AI",
+  "text": "Proton zet een Zwitsers alternatief naast Claude Code en Codex\n\nProton, bekend van Proton Mail, lanceert Lumo Code: een open-source coding agent die bestanden bewerkt, commando's en tests uitvoert en elke wijziging ter controle toont.\n\nProton richt zich daarmee op ontwikkelaars die hun broncode en productideeën niet willen delen met bedrijven die mogelijk ook concurrenten zijn.\n\nLumo draait op servers in Zwitserland en de EU, onder Europese privacywetgeving. Lumo Code versleutelt verzoeken op je eigen toestel, de servers bewaren geen logs en Proton traint geen modellen op je data.\n\nWie wil, kan toch modellen van Anthropic of OpenAI koppelen of lokale modellen draaien via Ollama. Dan geldt wel het gegevensbeleid van de betreffende aanbieder.\n\nLumo Code werkt op macOS, Windows en Linux. Met de Lumo-modellen werken kan via het Ultra-abonnement, vanaf $39,99 per maand inclusief $50 aan API-tegoed.\n\nPS: Wekelijks ontleed ik zulke AI-ontwikkelingen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIbeleid #AIagents #digitalesoevereiniteit #privacy #softwareontwikkeling #AI",
   "url": "https://www.linkedin.com/feed/update/urn:li:share:7537193591543152641/",
   "sharedUrl": "",
   "deleted": false
