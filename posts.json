@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-13 14:23",
+  "text": "De digitale grond onder onze voeten davert\n\nDit jaar verschijnen er gemiddeld meer dan 300 nieuwe softwarelekken per dag. Een groot deel daarvan komt boven doordat AI-systemen oude code doorlichten.\n\nOok aanvallers zetten die technologie in. Hackers warmden supermarktvriezers op tot 50 °C, en via de containerparken werden de gegevens van zo'n miljoen Vlamingen gestolen.\n\nHet dichten van al die lekken blijft mensenwerk, en ook dat heeft een prijs. In Rotterdam lag een haventerminal zes uur stil voor één spoedupdate.\n\nIn een nieuw stuk zet ik de ontwikkelingen van de voorbije weken op een rij, van automatische hacktools tot de zwaktes die AI-labs vonden in de encryptie die we vandaag gebruiken. De link staat in de eerste reactie.\n\nPS: Wekelijks ontleed ik zulke AI-ontwikkelingen in de nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #cybersecurity #encryptie #digitaleveiligheid",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7537869901626003456/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-12 22:16",
+  "text": "AI kent geen walled gardens.\n\nChristopher Mims beschrijft in The Wall Street Journal hoe OpenAI en Anthropic terrein verliezen. Op het platform OpenRouter steeg het aandeel van open-weight modellen op een jaar tijd van 31% naar 78% van alle tokens.\n\nDie groei komt vooral uit China. Modellen van DeepSeek, Moonshot en Alibaba zijn vaak gratis te downloaden en goed genoeg voor de meeste taken. Volgens OpenRouter is 83% van het open-weight verkeer van Chinese makelij.\n\nTechbedrijven hielden klanten tientallen jaren vast via incompatibiliteit. Van pc naar Mac of van iPhone naar Android overstappen kostte tijd en geld.\n\nBij AI houdt dat niet langer stand. Bedrijven gebruiken software die elke taak automatisch doorstuurt naar het meest capabele of het goedkoopste model.\n\nClosed-weight modellen halen op OpenRouter nog zo'n 70% van de uitgaven binnen. Een jaar geleden was dat 90%.\n\nPS: Elke week ontleed ik zulke verschuivingen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#BigTech #AI #openweight #China #DeepSeek #generatieveAI",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7537626542085120001/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
   "date": "2026-12-12 19:44",
   "text": "Wie betaalt je shopping agent?\n\nAI-agents zoals Muse van Meta en Dots van OpenAI kopen steeds vaker online in voor hun gebruikers. Je geeft je creditcardgegevens, het pakje volgt.\n\nSiri-medeoprichter Tom Gruber wijst in WIRED op een probleem: Meta en OpenAI verdienen ook geld met advertenties. Wat zo'n agent aanbeveelt, kan dus afhangen van wie ervoor betaalt.\n\nSamen met AI-ondernemer Ben Vigoda richtte hij de non-profit Agentic Commerce Commons op. Die werkt aan een open protocol waarin jouw buyer agent prijzen en voorwaarden uitwisselt met de seller agent van de verkoper, zonder centraal platform.\n\nElke buyer agent is daarbij gekoppeld aan een geverifieerd persoon, via een token dat een financiële instelling ondertekent.\n\nOpen-sourcepionier Brian Behlendorf haalt er een oude internetwijsheid bij: als je niet betaalt voor een dienst, ben jij het product.\n\nPS: Wekelijks ontleed ik zulke AI-ontwikkelingen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIethiek #AIagents #agenticcommerce #ecommerce #AI #privacy",
   "url": "https://www.linkedin.com/feed/update/urn:li:share:7537588268595564544/",
