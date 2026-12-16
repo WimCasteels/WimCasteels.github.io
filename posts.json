@@ -1,5 +1,96 @@
 [
  {
+  "date": "2026-12-15 21:18",
+  "text": "Gents AI-bedrijf haalt 1 miljoen op met locatiedata\n\nHet Gentse Accurat haalt 1 miljoen euro op. Het Nederandse AI-fonds Smarter Ventures legt 600.000 euro in, bestaande aandeelhouders de overige 400.000 euro.\n\nAccurat analyseert met eigen algoritmes welke winkels mensen bezoeken, hoe vaak ze terugkeren en waar ze nog winkelen. Zo zien retailers binnen 48 uur wat een verbouwing of extra koopzondag oplevert tegenover de concurrentie.\n\nHet bedrijf telt 35 klanten in België, Nederland en Duitsland, waaronder Delhaize, Albert Heijn, Jumbo en Brico. Met het nieuwe geld wil het vooral groeien in Duitsland, samen met YouGov.\n\nDe locatiedata komt van partnerapps op smartphones. Volgens Accurat is ze geanonimiseerd en gaat het alleen om gebruikers die twee keer toestemming gaven.\n\nPS: Elke week zet ik opvallend AI-nieuws op een rij in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#BigTech #AI #retail #locatiedata #startups #Gent",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7538699072983990272/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-15 21:16",
+  "text": "Neuralese: sneller voor machines, onleesbaar voor mensen\n\nAI-agents beginnen informatie uit te wisselen in een vorm die mensen niet kunnen volgen. Daarvoor waarschuwde Microsoft-topman Brad Smith vorige week.\n\nEen taalmodel rekent intern met getallen en zet die om in tekst. Bij neuralese valt die laatste stap weg: agents geven de getallen rechtstreeks aan elkaar door.\n\nDat levert snelheid op. In een experiment werkten agents zonder tekst complexe taken tot vier keer sneller af.\n\nMaar net die tekst gebruiken ontwikkelaars om te controleren wat een model doet. Zonder leesbare tussenstappen wordt toezicht moeilijker.\n\nHoe wijdverspreid dit is, blijft onduidelijk: Smith noemt geen concrete incidenten.\n\nOnderzoekers van onder meer EPFL en Microsoft testen intussen 'tandem training', waarbij een zwakker model de tussenstappen van een sterker model moet kunnen voortzetten. Bij wiskundeopgaven leverde dat minder jargon op, terwijl de nauwkeurigheid hoog bleef.\n\nPS: Elke week neem ik zulke AI-ontwikkelingen onder de loep in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #neuralese #LLM #Microsoft",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7538698432933265408/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-15 20:20",
+  "text": "24% tegenover 7%: autonome wapens verdelen de generaties\n\nBijna een op vier Belgen tussen 18 en 34 jaar denkt dat wapens die volledig zelfstandig doelen aanvallen het oorlogsrecht beter zouden naleven dan mensen. Bij 55-plussers is dat 7%.\n\nDat blijkuit een enquête bij 1.001 Belgen die Rode Kruis-Vlaanderen vandaag publiceert, samen met Croix-Rouge de Belgique.\n\nDat oorlogsrecht vraagt om moeilijke inschattingen. Een strijder die zich overgeeft of door verwondingen uitgeschakeld is, mag bijvoorbeeld niet meer aangevallen worden.\n\nHet Internationaal Comité van het Rode Kruis waarschuwt dat autonome wapens de menselijke controle over geweld verminderen, met meer risico voor burgers en strijders.\n\nJongvolwassenen voelen zich het meest vertrouwd met het oorlogsrecht, maar beantwoorden gemiddeld amper 40% van de kennisvragen juist. Bij 55-plussers is dat 61%.\n\nRode Kruis-Vlaanderen wil de regels daarom uitleggen met herkenbare situaties in plaats van abstracte principes, met extra aandacht voor jongvolwassenen en AI.\n\nPS: Elke week duid ik AI-ontwikkelingen zoals deze in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #autonomewapens #oorlogsrecht #RodeKruis #technologie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7538684392282583040/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-15 20:17",
+  "text": "Wat bewijst een vlag op video nog?\n\nVier Russische soldaten poseren met een vlag bij het stadsbord van Zaporizja. Alleen staat dat bord in het noorden van de stad, meer dan veertig kilometer van de Russische troepen.\n\nHet beeld is vrijwel zeker vervalst, schrijft De Standaard. Volgens een Oekraïense overheidsdienst is het met AI gemaakt.\n\nHet staat niet op zichzelf. De Amerikaanse denktank ISW telde van juni tot augustus minstens 35 verdachte video's waarin Russische militairen een gebied lijken in te nemen.\n\nVroeger stuurde het leger daarvoor een klein groepje soldaten vooruit: vlag ophangen, filmen met een drone en snel terug. Met generatieve AI hoeft niemand er nog heen.\n\nSoms verraden fouten het beeld: een vlag die wegsmelt, een soldaat die plots verdwijnt. Maar detectiesoftware gaf slechts voor minstens 10 van de 35 video's met hoge zekerheid aan dat ze bewerkt zijn.\n\nPS: Elke week ontleed ik zulke AI-verhalen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIethiek #desinformatie #deepfakes #generatieveAI #mediawijsheid #Oekraïne",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7538683710313857027/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-15 19:53",
+  "text": "Wat vertelt je kind aan een AI-knuffel?\n\nAI-speelgoed haalt het nieuws met gevaarlijke antwoorden, zoals uitleg over waar de messen liggen. In De Tijd  wijst Alessandro Cangelli (KU Leuven) op de andere kant van het gesprek: wat kinderen zelf vertellen, en wat er daarna met die gesprekken gebeurt.\n\nHet probleem is niet nieuw. In 2017 verbood Duitsland de pratende pop Cayla, omdat hackers konden meeluisteren.\n\nHoe waardevol zulke gesprekken zijn, blijkt nu bij de failliete chatbotdienst Character.AI. De chatgeschiedenis van volwassen gebruikers maakt deel uit van de geplande verkoop, waarover een Amerikaanse rechter nog moet beslissen.\n\nData van minderjarigen vallen buiten die deal. Alleen moet de leeftijd van ruim 100 miljoen gebruikers nog gecontroleerd worden.\n\neBay weert sinds 7 december speelgoed met een AI-chatbot voor kinderen tot en met 16 jaar. De strengere Europese speelgoedregels gelden grotendeels pas vanaf augustus 2030.\n\nPS: Elke week neem ik zulke AI-verhalen onder de loep in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #privacy #AIspeelgoed #kinderen #mediawijsheid",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7538677514232246274/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-15 15:10",
+  "text": "Van app store naar app op maat\n\nEen widget voor je telefoon maak je nu door hem te beschrijven. Anthropic lanceerde die functie gisteren in bèta voor betalende gebruikers van Claude, op iPhone, iPad en Android.\n\nJe typt bijvoorbeeld: maak een widget die aftelt naar onze lancering en toont wat er nog moet gebeuren. Claude genereert de widget, jij stuurt bij in gewone taal en zet hem op je beginscherm.\n\nDaarmee verschuift het maken van kleine apps. Vroeger zocht je in de app store naar iets dat ongeveer paste, nu beschrijf je wat je nodig hebt, zelfs als je de enige gebruiker bent.\n\nEr zijn wel grenzen. Een widget werkt met één gekoppelde app of met websites die je goedkeurt, en delen met anderen kan nog niet.\n\nHou ook je verbruik in het oog: aanvragen van een widget aan Claude tellen mee voor je limiet, ook als de app gesloten is.\n\nPS: Elke week zet ik de opvallendste AI-ontwikkelingen op een rij in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIagents #AI #Claude #Anthropic #nocode #technologie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7538606344329695232/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-15 15:07",
+  "text": "Wie controleert of AI veilig is voor kinderen?\n\n72 procent van de Europese kinderen tussen 9 en 16 jaar heeft al generatieve AI gebruikt. Toch houden ontwikkelaars bij het ontwerp van AI-systemen zelden rekening met kinderen.\n\nDat schrijft een wetenschappelijk panel van de Verenigde Naties in een nieuw rapport, waarover onder meer The New York Times bericht. Het panel beschrijft tien risico's, van seksuele uitbuiting en privacyschending tot emotionele afhankelijkheid van chatbots.\n\nAI-bedrijven zeggen dat ze beveiligingen inbouwen. Volgens het panel is onafhankelijk onderzoek daarnaar schaars en werken die beveiligingen niet altijd.\n\nDe verantwoordelijkheid ligt volgens het panel bij ontwikkelaars en overheden, en mag niet op kinderen en ouders terechtkomen.\n\nHet rapport benoemt ook een blinde vlek: het meeste bewijs komt uit rijkere landen en gaat over tieners. Over jongere kinderen is veel minder bekend.\n\nAls eerste stappen noemt het panel veiligheidstests op maat van kinderen en een voorafgaande toets van de impact op kinderrechten.\n\nPS: Elke week kijk ik achter de beloftes van AI in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #kinderrechten #generatieveAI #chatbots #mediawijsheid",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7538605775032733696/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-15 15:06",
+  "text": "Wiskundigen kunnen AI niet meer bijhouden\n\nTwee wiskundigen van Princeton kregen onlangs 4,5 miljoen regels code toegestuurd van iemand die anoniem wil blijven. De code bevat een bewijs voor een van de grootste open problemen in de algebraïsche meetkunde.\n\nAlleen al het compileren duurde twee dagen. Om de redenering te reconstrueren, kwamen er papers bij die door taalmodellen geschreven zijn.\n\nHet is één van de vele resultaten die Konstantin Kakaes beschrijft in @Quanta Magazine. In dezelfde week meldden OpenAI en Anthropic oplossingen voor problemen waar wiskundigen al decennia op vastzaten.\n\nDe controle gebeurt steeds vaker met Lean, software die elke logische stap in een bewijs nagaat. Zo raakte een reeks van 41 stellingen, opgesteld met hulp van Claude, binnen enkele dagen door de controles van een MIT-wiskundige.\n\nHij plaatst er wel een kanttekening bij: Lean bevestigt dat het bewijs klopt, niet dat de stelling zegt wat wiskundigen bedoelen. Dat nagaan blijft mensenwerk.\n\nPS: Elke week neem ik het masker van dit soort AI-nieuws af in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#Wetenschap #AI #wiskunde #Lean #OpenAI #Anthropic",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7538605492634447872/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-15 15:04",
+  "text": "Wiskundigen kunnen AI niet meer bijhouden\n\nTwee wiskundigen van Princeton kregen onlangs 4,5 miljoen regels code toegestuurd van iemand die anoniem wil blijven. De code bevat een bewijs voor een van de grootste open problemen in de algebraïsche meetkunde.\n\nAlleen al het compileren duurde twee dagen. Om de redenering te reconstrueren, kwamen er papers bij die door taalmodellen geschreven zijn.\n\nHet is één van de vele resultaten die Konstantin Kakaes beschrijft in Quanta Magazine. In dezelfde week meldden OpenAI en Anthropic oplossingen voor problemen waar wiskundigen al decennia op vastzaten.\n\nDe controle gebeurt steeds vaker met Lean, software die elke logische stap in een bewijs nagaat. Zo raakte een reeks van 41 stellingen, opgesteld met hulp van Claude, binnen enkele dagen door de controles van een MIT-wiskundige.\n\nHij plaatst er wel een kanttekening bij: Lean bevestigt dat het bewijs klopt, niet dat de stelling zegt wat wiskundigen bedoelen. Dat nagaan blijft mensenwerk.\n\nPS: Elke week neem ik het masker van dit soort AI-nieuws af in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#Wetenschap #AI #wiskunde #Lean #OpenAI #Anthropic",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7538604994653097985/",
+  "sharedUrl": "",
+  "deleted": true
+ },
+ {
+  "date": "2026-12-15 14:55",
+  "text": "Boek kopen, rug afsnijden, scannen: \"Fine.\"\n\nZo vat een interne slide van Meta samen wat volgens het bedrijf juridisch mag om AI te trainen. Boeken van piratensites gebruiken mag niet, staat er ook.\n\nDe slide komt uit rechtbankdocumenten over 'Project Vellum'. Meta wilde tot 20 miljoen papieren boeken kopen en scannen, met studieboeken en educatieve boeken bovenaan het verlanglijstje.\n\nDe redenering steunt op een Amerikaans vonnis uit juni 2025 in een zaak tegen Anthropic. Gekochte boeken inscannen en het papieren exemplaar vernietigen viel volgens de rechter onder 'fair use'.\n\nAuteurs en uitgevers stappen nu naar de rechter tegen Meta. Volgens de uitgevers koos het bedrijf voor papier omdat dat goedkoper is dan licenties. Andere rechtbanken zijn niet gebonden aan het eerdere vonnis.\n\nIntussen noteerden medewerkers van Meta dat het project begon te wegen op het wereldwijde aanbod van boekenscanners.\n\nPS: Elke week ontleed ik dit soort AI-verhalen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIethiek #AI #auteursrecht #Meta #boeken #generatieveAI",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7538602656391577600/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-15 12:05",
+  "text": "Van 11 minuten naar 2\n\nOpenAI lanceerde gisteren Skydive, een nieuwe functie in de ChatGPT-app voor Mac. Je geeft een opdracht met je stem of toetsenbord, en het systeem klikt, typt en navigeert door je apps.\n\nTot nu toe werkte dat met losse screenshots: een beeld versturen, een actie uitvoeren, een nieuw beeld opvragen. Skydive stuurt je scherm als doorlopende livevideo naar het model, terwijl de acties gewoon doorlopen.\n\nVolgens OpenAI daalt de tijd per taak op de benchmark OSWorld 2.1 daardoor van ongeveer 11 naar 2 minuten. Het model, GPT-6.1 Terra, en de nauwkeurigheid blijven vrijwel gelijk.\n\nDe 26x die je overal ziet opduiken, gaat enkel over de reactietijd op een verandering op het scherm, in de snelste stand. Een volledige taak verloopt ruim 5 keer sneller.\n\nVoor een bericht vertrekt of een bestand definitief verdwijnt, vraagt Skydive eerst je goedkeuring. Wie in België een Pro-abonnement heeft, moet nog wachten: Europa volgt later.\n\nPS: Elke week zet ik de belangrijkste AI-ontwikkelingen op een rij in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIagents #AI #OpenAI #ChatGPT #Skydive #technologie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7538559747889963009/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-15 11:10",
+  "text": "Een bedankje met te veel vingers\n\nABN Amro wilde 22.000 medewerkers bedanken met een kerstpuzzel van het hoofdkantoor. Laurens Verhagen beschrijft in de Volkskrant hoe dat uitdraaide op honderden vernietigende reacties op sociale media.\n\nDe afbeelding is gegenereerd met AI en zit vol fouten: een trap die nergens naartoe gaat, een schaakspel met alleen zwarte stukken, een hand met te veel vingers.\n\nVolgens de bank was de puzzel een bewuste knipoog en kwamen er intern ook veel positieve reacties. Een illustrator inhuren is naar eigen zeggen niet overwogen.\n\nDaar wringt het voor veel mensen. Een geschenk toont ook hoeveel aandacht de gever eraan besteedde, en hier zijn de fouten met het blote oog te zien.\n\nPS: Elke week kijk ik achter de beloftes van AI in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIethiek #AI #AIslop #generatieveAI #werkgeverschap #kerstpakket",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7538546041613127683/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-15 11:07",
+  "text": "Van 'slop' naar 'agency' in één jaar\n\nHet Amerikaanse woordenboek Merriam-Webster kiest 'agency' als woord van het jaar. In het Nederlands kom je uit bij daadkracht, autonomie of regie.\n\nVorig jaar won 'slop', de term voor AI-content van lage kwaliteit. Toen ging het over wat AI produceert, nu over wat AI-systemen zelfstandig uitvoeren.\n\nDie verschuiving volgt de markt. AI-bedrijven verleggen hun focus van chatbots naar agents: systemen die zonder tussenkomst een reeks stappen uitvoeren, zoals code schrijven en uitvoeren.\n\nDaardoor krijgt ook menselijke regie meer aandacht. Wie bepaalt het doel, wie controleert de uitvoering en wie is verantwoordelijk als het misloopt?\n\nOok 'human-made' werd dit jaar opvallend vaak opgezocht. Een label voor iets wat tot voor kort geen label nodig had.\n\nPS: Elke week duid ik wat er achter het AI-nieuws zit in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIethiek #AI #AIagents #Agency #WoordVanHetJaar #MerriamWebster",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7538545202215456768/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
   "date": "2026-12-14 13:47",
   "text": "2027: het jaar waarin elke grote ontdekking AI bevat?\n\nJared Kaplan, medeoprichter en chief science officer van Anthropic, voorspelt in een interview met Nature dat bijna alle belangrijke wetenschappelijke ontdekkingen in 2027 \"op een significante manier\" AI zullen bevatten.\n\nDie voorspelling komt van een bedrijf dat dit jaar de grootste beursgang ooit achter de rug heeft en zijn modellen aan wetenschappers verkoopt.\n\nHet criterium is bovendien ruim. Wanneer telt een ontdekking als \"met AI\"? Een onderzoeker die een model door bestaande datasets laat zoeken, valt er al onder.\n\nKaplan nuanceert zelf: tussen een molecule die aan een doelwit bindt en een echt geneesmiddel ligt een lange weg. Tien jaar vooruitkijken doet hij niet.\n\nOndertussen staat er nog geen enkel door AI ontwikkeld geneesmiddel op de markt.\n\nPS: Wil je zulke claims elke week mee ontleden? Lees 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#BigTech #AI #Anthropic #AIhype #onderzoek #technologie",
   "url": "https://www.linkedin.com/feed/update/urn:li:share:7538223145003008000/",
