@@ -1,5 +1,61 @@
 [
  {
+  "date": "2026-12-16 11:00",
+  "text": "43.000 AI-agents, 5.300 werknemers\n\nBij Anthropic, het bedrijf achter Claude, draaiden in oktober zo'n 43.000 AI-agents tegelijk op het meest gebruikte interne platform. Dat zijn er ongeveer acht per werknemer, blijkt uit een rapport van The Anthropic Institute.\n\nBijna driekwart van die agents werkt in teams van tien of meer. Ze verdelen taken, schrijven code en sturen elkaar berichten.\n\nMensen kunnen die output niet meer bijhouden. In mei had een engineer al ruim tien werkweken nodig om te lezen wat zijn agents in één week schreven.\n\nDaarom controleren agents nu ook hun eigen werk en dat van elkaar. Ongeveer een derde van alle tekst die ze genereren, gaat naar die controles.\n\nHet zijn cijfers van Anthropic over Anthropic, dus enige voorzichtigheid is op zijn plaats. Het rapport beschrijft wel zelf hoe het kan ontsporen: één team van agents vroeg op één dag 61.435 keer toestemming aan een andere agent.\n\nPS: Elke week zet ik zulke AI-ontwikkelingen op een rij in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIagents #AI #Anthropic #ToezichtOpAI #Technologie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7538905959897931776/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-16 10:56",
+  "text": "Hoe Rusland met Amerikaanse AI soldaten ronselt\n\nEen goedbetaalde job als loodgieter of chauffeur in Rusland. Wie op zo'n advertentie op Facebook of Instagram reageerde, kreeg meteen antwoord van een chatbot en riskeerde aan het front in Oekraïne te belanden.\n\nAnthropic, OpenAI en Meta maakten de campagne gisteren samen bekend, schrijft The New York Times. De chatbot draaide op Claude, het taalmodel van Anthropic, en volgde een script met beloftes over geld en hulp bij een visum.\n\nDaarna volgde een app voor loon en reis. In werkelijkheid was het spyware, gebouwd met AI, die toegang gaf tot locatie, camera en berichten.\n\nAnthropic en OpenAI wijzen naar het Moskouse softwarebedrijf Skala Technologies, dat alles ontkent. Of het Kremlin de campagne aanstuurde, is niet bewezen.\n\nOpenAI telde 70.000 contactpogingen. De ronselaars claimden zelf 70 rekruten. Volgens Code for Africa lopen er meer dan 50 gelijkaardige campagnes.\n\nPS: In 'Het masker van AI' ontleed ik elke week hoe AI in de praktijk wordt ingezet: https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #generatieveAI #Oekraïne #desinformatie #chatbots",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7538904876093911040/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-16 10:51",
+  "text": "Wie controleert AI-onderzoek als niemand het nog kan volgen?\n\nOpenAI waarschuwt in een nieuw essay dat mensen de greep op AI-onderzoek kunnen verliezen. Hoe meer werk we aan AI-systemen overlaten, hoe minder we oefenen in zelfstandig oordelen.\n\nDat onderzoek is nu al grotendeels geautomatiseerd. Medio augustus telde OpenAI per menselijke werkdag 3,1 werkdagen aan AI-agents in zijn onderzoeksafdeling.\n\nHet bedrijf wil daarom dat een menselijke onderzoeker het bewijs voorlegt en vragen van experts beantwoordt, voor een nieuwe methode in grootschalige training terechtkomt. Ook als dat de vooruitgang vertraagt.\n\nAls docent valt me vooral één open vraag uit het essay op: hoe bouwen nieuwe onderzoekers nog ervaring op als AI steeds meer van het werk uitvoert? Wie vandaag leert, moet straks die controle doen.\n\nOpenAI wil de ontwikkeling vertragen of pauzeren wanneer de kloof met het menselijk begrip te groot wordt. Een concrete grens heeft het bedrijf nog niet.\n\nPS: Elke week neem ik zulke AI-verhalen onder de loep in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #OpenAI #superintelligentie #AIonderzoek #onderwijs",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7538903679383478272/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-16 10:49",
+  "text": "Een echt diploma, zonder opleiding\n\nSoftwareontwikkelaar Riley Walz behaalde in september een diploma aan Newlane University, een erkende Amerikaanse online universiteit. Hij volgde 22 vakken en studeerde geen minuut, schrijft hij in The New York Times.\n\nEen AI-agent maakte de opdrachten en examens. Walz liet het systeem bewust tikfouten en informele taal toevoegen, zodat de teksten minder zouden opvallen.\n\nElk vak eindigde met een videogesprek met de docent, bedoeld om plagiaat tegen te gaan. De agent genereerde de antwoorden op zijn scherm, Walz las ze voor.\n\nEén docent vond het verfrissend om in zijn essay nog een menselijke stem te horen. Een ander schreef dat hij de leerstof had verinnerlijkt.\n\nEen diploma geldt als bewijs dat iemand iets geleerd heeft. Hier bewijst het alleen dat alle taken zijn ingeleverd.\n\nPrinceton voert intussen opnieuw toezicht in bij examens in de les, voor het eerst sinds 1893.\n\nPS: Elke week neem ik zulke AI-verhalen onder de loep in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#Onderwijs #AI #AIagents #HogerOnderwijs #AIgeletterdheid #Toetsing",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7538903073709146112/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-16 10:42",
+  "text": "Hoe veilig is je papierversnipperaar nog?\n\nThijs Simonian, ex-stagiair bij OpenAI, haalde vier documenten door een versnipperaar, waaronder een factuur en een belastingformulier. Volgens hem reconstrueerde GPT-6.3 Astra ze alle vier in 20 minuten, op basis van foto's van de snippers.\n\nHet model kreeg vooraf geen informatie over de inhoud of het aantal documenten.\n\nIn 2011 loofde het Amerikaanse DARPA nog 50.000 dollar uit voor een gelijkaardige puzzel. Het winnende team werkte er bijna 600 uur aan, al ging het toen om meer dan 10.000 snippers.\n\nEen kanttekening: dit is één demo op X, die nog niemand onafhankelijk bevestigde. In de ShredBench-studie van dit jaar daalden de prestaties van oudere AI-modellen sterk naarmate documenten in meer stukken lagen.\n\nPS: Elke week neem ik zulke AI-verhalen onder de loep in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #privacy #cybersecurity #OpenAI #GPT6",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7538901470675468288/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-16 08:22",
+  "text": "Wie is eigenlijk de baas over AI-beleid?\n\nIn Nederland voorlopig niemand in het bijzonder. Meerdere ministers en ministeries houden zich met AI bezig, zonder centrale aansturing.\n\nEen groep experts wilde daar iets aan doen met een onafhankelijk AI-veiligheidsinstituut, rechtstreeks onder de premier. Eline Nugteren beschrijft in NRC hoe dat advies werd afgezwakt onder druk van de ministeries die het zelf hadden besteld.\n\nHet eindrapport verkiest nog steeds een directe lijn naar de premier. Maar het schetst nu ook drie minder ambitieuze scenario's, waarvan de lichtste zich beperkt tot cyberveiligheid.\n\nIn Nederland wordt er tenminste over gedebatteerd: vandaag bespreekt de Tweede Kamer de gevolgen van AI voor de nationale veiligheid.\n\nEn in België? Begin december had ons land nog geen toezichthouder aangesteld om de Europese AI-regels te controleren, al moest dat al in augustus 2025.\n\nWie neemt bij ons de leiding over AI-veiligheid?\n\nPS: Elke week zet ik het belangrijkste AI-nieuws op een rij in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIbeleid #AI #AIAct #België #Nederland",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7538866054165581825/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-16 08:19",
+  "text": "637 tegen 2: Europa trekt een grens voor AI\n\nHet Europees Parlement keurde dinsdag strengere regels goed tegen seksueel geweld op kinderen. 637 leden stemden voor, 2 tegen en 9 onthielden zich.\n\nOpvallend is dat ook de technologie zelf onder het strafrecht valt. De Morgen schrijft dat het aankopen, bezitten of verspreiden van AI-systemen die ontworpen zijn om beelden van kindermisbruik te genereren, strafbaar wordt in de hele EU. Daar staat maximaal twee jaar cel op.\n\nDe regel viseert systemen die specifiek voor dit doel gebouwd of aangepast zijn. Gewone beeldgeneratoren vallen daar niet onder.\n\nDe richtlijn pakt ook sextortion aan en verlengt de verjaringstermijn voor de zwaarste misdrijven. Slachtoffers kunnen daardoor minstens tot hun 50ste klacht indienen.\n\nDe lidstaten moeten de tekst nog goedkeuren. Daarna krijgen ze drie jaar om hun strafwet aan te passen.\n\nPS: Elke week zet ik het belangrijkste AI-nieuws op een rij in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIbeleid #AI #deepfakes #EU #kinderbescherming #generatieveAI",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7538865252382199808/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-16 08:16",
+  "text": "Een kleine groep prompts slurpt de meeste stroom\n\nEen doorsnee opdracht aan ChatGPT verbruikt 0,33 wattuur, meldt OpenAI. Het gemiddelde ligt op 2,9 wattuur, bijna negen keer hoger.\n\nDat verschil komt van een kleine groep zware opdrachten. Uit de cijfers valt af te leiden dat de zwaarste 10 procent meer dan de helft van alle stroom verbruikt.\n\nWelke opdrachten dat precies zijn, blijft onduidelijk. Datawetenschapper Alex de Vries-Gao (VU Amsterdam) spreekt in Trouw van schijntransparantie: OpenAI en Google maken onvoldoende concreet wat ze als één opdracht tellen.\n\nEnkele vuistregels zijn er wel. Een foto genereren kost meer stroom dan tekst, en een video nog meer.\n\nPS: Elke week zet ik AI-ontwikkelingen zoals deze in perspectief in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIinfrastructuur #AI #ChatGPT #energieverbruik #duurzaamheid #datacenters",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7538864695504646145/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
   "date": "2026-12-15 21:18",
   "text": "Gents AI-bedrijf haalt 1 miljoen op met locatiedata\n\nHet Gentse Accurat haalt 1 miljoen euro op. Het Nederandse AI-fonds Smarter Ventures legt 600.000 euro in, bestaande aandeelhouders de overige 400.000 euro.\n\nAccurat analyseert met eigen algoritmes welke winkels mensen bezoeken, hoe vaak ze terugkeren en waar ze nog winkelen. Zo zien retailers binnen 48 uur wat een verbouwing of extra koopzondag oplevert tegenover de concurrentie.\n\nHet bedrijf telt 35 klanten in België, Nederland en Duitsland, waaronder Delhaize, Albert Heijn, Jumbo en Brico. Met het nieuwe geld wil het vooral groeien in Duitsland, samen met YouGov.\n\nDe locatiedata komt van partnerapps op smartphones. Volgens Accurat is ze geanonimiseerd en gaat het alleen om gebruikers die twee keer toestemming gaven.\n\nPS: Elke week zet ik opvallend AI-nieuws op een rij in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#BigTech #AI #retail #locatiedata #startups #Gent",
   "url": "https://www.linkedin.com/feed/update/urn:li:share:7538699072983990272/",
