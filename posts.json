@@ -1,5 +1,124 @@
 [
  {
+  "date": "2026-12-17 11:24",
+  "text": "Google vindt 140 onbekende lekken in zijn eigen browsercode\n\nGoogle stelde gisteren Gemini Titanium voor, een AI-model dat speciaal voor cybersecurity is getraind. Het spoort kwetsbaarheden op, test of ze te misbruiken zijn en genereert een patch.\n\nHet Chrome-team zette het model in op Chromium, de opensourcecode onder Chrome, Edge en andere browsers. Dat leverde volgens Google 140 kwetsbaarheden op die nog niemand had gemeld.\n\nHet model is niet vrij beschikbaar, want wie lekken kan vinden, kan ze ook misbruiken. Alleen gescreende partners krijgen toegang, zoals beheerders van kritieke infrastructuur en bevriende overheden.\n\nVijf externe onderzoekers en teams meldden na 48 uur testen al meer dan 100 onbekende lekken. De details blijven voorlopig geheim, zodat de makers van de software eerst kunnen patchen.\n\nPS: Elke week zet ik AI-nieuws zoals dit in perspectief in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #cybersecurity #Gemini #Google #Chromium #AI",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7539274335367335936/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-17 09:25",
+  "text": "België heeft nog geen AI-waakhond\n\nOp de G20 voorspelde de Finse president Stubb een AI-catastrofe binnen zes maanden. De Britse premier Burnham sprak over maanden, mogelijk weken, tot een gevaarlijk incident.\n\nBondskanselier Merz verwees naar Pearl Harbor, een vergelijking van JPMorgan-topman Jamie Dimon. Zonder goede regels kan de situatie volgens hem volledig ontsporen.\n\nEn België? Onze regering is sinds 12 december in lopende zaken. De wet die toezichthouders voor de AI Act aanduidt, lag begin december nog op de regeringstafel.\n\nDe ontwikkeling van AI wacht niet op een begrotingsakkoord. Daarom een oproep aan alle partijen, van meerderheid tot oppositie: voer het debat over AI, in het parlement en in alle openheid.\n\nAI kan de wetenschap vooruithelpen en nieuwe medicijnen dichterbij brengen. Die kansen krijgen pas ruimte als we de risico's indammen, en dat werk moet nu beginnen, ook zonder nieuwe regering.\n\nPS: Elke week ontleed ik AI-ontwikkelingen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIbeleid #AI #AIveiligheid #cybersecurity #AIAct #België",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7539244385729818624/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-17 09:17",
+  "text": "Zelfde technologie, ander debat per hoofdstad\n\nIn het Ierse parlement gaat 82% van de vermeldingen van AI-bedrijven over Grok, de chatbot van xAI. In Japan gaat drie op de vier over Anthropic.\n\nDat blijkt uit een analyse van LegislatureIQ. Die telt een jaar lang welke AI-bedrijven opduiken in officiële verslagen uit 11 landen en de EU.\n\nDe thema's verschillen mee. Bij xAI gaat het vooral over online schade, zoals deepfakes en de veiligheid van kinderen. Bij Anthropic over veiligheid en cyberrisico's.\n\nLokale spelers wegen soms door. In Frankrijk haalt Mistral 33%, na OpenAI met 53%. In Canada staat het eigen Cohere bovenaan met 46%.\n\nDe analyse zoekt op trefwoorden en meet dus aandacht, niet de kwaliteit van het debat. In het Europees Parlement viel de naam Mistral vijf keer, die van Anthropic 31 keer.\n\nPS: Elke week zet ik opvallende AI-ontwikkelingen op een rij in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIbeleid #AI #Europa #politiek #Mistral #Grok",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7539242399341015040/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-17 09:13",
+  "text": "Een lettertype als slot op je tekst\n\nDe Australische universiteit RMIT lanceerde deze maand Sans AI, een lettertype dat het scrapen van teksten voor AI-training moet bemoeilijken. \n\nHet principe: de tool vervangt elk teken door een willekeurige, verborgen code. Alleen de unieke versie van het lettertype bij jouw document zet die code weer om in de juiste letter.\n\nOp je scherm zie je dus een gewone tekst. Wie hem kopieert of scrapet, krijgt wartaal.\n\nSans AI is gratis beschikbaar als Chrome-extensie en werkt ook voor pdf's. RMIT mikt op auteurs, journalisten en scenaristen die hun werk uit trainingsdata willen houden.\n\nDe bescherming heeft grenzen: software voor tekstherkenning haalt de tekst nog altijd uit een screenshot. Ook schermlezers voor blinden en slechtzienden struikelen over de verborgen code. RMIT zegt aan een oplossing te werken.\n\nPS: Elke week neem ik AI-ontwikkelingen zoals deze onder de loep in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIethiek #AI #auteursrecht #webscraping #generatieveAI #toegankelijkheid",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7539241424475705344/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-17 09:08",
+  "text": "Vier jaar na ChatGPT debatteert Den Haag over AI\n\nWoensdag hield de Tweede Kamer haar eerste commissiedebat over de brede maatschappelijke gevolgen van AI. Van FVD tot Volt klonk dezelfde kritiek: niemand heeft de regie, schrijft Eline Nugteren in NRC.\n\nVoor vragen over cybersecurity verwees staatssecretaris Willemijn Aerdts naar een minister, voor vragen over digitale inkoop naar een andere staatssecretaris. Beiden waren afwezig.\n\nAerdts is net blij dat elke bewindspersoon een eigen verantwoordelijkheid heeft. Ook minister Heleen Herbert wil liever vaart maken met bestaande plannen dan een nieuwe rol creëren.\n\nEn hoe zit dat in België? Federaal is Vanessa Matz bevoegd voor digitalisering, in Vlaanderen minister-president Matthias Diependaele.\n\nBegin december had België nog geen autoriteit aangeduid die toeziet op het Europese verbod op AI-systemen die zonder toestemming intieme beelden genereren. Dat verbod geldt sinds 2 december.\n\nBij wie zou jij vandaag aankloppen met een klacht over een AI-systeem?\n\nPS: Elke week ontleed ik zulke AI-verhalen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIbeleid #AI #AIAct #België #Nederland #digitalisering",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7539240009887797248/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-17 08:59",
+  "text": "\"Russische roulette\": staten slepen AI-bedrijven voor de rechter\n\nNew Mexico, Rhode Island, Kentucky en New Hampshire hebben onder meer OpenAI, Anthropic, Google, Meta en SpaceX aangeklaagd. Volgens de staten spelen de bedrijven \"Russische roulette\" met de levens van hun inwoners.\n\nDe aanklacht haalt waarschuwingen van de AI-sector zelf aan. Zo schatte Anthropic-CEO Dario Amodei de kans dat het met AI catastrofaal misloopt op 10 tot 25 procent. Toch vertragen de bedrijven volgens de staten zelden.\n\nOpenAI zegt dat het trainingen heeft gepauzeerd en modellen niet heeft uitgebracht als ze niet veilig genoeg waren. Anthropic betwist de claims en zegt dat het zijn modellen vooraf test op gevaarlijke capaciteiten. Beide bedrijven zeggen voorstander te zijn van wetgeving.\n\nDe staten vragen de rechter om de verdere ontwikkeling van de gevaarlijkste modellen in de hele VS voorlopig stil te leggen. Nieuwe modellen zouden eerst aan afdwingbare veiligheidsnormen moeten voldoen, nog voor ze getest of uitgerold worden.\n\nPS: Elke week zet ik de belangrijkste AI-ontwikkelingen op een rij in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #OpenAI #Anthropic #AIregulering #technologie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7539237840317095938/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-17 08:53",
+  "text": "Plots kan Google wél zonder AI\n\nIn november zei Google nog dat AI te diep in zijn zoekmachine verweven zat om die voor scholen uit te schakelen. Wie geen AI wilde, moest het zonder Google Search doen.\n\nZes weken later kan het toch. Google betaalt 1 miljard dollar in een schikking met de Amerikaanse toezichthouder FTC en geeft scholen en ouders een zoekmachine zonder AI-overzichten en AI-modus.\n\nDe FTC verwijt Google dat het zijn chatbot Gemini uitrolde bij kinderen onder 13 zonder toestemming van de ouders. Google erkent de beschuldigingen niet en spreekt van selectief gekozen citaten.\n\nHet is de hoogste schikking ooit onder de Amerikaanse privacywet voor kinderen. Het vorige record, 400 miljoen dollar van TikTok, dateert van augustus.\n\nDe optie komt de komende maanden wereldwijd beschikbaar voor lagere en secundaire scholen. Ouders kunnen hetzelfde instellen via Family Link.\n\nPS: Elke week zet ik zulke AI-verhalen in hun context in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#BigTech #AI #Google #Gemini #AIinhetonderwijs #privacy",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7539236441038442496/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-17 08:52",
+  "text": "Een exploit die zich aanpast tijdens de aanval\n\nEen kwetsbaarheid in software vinden is één ding, ze betrouwbaar misbruiken is vaak veel moeilijker. Een aanval die in het lab werkt, loopt op een drukke server geregeld vast.\n\nOpenAI publiceerde deze week een techniek die dat verandert. Het model GPT-6 Cyber stuurt de aanval bij terwijl ze loopt, op basis van wat de server op dat moment teruggeeft.\n\nDe test draaide rond een lek in NGINX, software achter bijna één op de vijf van de drukste websites. Het vaste script faalde in elke poging, de aanval met het model slaagde telkens.\n\nEen kanttekening: OpenAI testte dit zelf, op een eigen testserver, en vermeldt niet hoeveel pogingen het deed.\n\nVoor IT-teams telt een lek dat \"moeilijk te misbruiken\" heet dus minder snel als uitstelbaar. Het NGINX-lek zat ruim elf jaar in de code. Sinds 18 november is er een patch: versie 1.30.7 of 1.31.9.\n\nPS: Elke week ontleed ik zulke AI-ontwikkelingen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #cybersecurity #OpenAI #NGINX #technologie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7539235982810775552/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-17 08:47",
+  "text": "Adobe bouwt een uitknop voor generatieve AI\n\nGebruikers van Photoshop en Lightroom kunnen voortaan alle generatieve AI-functies in één keer uitschakelen. Functies zoals Generative Fill en Generative Expand worden dan grijs en onbruikbaar.\n\nDe aanleiding komt uit de journalistiek. The New York Times vroeg freelancefotografen eind november om de nieuwste Photoshop niet te gebruiken: sommige functies kunnen een foto als AI-gegenereerd labelen zonder dat de fotograaf het merkt.\n\nDat label is bovendien grof. Het toont dat er een generatieve functie gebruikt is, maar niet welk deel van het beeld bewerkt werd.\n\nToch is er ook veel vraag naar die functies. Volgens Adobe gebruikt een derde van de Lightroom-gebruikers generatieve AI.\n\nDe uitknop vind je in de instellingen, onder 'Generative AI', vanaf Photoshop 28.1, Lightroom Classic 16.1 en Lightroom 10.1. Illustrator en InDesign volgen in januari.\n\nPS: Elke week ontleed ik zulke AI-verhalen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIethiek #generatieveAI #Adobe #Photoshop #fotografie #journalistiek",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7539234794623254529/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-17 08:22",
+  "text": "AI zou fraude makkelijker maken. Nu spoort het ook fouten op.\n\nDe start-up Blacklight Science doorzocht meer dan een miljoen wetenschappelijke papers. In 500 daarvan lijken cijfers die als echte data gepresenteerd werden, uit een randomgenerator te komen, schrijft The New York Times.\n\nZo'n generator volgt een algoritme: wie van hetzelfde startgetal vertrekt, krijgt vaak exact dezelfde reeks. Daardoor laat die een herkenbaar spoor na.\n\nHet speurwerk gebeurde deels met klassieke software. Een AI-model hielp om valse treffers weg te filteren, maar critici missen details over de menselijke controle van de resultaten.\n\nOp de lijst staat ook een Nature-paper van Nobelprijswinnaar David Baker, die een onderzoek startte. Of het telkens om slordigheid, een fout of fraude gaat, staat nog niet vast.\n\nBij een Deense ALS-studie is er al een verklaring: een onderzoeker overschreef de echte data per ongeluk met tijdelijke willekeurige cijfers. Het team bereidt een correctie voor.\n\nPS: Elke week neem ik zulke AI-verhalen onder de loep in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#Wetenschap #AI #onderzoek #wetenschappelijkeintegriteit #datakwaliteit #peerreview",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7539228583798673409/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-17 08:20",
+  "text": "De stille vacaturestop achter AI\n\nHet effect van AI op jobs zit minder in ontslagrondes dan in vacatures die nooit verschijnen. Dat blijkt uit een analyse van The Wall Street Journal.\n\nServiceNow houdt zijn personeelsbestand dit jaar stabiel op zo'n 29.000 mensen. Zonder AI waren er 9.500 bij gekomen, zegt CEO Bill McDermott.\n\nAnthropic, zelf verkoper van AI, ondervroeg 58 zakelijke klanten. Twee op de drie werven minder aan door AI, slechts twee bedrijven koppelden er een ontslag aan.\n\nEen ontslagronde haalt het nieuws, een functie die na een vertrek leeg blijft niet. Hoe zwaar AI daarin weegt, is moeilijk te meten: ook besparingen spelen mee.\n\nWereldwijd verwacht 22% van de werkgevers de komende vijf jaar minder of niet aan te werven, blijkt uit een enquête van het World Economic Forum. 17% verwacht ontslagen, een kwart net meer personeel.\n\nPS: Elke week zet ik AI-nieuws zoals dit in perspectief in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#ToekomstVanWerk #AI #arbeidsmarkt #vacatures #automatisering",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7539228060240248832/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-17 08:18",
+  "text": "AI maakt van iedereen een beetje IT'er\n\nVerkopers gebruiken Claude in 34% van hun werkgesprekken voor computertaken. Amper 6% gaat over verkopen zelf.\n\nDat blijkt uit het nieuwe Economic Index-rapport van Anthropic, het bedrijf achter Claude. Het onderzoekt dus het gebruik van zijn eigen product, bij mensen die Claude al geregeld inzetten voor hun werk.\n\nHet patroon keert terug in 16 van de 18 beroepsgroepen buiten IT: computertaken wegen er zwaarder door dan het eigen vak. In de transportsector is de verhouding 38% tegenover 1%, bij managers 36% tegenover 8%.\n\nTwee groepen wijken af. Juristen gebruiken Claude vooral voor juridisch werk (29% tegenover 16%).\n\nIn het onderwijs ligt het dichter bij elkaar: 28% van de gesprekken gaat over onderwijstaken, 25% over computertaken.\n\nPS: Elke week zet ik zulke AI-cijfers in hun context in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#ToekomstVanWerk #AI #Claude #arbeidsmarkt #digitalevaardigheden #onderwijs",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7539227557498392576/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-16 19:02",
+  "text": "Van wie is de tijd die AI bespaart?\n\nIn 1930 voorspelde econoom John Maynard Keynes dat we een eeuw later nog 15 uur per week zouden werken. In België ligt de wettelijke werkweek sinds 2003 onveranderd op 38 uur.\n\nKhalid Benhaddou haalt die voorspelling aan in Knack. Hij vindt dat het AI-debat vooral over jobs en productiviteit gaat, en te weinig over wie de gewonnen tijd krijgt.\n\nZijn voorbeeld komt uit het onderwijs. Een leerkracht met minder administratie kan meer tijd maken voor een leerling die het moeilijk heeft, of krijgt gewoon extra leerlingen.\n\nCijfers uit Nederland tonen waar die tijd nu heen gaat. In een bevraging van Indeed zegt 61% van de AI-gebruikers de tijdwinst te vullen met meer werk. 31% houdt er ook iets van voor zichzelf.\n\nPS: Elke week bekijk ik wat AI met werk en samenleving doet in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#ToekomstVanWerk #AI #arbeidsmarkt #productiviteit #werkdruk #technologie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7539027189204176896/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-16 18:59",
+  "text": "De helft van de Belgische bedrijven gebruikt nu AI\n\n50,3% van de Belgische bedrijven met minstens 10 werkenden gebruikt AI, blijkt uit nieuwe cijfers van Eurostat. Het Europese gemiddelde ligt op 32,5%.\n\nBelgië staat daarmee vierde in de EU, na Denemarken en Nederland (beide 58,8%) en Finland (55,1%). Roemenië sluit de rij met 12%.\n\nDe stijging gaat snel: volgens Statbel (Statistics Belgium) zat België in 2024 nog aan 24,7%. Grote bedrijven lopen voorop met 89,6%, bij bedrijven met 10 tot 49 werkenden is dat 45,2%.\n\nEen kanttekening: een bedrijf telt al mee zodra het één AI-technologie gebruikt. Een kmo die af en toe een afbeelding laat genereren, weegt in dit cijfer even zwaar als een bedrijf dat zijn hele planning met AI automatiseert.\n\nHoe vaak bedrijven AI inzetten en wat het oplevert, valt uit deze 50,3% niet af te leiden.\n\nPS: Elke week zet ik AI-cijfers en AI-nieuws in perspectief in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#ToekomstVanWerk #AI #Eurostat #Statbel #digitalisering #kmo",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7539026436397957121/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-16 18:56",
+  "text": "Liever minder goede AI, als ze maar van ons is\n\nTussen 74 en 79% van de ondervraagden in vijf Europese landen kiest voor AI onder nationale controle, ook als die minder geavanceerd is. Dat blijkt uit een peiling van de ngo Seismic Foundation.\n\nOf het alternatief uit de VS of China komt, maakt weinig verschil. In vier van de vijf landen kiest 8 tot 11% voor Amerikaanse AI en 9 tot 11% voor Chinese.\n\nHet vertrouwen in de eigen overheid ligt een pak lager. In vier landen rekent slechts 18 tot 21% erop dat die AI verantwoord ontwikkelt.\n\nDe peiling liep in Duitsland, Frankrijk, het VK, Spanje en Nederland. Belgen kregen de vraag niet.\n\nPS: Elke week zet ik het AI-nieuws in perspectief in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIbeleid #AI #digitalesoevereiniteit #Europa #technologie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7539025633608192001/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-16 18:54",
+  "text": "AI-agents nemen geen kerstvakantie\n\nCERT-EU, de cyberbeveiligingsdienst van de Europese instellingen, ziet sinds oktober steeds meer incidenten waarbij AI de aanval zelf uitvoert. Mensen houden daarbij waarschijnlijk vooral toezicht.\n\nDe technieken zijn bekend, de snelheid en de schaal zijn nieuw. Het gaat om een standaardwachtwoord, een vergeten account of een toepassing die per ongeluk online staat.\n\nBeveiligingsbedrijf CrowdStrike beschrijft een campagne tegen zo'n 290 organisaties in bijna 60 landen en gebieden. Na ongeveer 6 tot 16 uur draaiden de aanvallers eigen code op systemen van slachtoffers.\n\nCERT-EU verwacht de komende weken nog meer van zulke aanvallen, ook via leveranciers. Tijdens de feestdagen zijn teams kleiner en reageren ze trager.\n\nHet advies: patch systemen die aan het internet hangen binnen één dag. En wat tijdens de vakantie niet nodig is, schakel je uit.\n\nPS: Elke week ontleed ik zulke AI-ontwikkelingen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #cybersecurity #AIagents #CERTEU",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7539025107441061888/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-16 18:52",
+  "text": "107 Belgische AI-start-ups, twee winnaars\n\n107 Belgische start-ups dienden een dossier in voor AI-Openers, de wedstrijd van De Standaard voor AI met een positieve impact. Gisteravond kregen twee ervan in Gent een prijs.\n\nDe juryprijs ging naar EDGX, dat AI-computers voor satellieten bouwt. Die verwerken beelden al in de ruimte, waardoor een waarschuwing voor een bosbrand of olievlek na tien minuten kan vertrekken. Nu duurt het tot drie uur voor zulke beelden de aarde bereiken.\n\nDe lezers kozen Sightera, een spin-off van de universiteit en het ziekenhuis van Antwerpen. Het bedrijf zet AI in om medicijnen te zoeken tegen moeilijk behandelbare kankers, en test molecules op weefsel van uitbehandelde patiënten.\n\nBeide bedrijven staan nog vroeg in hun traject. De eerste computer van EDGX vertrok in maart naar de ruimte, voor een experimentele missie met steun van ESA.\n\nPS: Elke week bespreek ik wat AI wel en niet waarmaakt in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#BigTech #AI #startups #ruimtevaart #gezondheidszorg #innovatie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7539024666942939136/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
   "date": "2026-12-16 11:00",
   "text": "43.000 AI-agents, 5.300 werknemers\n\nBij Anthropic, het bedrijf achter Claude, draaiden in oktober zo'n 43.000 AI-agents tegelijk op het meest gebruikte interne platform. Dat zijn er ongeveer acht per werknemer, blijkt uit een rapport van The Anthropic Institute.\n\nBijna driekwart van die agents werkt in teams van tien of meer. Ze verdelen taken, schrijven code en sturen elkaar berichten.\n\nMensen kunnen die output niet meer bijhouden. In mei had een engineer al ruim tien werkweken nodig om te lezen wat zijn agents in één week schreven.\n\nDaarom controleren agents nu ook hun eigen werk en dat van elkaar. Ongeveer een derde van alle tekst die ze genereren, gaat naar die controles.\n\nHet zijn cijfers van Anthropic over Anthropic, dus enige voorzichtigheid is op zijn plaats. Het rapport beschrijft wel zelf hoe het kan ontsporen: één team van agents vroeg op één dag 61.435 keer toestemming aan een andere agent.\n\nPS: Elke week zet ik zulke AI-ontwikkelingen op een rij in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIagents #AI #Anthropic #ToezichtOpAI #Technologie",
   "url": "https://www.linkedin.com/feed/update/urn:li:share:7538905959897931776/",
@@ -10,6 +129,13 @@
   "date": "2026-12-16 10:56",
   "text": "Hoe Rusland met Amerikaanse AI soldaten ronselt\n\nEen goedbetaalde job als loodgieter of chauffeur in Rusland. Wie op zo'n advertentie op Facebook of Instagram reageerde, kreeg meteen antwoord van een chatbot en riskeerde aan het front in Oekraïne te belanden.\n\nAnthropic, OpenAI en Meta maakten de campagne gisteren samen bekend, schrijft The New York Times. De chatbot draaide op Claude, het taalmodel van Anthropic, en volgde een script met beloftes over geld en hulp bij een visum.\n\nDaarna volgde een app voor loon en reis. In werkelijkheid was het spyware, gebouwd met AI, die toegang gaf tot locatie, camera en berichten.\n\nAnthropic en OpenAI wijzen naar het Moskouse softwarebedrijf Skala Technologies, dat alles ontkent. Of het Kremlin de campagne aanstuurde, is niet bewezen.\n\nOpenAI telde 70.000 contactpogingen. De ronselaars claimden zelf 70 rekruten. Volgens Code for Africa lopen er meer dan 50 gelijkaardige campagnes.\n\nPS: In 'Het masker van AI' ontleed ik elke week hoe AI in de praktijk wordt ingezet: https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #generatieveAI #Oekraïne #desinformatie #chatbots",
   "url": "https://www.linkedin.com/feed/update/urn:li:share:7538904876093911040/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-16 10:54",
+  "text": "Eén strofe herschrijven, de rest van het nummer blijft staan\n\nWie met AI muziek maakte, begon bij elke fout vaak opnieuw: nieuwe prompt, nieuw nummer. Google stelde gisteren Lyria 4 voor, een muziekmodel waarmee je ook losse onderdelen kan aanpassen.\n\nHet model genereert eerst een songplan met tijdscodes: intro, strofe, refrein, tempo, instrumenten en tekst. Daarna kan je één passage herschrijven, een instrument vervangen of het genre omgooien.\n\nVertrekken van een eigen opname kan ook, zoals een drumpatroon of een gitaarriff. Het model bouwt daar een arrangement rond, tot vijf minuten lang.\n\nGoogle noemt zelf ook beperkingen: heel korte aanpassingen in een drukke mix, fijne mixcorrecties en complexe maatwisselingen lukken nog niet altijd.\n\nSongteksten vertalen met behoud van de stemklank kan onder meer in het Engels, Spaans, Frans en Japans. Nederlands staat nog niet in het lijstje dat Google vermeldt.\n\nPS: Elke week zet ik de opvallendste AI-ontwikkelingen op een rij in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AImodellen #AI #generatieveAI #AImuziek #Lyria4 #Google",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7538904373112971264/",
   "sharedUrl": "",
   "deleted": false
  },
