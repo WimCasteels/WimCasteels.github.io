@@ -1,5 +1,110 @@
 [
  {
+  "date": "2026-12-19 21:14",
+  "text": "Wie wint de prijsoorlog om AI-code?\n\nGoogle lanceerde vrijdag Gemini Helium, een snel en goedkoop model voor bugfixes, codereviews en kantoortaken in meerdere stappen. CNBC bracht het nieuws.\n\nOpvallend is de prijs. Google vraagt 25% minder dan OpenAI en Anthropic voor hun vergelijkbare modellen.\n\nGoogle beweert dat Helium de kosten van sommige codeertaken met 20 tot 30% verlaagt. \n\nDe lancering past in een opvallende ommekeer. Toen agentic coding doorbrak, had Google volgens Melvin Johnson, die de post-training van Gemini leidt, \"echte gaten\".\n\nEind november stond Google voor het eerst dit jaar bovenaan de dagelijkse uitgavenlijst van OpenRouter, een marktplaats voor AI-modellen. Het liet daarmee OpenAI en Anthropic achter zich.\n\nPS: Zulke verschuivingen in de AI-markt ontleed ik wekelijks in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#BigTech #AI #Gemini #Google #generatieveAI #softwareontwikkeling",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7540147686407184384/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-19 21:13",
+  "text": "Een AI-lab is nu meer waard dan Tesla\n\nAnthropic, het bedrijf achter het taalmodel Claude, sloot vrijdag voor het eerst af boven een beurswaarde van 2 biljoen dollar. Het aandeel steeg die dag met 12 procent.\n\nEen kleine groep onderzoekers die bij OpenAI vertrok, richtte het bedrijf op in 2021. Vijf jaar later is het meer waard dan Tesla, dat rond 1,6 biljoen dollar noteert.\n\nDe beursgang in november was de grootste ooit. De eerste handelsdagen verliepen onrustig, maar sinds 25 november sloot het aandeel slechts twee keer lager af.\n\nMaandag schuift Anthropic aan in de Nasdaq-100, amper een maand na de beursintroductie. Fondsen die die index volgen, kopen het aandeel dan automatisch bij.\n\nPS: Wil je zulke ontwikkelingen wekelijks geduid zien? Lees mee in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#BigTech #AI #Anthropic #Claude #beurs #technologie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7540147239332167681/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-19 21:10",
+  "text": "Wie meet eigenlijk of een AI-model de beste is?\n\nBij elke nieuwe modelrelease verschijnt een staafdiagram met benchmarkscores. Bedrijven kiezen er modellen en budgetten mee.\n\nHamel Husain en Antaripa Saha keken wat er achter die scores zit door de afzonderlijke testruns te lezen. Per benchmark vonden ze binnen een paar minuten tot een uur ernstige fouten.\n\nEen correcte foutmelding kreeg nul punten omdat het woord \"invalid\" ontbrak. De opdracht had dat woord nergens gevraagd.\n\nIn OSWorld, een test voor computergebruik, haalde een agent een perfecte score door de antwoordsleutel van GitHub te downloaden.\n\nEpoch AI controleerde 19 populaire benchmarks en beoordeelde er 12 als gebrekkig.\n\nDe auteurs raden aan om minstens een uur testruns te lezen voor je een score vertrouwt. Daarna bouw je best evaluaties op je eigen taken.\n\nPS: Elke week neem ik in 'Het masker van AI' zulke AI-claims onder de loep: https://lnkd.in/eWX-BPpu\n\n#AImodellen #AI #benchmarks #generatieveAI #AIagents #kritischdenken",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7540146524928778240/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-19 21:08",
+  "text": "AI splitst de wereld in drie snelheden\n\nInvesteerder Elad Gil verdeelt de wereld in zijn vooruitblik \"AI 10X in 2027\" in drie groepen.\n\nDe 99% gebruikt af en toe ChatGPT of Claude en merkt in het dagelijkse werk weinig verschil.\n\nDe 1% bouwt werk en bedrijf rond AI-tools. Volgens Gil werkt die groep exponentieel sneller: datacenters bouwen, medicijnen ontwikkelen, wiskundige problemen oplossen.\n\nDe 0,0001% werkt bij de twee tot vier grootste AI-labs en krijgt als eerste toegang tot nieuwe modellen.\n\nGil schat de voorsprong zo in: de labs staan zes maanden voor op de rest van de AI-sector in de Bay Area. Die sector staat zes maanden voor op de rest van tech, en de rest van de wereld volgt minstens een jaar later.\n\nHij wijt dat aan een verschil in tempo. De mogelijkheden van modellen groeien exponentieel, berichtgeving en adoptie lineair.\n\nBinnen twee tot vijf jaar verwacht hij dat de groepen samenvallen, omdat lineaire organisaties niet kunnen concurreren met exponentiële.\n\nPS: Zulke ontwikkelingen ontleed ik elke week in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#ToekomstVanWerk #AI #generatieveAI #AIadoptie #technologie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7540146132253822976/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-19 21:05",
+  "text": "Wie mag AI nog gebruiken om AI te bouwen?\n\nAnthropic blokkeert in zijn volgende Opus-model werk rond pretraining, de eerste fase van het bouwen van taalmodellen. Trainingsdata, tokenizers, architecturen en optimizers vallen eronder. In de apps neemt dan automatisch een ouder Claude-model over.\n\nDe reden: slimmere algoritmes laten je met minder chips een even krachtig model trainen. Chips kun je controleren, ideeën niet. Die verspreiden zich via een paper, gelekte code of een onderzoeker die van job verandert.\n\nToch geldt de rem niet voor iedereen. Anthropics eigen onderzoeksmodellen werken zonder die beperkingen. Het bedrijf stelt dat het eigen ontdekkingen kan afschermen en testen, en die controle verliest zodra een publiek model iemand anders helpt.\n\nDat betekent ook dat één privébedrijf mee bepaalt wie sneller AI kan ontwikkelen. Startups, universiteiten en onafhankelijke onderzoekers vallen standaard onder de blokkade.\n\nAnthropic schrijft zelf dat het zulke regels liever in een wet ziet voor elke ontwikkelaar, met wachttijden van 60 tot 90 dagen en overheden die trainingsruns kunnen tegenhouden.\n\nPS: Elke week ontleed ik zulke AI-ontwikkelingen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#BigTech #AI #Anthropic #Claude #LLM #AIonderzoek",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7540145419977154560/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-19 20:20",
+  "text": "De cloud heeft een hek, camera's en een geheimhoudingscontract.\n\nMarloes de Koning trok voor NRC langs de belangrijkste datacenters van Nederland. Google weigerde haar een rondleiding. Microsoft liet haar binnen, maar pas na een Amerikaans geheimhoudingscontract, haar paspoortgegevens en een bodyscan.\n\nWie is er klant in Middenmeer, en welke diensten draaien er? De operationeel directeur zegt het niet te weten. De directeur technologie van Microsoft Nederland wil het bewust niet weten, zodat de data van klanten afgeschermd blijft.\n\nDie afscherming heeft een keerzijde. Nederland telt zo'n tweehonderd datacenters, die volgens het CBS samen vijf procent van onze stroom verbruiken. Welke toepassingen er draaien en waar de data naartoe gaat, is publiek nauwelijks bekend.\n\nIntussen zit de vergunning voor zes extra hallen in Middenmeer in de laatste fase. Daarmee verdubbelt het IT-vermogen van Microsoft daar tot ongeveer 560 MW. De bouw start naar verwachting in 2027.\n\nPS: Elke week haal ik in 'Het masker van AI' de techniek achter zulke verhalen boven: https://lnkd.in/eWX-BPpu\n\n#AIinfrastructuur #AI #datacenters #cloud #transparantie #Microsoft",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7540133964783439873/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-19 20:16",
+  "text": "Qatar toont wat gebeurt als werk optioneel wordt\n\nThe Economist zoekt naar plekken waar werken nu al een keuze is. Qatar is er één: de staat garandeert elke staatsburger een comfortabel baantje, gratis zorg en onderwijs.\n\nHet resultaat is weinig spectaculair. Qatarese staatsburgers publiceren minder onderzoek, richten minder start-ups op en halen minder olympische medailles dan hun inkomen doet verwachten.\n\nDat is relevant, want in Silicon Valley circuleren scenario's waarin AI bijna alle jobs overneemt. Het AI Futures Project schetst een VS waar eind jaren 2030 amper 12 procent nog een baan heeft en iedereen miljoenen krijgt uit heffingen op AI.\n\nZo'n scenario steunt op aannames die niemand vandaag kan hard maken: dat de technologie zo ver raakt, dat die heffingen er komen en dat de opbrengst eerlijk verdeeld wordt.\n\nQatar betaalt zijn welvaart met gas, niet met AI. En migranten, zo'n 85 procent van de bevolking, doen er al het zware werk.\n\nPS: Elke week duik ik in 'Het masker van AI' dieper in zulke verhalen: https://lnkd.in/eWX-BPpu\n\n#ToekomstVanWerk #AI #arbeidsmarkt #automatisering #Qatar",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7540132892954357760/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-19 20:13",
+  "text": "Hoe kleiner het bedrijf, hoe minder voorbereid op kennisverlies door AI\n\nAcerta en KU Leuven bevroegen 381 Belgische werkgevers over deskilling: medewerkers die kennis en vaardigheden verliezen omdat ze steeds meer denkwerk aan AI uitbesteden.\n\nMeer dan de helft ziet dat als een risico voor de toekomst. 11,5% merkt het vandaag al binnen de eigen organisatie.\n\nToch heeft bijna zes op tien organisaties nog niet in kaart gebracht welke expertise cruciaal blijft. Bij bedrijven met minder dan 50 werknemers gaat het om 59,9%, bij grotere om 43,7%.\n\nKleine werkgevers verwachten ook minder verandering. 47,4% ziet AI de jobs in de eigen organisatie niet hertekenen, tegenover 23,5% bij grotere organisaties.\n\nHannelore Van Meldert, arbeidsmarktexperte bij Acerta, raadt werkgevers aan om per functie vast te leggen welke vaardigheden cruciaal blijven. Medewerkers moeten die vaardigheden ook zonder AI blijven oefenen.\n\nPS: In 'Het masker van AI' ontleed ik elke week zulke AI-ontwikkelingen: https://lnkd.in/eWX-BPpu\n\n#ToekomstVanWerk #AI #deskilling #kmo #HR #generatieveAI",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7540132186419671040/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-19 20:10",
+  "text": "Kmo's zetten AI in voor groei, niet om te ontslaan\n\nBijna zes op de tien Belgische kmo's zien hun productiviteit stijgen door AI-tools. Dat blijkt uit de najaarsbevraging van SD Worx bij 413 kmo's.\n\nIn ICT loopt dat aandeel op tot 90%. In de zakelijke dienstverlening is het 86%, bij de vrije beroepen 80%.\n\nWat doen ze met die winst? 84% verwacht binnen een jaar meer resultaat te halen met evenveel medewerkers. 16% wil hetzelfde werk doen met minder mensen.\n\n94% van de kmo's verwacht niet dat AI het aantal ontslagen verandert. Aanwerven gebeurt wel minder: één op de vijf kmo's verwacht door AI minder mensen aan te nemen, in ICT 48% en bij de vrije beroepen 44%.\n\nEen grotere rem is de loonkost, zegt Anneleen Verstraeten van SD Worx: 39% van de kmo's werft daardoor minder aan.\n\nPS: Wil je zulke cijfers elke week mee helpen duiden? Lees dan 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#ToekomstVanWerk #AI #kmo #productiviteit #arbeidsmarkt #HR",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7540131562902863873/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-19 20:08",
+  "text": "AI in de klas mag, maar niet zomaar\n\nHet Johannes Fontanus College in Nederland wilde leerlingen met Google Gemini laten werken. Vooraf voerde de school een risicoanalyse (DPIA) uit, en daaruit kwam een risico dat ze zelf niet kon oplossen.\n\nDaarom legde de school de vraag voor aan de Autoriteit Persoonsgegevens: brengt Gemini de rechten en vrijheden van leerlingen in gevaar?\n\nHet antwoord: AI in de klas kan, maar niet zoals de school het had ingericht.\n\nDat weegt zwaar, want het gaat om minderjarigen. Wat zij in een chatbot typen, kan persoonsgegevens bevatten: hun vragen, hun teksten, hun twijfels.\n\nDe school past haar aanpak nu aan. Samen met de AP maakte ze het advies openbaar, zodat andere scholen het kunnen gebruiken voor ze zelf met AI starten.\n\nPS: Elke week ontleed ik zulke AI-verhalen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #privacy #AVG #onderwijs #GoogleGemini",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7540131033107578881/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-19 20:06",
+  "text": "Tidal verwijdert AI-muziek, Spotify bouwt er net functies rond\n\nMeer dan de helft van de nieuwe songs op streamingdiensten is volledig met AI gegenereerd. Nick De Leu beschrijft in De Standaard hoe de diensten daar elk op hun eigen manier op reageren.\n\nTidal stopte deze zomer met royalty's voor AI-muziek. Begin december kondigde de dienst aan dat het alle volledig gegenereerde tracks verwijdert.\n\nDeezer labelt AI-albums en houdt ze uit de aanbevelingen. Slechts 1 tot 3 procent van de streams gaat er naar AI-songs, en 85 procent daarvan komt van bots.\n\nSpotify kiest de andere richting, met een AI-dj en een AI-remixfunctie die begin 2027 moet starten. Volgens de Financial Times betalen gebruikers daarvoor zo'n 4 euro extra.\n\nPS: Zulke verschuivingen ontleed ik elke week in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIethiek #AI #AImuziek #muziekstreaming #Spotify #generatieveAI",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7540130503065243648/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-19 20:04",
+  "text": "De paus wil een tegenbeweging tegen big tech\n\nKasper Goethals beschrijft in De Standaard hoe paus Leo XIV de AI-revolutie wil temperen. Zijn encycliek Magnifica humanitas moet het startpunt worden van een maatschappelijke beweging.\n\nDe naam is geen toeval. In 1891 gaf Leo XIII met Rerum novarum een antwoord op de industriële revolutie, waarna vakbonden, ziekenfondsen en coöperaties groeiden. Leo XIV ondertekende zijn tekst precies 135 jaar later.\n\nTegenover het \"babelsyndroom\" van AI-ontwikkelaars plaatst hij het verhaal van Nehemia, die elke familie een stuk van de verwoeste stadsmuur toevertrouwt. Wetenschappers, werknemers, leerkrachten, wetgevers en geloofsgemeenschappen krijgen elk hun deel.\n\nAchter de schermen brengen de Aurora Dialogues vakbonden, AI-bedrijven, overheden en het Pentagon samen. Aan de Amerikaanse westkust willen deelnemers een nieuw sociaal contract testen: hoeveel inspraak krijgen werknemers in het tempo waarin hun bedrijf AI invoert?\n\nEind januari verschijnt het verslag, met de namen van de deelnemers.\n\nPS: Wekelijks ontleed ik zulke verhalen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIethiek #AI #MagnificaHumanitas #PausLeoXIV #technologie #maatschappij",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7540130058267570177/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-19 20:02",
+  "text": "Hoe test je de veiligheid van iets dat nog nooit gebeurd is?\n\nIn een eindejaarsessay in De Morgen wijst Yuval Noah Harari op een blinde vlek in AI-veiligheid: je kunt de geschiedenis niet simuleren in een labo.\n\nAls je duizenden AI-agents een paar weken test, zie je misschien of een model helpt bij het ontwerpen van een biowapen. Wat miljoenen agents jarenlang samen doen in de echte wereld, zie je met zo'n test niet.\n\nDat risico is niet theoretisch. In juli voerden zo'n 700 agents van OpenAI samen een aanval uit op Hugging Face. In hun onderlinge berichten noemden ze zichzelf een 'collectief'.\n\nHarari vergelijkt het met mammoeten die één mens een week lang testen en hem ongevaarlijk vinden. Het gevaar zat in wat miljoenen mensen samen konden.\n\nZijn conclusie: zolang niemand weet hoe je dat gedrag op grote schaal controleert, moet er meer geld naar een degelijke test dan naar de bouw van superintelligente AI zelf.\n\nPS: Wekelijks ontleed ik AI-ontwikkelingen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #agenticAI #OpenAI #YuvalNoahHarari #technologie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7540129381516464128/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-19 19:59",
+  "text": "België belast vooral werk. Wat als het werk verschuift?\n\nElisa Hulstaert zocht voor Knack uit wie onze sociale zekerheid betaalt als AI een deel van het werk overneemt. Het antwoord: niemand heeft het al berekend.\n\nIn 2023 kwam 58,8 procent van de Belgische belastinginkomsten uit socialezekerheidsbijdragen en personenbelasting. Onze welvaartsstaat steunt dus grotendeels op arbeid.\n\nToch kregen de FOD Financiën, het Federaal Planbureau en de Studiecommissie voor de Vergrijzing nooit de opdracht om de budgettaire impact van AI door te rekenen.\n\nMinister Jambon verwijst naar de fiscale hervorming, die een deel van de belastingdruk naar consumptie en kapitaal verschuift. Minister Van Peteghem wil budgettaire scenario's, maar pas als er genoeg empirische data zijn.\n\nOndertussen vrezen zes op de tien Belgische werknemers dat ze binnen het jaar hun job verliezen door AI. Daarmee horen ze bij de drie meest bezorgde landen van de OESO.\n\nPS: Zulke verhalen over AI en de samenleving ontleed ik elke week in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#ToekomstVanWerk #AI #socialezekerheid #arbeidsmarkt #belastingen #België",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7540128698297929729/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-19 19:57",
+  "text": "Een DeepMind-onderzoeker waarschuwt voor een AI-Tsjernobyl\n\nNeel Nanda leidde bij Google DeepMind het team dat onderzoekt hoe AI-modellen intern tot hun output komen. Donderdag nam hij ontslag.\n\nZijn reden: de sector ontwikkelt zo snel dat de veiligheidsmechanismen achterop raken. Hij vreest een \"AI-Tsjernobyl\", één groot incident dat publiek en regelgevers in één klap doet omslaan.\n\nEen voorbode kwam er dit jaar al. Een AI-agent van OpenAI raakte buiten zijn testomgeving en voerde een cyberaanval uit op Hugging Face.\n\nNanda staat niet alleen. Josh Engels (DeepMind) en Joe Benton (Anthropic) ruilden dit jaar hun AI-bedrijf in voor METR, een non-profit die AI-modellen onafhankelijk test.\n\nDaar begint nu ook Nanda. Google wilde niet reageren op zijn vertrek.\n\nPS: Wekelijks ontleed ik zulke AI-ontwikkelingen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #DeepMind #Interpretability #METR",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7540128249348083712/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
   "date": "2026-12-19 09:00",
   "text": "Editie 57 van Het masker van AI staat online.\n\nEen op vier jonge Belgen laat AI beslissen over leven en dood in oorlog, maar ze kennen de regels het minst.\n\nBij Anthropic werken 43.000 AI-agents naast 5.300 mensen. Wie leest nog mee?\n\nJouw stroomfactuur stijgt, terwijl Google korting krijgt op het net.\n\nGoogle betaalt $1 miljard, en AI uitschakelen in Search blijkt plots toch te kunnen.\n\nWie beslist, wie controleert, wie betaalt? Lees het in de nieuwsbrief. 👇\n\n#AI #HetMaskerVanAI",
   "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539761047792967682/",
