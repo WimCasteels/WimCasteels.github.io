@@ -1,5 +1,68 @@
 [
  {
+  "date": "2026-12-21 09:38",
+  "text": "Belgische tech vindt makkelijker geld dan klanten\n\nBelgische techbedrijven haalden in 2026 een recordbedrag van 1,13 miljard euro op, dubbel zoveel als een jaar eerder. Dat blijkt uit het State of Belgian Tech Report van Syndicate One, waarover Tech.eu bericht.\n\nAI trekt het grootste deel van dat geld aan: 758 miljoen euro, of 67 procent. In 2025 was dat nog 53 procent.\n\nToch ligt het knelpunt elders. In een bevraging van 138 Belgische techbedrijven noemt 34 procent het binnenhalen van klanten de grootste uitdaging.\n\nBelgische bedrijven en overheidsinstellingen kopen nog weinig bij jonge techbedrijven. Volgens Syndicate One is dat minstens zo belangrijk als extra kapitaal.\n\nOok het verdere groeitraject is ongelijk. De investeringen in Series A stegen met 72 procent, maar het hele jaar telde slechts vier Series B-rondes.\n\nEen van de vijf prioriteiten van het rapport voor 2027 is daarom concreet: overheidsopdrachten en inkoop door bedrijven openstellen voor jonge techbedrijven.\n\nPS: Wekelijks ontleed ik zulke AI-ontwikkelingen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#BigTech #AI #startups #België #investeringen #technologie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7540697279364517889/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-21 09:18",
+  "text": "Niet alleen het model telt, ook wat eromheen zit\n\nEen AI-model schrijft niet zelfstandig code. Er zit software rond, een 'harness', die het model toegang geeft tot een terminal, bestanden en tools. Bekende voorbeelden zijn Claude Code, Codex en GitHub Copilot CLI.\n\nSinds november vergelijkt Hugging Face-onderzoeker Joël Niklaus zulke harnesses in een openbare leaderboard. Elke harness werkt met dezelfde modellen aan dezelfde 198 programmeertaken, met drie pogingen per taak.\n\nIn de eerste meting lagen de gemiddelde scores van de beste en de slechtste harness 24 procentpunten uit elkaar. Het model en de taken bleven gelijk, alleen de software eromheen verschilde.\n\nOok de kost liep sterk uiteen. Een opgeloste taak kostte gemiddeld 0,29 dollar met de goedkoopste harness en 3,35 dollar met de duurste.\n\nEen benchmarkscore van een model toont dus maar een deel van het resultaat. De leaderboard telt intussen een twintigtal harnesses en meer dan 18 miljoen resultaten, en iedereen kan ze bekijken op Hugging Face.\n\nPS: Elke week haal ik in 'Het masker van AI' zulke cijfers onder de loep: https://lnkd.in/eWX-BPpu\n\n#AIagents #AI #HuggingFace #generatieveAI #benchmarks #softwareontwikkeling",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7540692260246675456/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-21 09:15",
+  "text": "Open weights zijn nog geen open source\n\nSamuel Axon zette voor Ars Technica op een rij wat 'open' betekent bij AI-modellen. De meeste open modellen geven enkel de weights vrij: de parameters die tijdens de training ontstaan.\n\nTrainingsdata en volledige trainingscode blijven vaak achter slot. Dat maakt zo'n model moeilijk te reproduceren of grondig te controleren.\n\nToch biedt zelfs die beperkte openheid iets wat gesloten modellen niet bieden: je kiest zelf waar het model draait.\n\nOp eigen hardware, in een datacenter en land naar keuze, weet je precies wie je prompts te zien krijgt. Voor Europese overheden met gevoelige data of bedrijven in gereguleerde sectoren weegt dat zwaar.\n\nRed Hat heeft klanten die volledig afgesloten van het internet moeten werken. Een gesloten cloudmodel valt dan meteen af.\n\nWie een open model kiest voor privacy, controleert dus best wat er echt vrijgegeven is: de weights, de data, de code of enkel een licentie met gebruiksbeperkingen.\n\nPS: Wekelijks ontleed ik zulke AI-ontwikkelingen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AImodellen #AI #openweights #opensource #privacy #digitalesoevereiniteit",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7540691434769772544/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-21 09:04",
+  "text": "Een mens in de loop is nog geen toezicht\n\nIn mijn nieuwste stuk ga ik na wat \"human in the loop\" in de praktijk betekent. Workday, Uber en UnitedHealth stellen ons ermee gerust, en ook de Europese AI Act bouwt erop.\n\nOp papier is er geen verschil tussen iemand die een dossier grondig bestudeert en iemand die op een knop drukt omdat de wachtrij lang is.\n\nIk bekijk wat rechters, psychologen en de bouwers van AI-systemen zelf daarover zeggen. Een van de voorbeelden: ervaren radiologen beoordeelden 82 procent van de mammografieën juist bij een correcte AI-suggestie, en slechts 45,5 procent bij een foute.\n\nHet artikel eindigt met vijf vragen die je kunt stellen wanneer een bedrijf belooft dat er altijd een mens tussen zit. De laatste: hoe vaak wordt er werkelijk afgeweken?\n\nLink naar het volledige artikel in de eerste reactie.\n\nPS: Wekelijks ontleed ik zulke AI-verhalen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIethiek #AI #HumanInTheLoop #AutomationBias #AIAct",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7540688724653793281/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-21 09:03",
+  "text": "Gemaakt in Veldhoven, gecontroleerd in Washington\n\nDe Amerikaanse Senaat keurde de Match Act goed, schrijft Luuk van der Sterren in NRC. Zit er ook maar één Amerikaans onderdeel in een chipmachine van een bondgenoot, dan beslissen de VS mee naar welke landen die machine mag.\n\nVoor ASML heeft dat grote gevolgen. Het bedrijf mocht zijn meest geavanceerde machines al niet aan China leveren, nu vallen ook de oudere DUV-machines onder het verbod.\n\nNederland verzet zich al sinds het voorjaar. Minister Sjoerdsma reisde naar Washington, premier Jetten pleitte ertegen op de G20. Het voorstel verdween uit de defensiebegroting, maar raakte via een andere route toch door de Senaat.\n\nEen Nederlands bedrijf, een Nederlandse exportvergunning, en toch bepaalt een Amerikaanse wet wie de klanten zijn. China was vorig jaar goed voor ongeveer 30 procent van de omzet van ASML.\n\nHet Huis van Afgevaardigden stemt vandaag via een versnelde procedure. Daar is een tweederde meerderheid nodig.\n\nPS: Elke week ontleed ik zulke verschuivingen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIbeleid #ASML #halfgeleiders #exportcontrole #digitalesoevereiniteit #China",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7540688334721826816/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-21 08:57",
+  "text": "De arbeidsmarkt voor programmeurs splitst in tweeën\n\nClara Murray analyseert in de Financial Times vacaturedata van Indeed. Developers die werken met AI-agents zoals Claude Code of Codex zijn sterk gegeerd. Voor de rest blijft de vraag beperkt.\n\nIn het Verenigd Koninkrijk bieden vacatures voor senior software engineers die agentic AI vermelden een mediaan salaris van 110.000 pond. Dat is 57 procent meer dan vacatures zonder die vermelding.\n\nHet aandeel vacatures dat agentic AI noemt, steeg dit jaar van 1 op 20 in januari naar meer dan 1 op 8 in november.\n\nToch ligt het totale aantal openstaande jobs nog ver onder de piek van 2022. De lonen stijgen dus, maar er zijn minder plaatsen.\n\nVolgens Indeed doen vacatures voor seniorfuncties het beter dan de rest van de markt. Starters vinden moeilijker een eerste job.\n\nPS: Wekelijks ontleed ik zulke verschuivingen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#ToekomstVanWerk #AI #agenticAI #softwareontwikkeling #arbeidsmarkt #AIagents",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7540686749211992065/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-20 21:41",
+  "text": "Wie het worstelen uitbesteedt, besteedt het leren uit\n\nIn Knack waarschuwen Alexander Pessers en Wiebe Koopal dat AI niet alleen ons vermogen om zelf te denken onder druk zet, maar ook onze bereidheid om het te doen.\n\nIn het onderwijs is dat al zichtbaar. Studenten laten een chatbot complexe teksten analyseren en krijgen de belangrijkste \"inzichten\" meteen terug.\n\nOok leerkrachten gebruiken steeds vaker pasklare lesvoorbereidingen. Eigen reflectie en intuïtie raken daardoor op de achtergrond.\n\nDe auteurs baseren zich op de Franse filosoof Jacques Rancière. Volgens hem begint leren bij de wil om bij een moeilijkheid te blijven, ook als je ze niet meteen begrijpt.\n\nEen taalmodel slaat die stap over. Het levert binnen enkele seconden een gladde tekst, en de twijfel waar het leren mee begint, verdwijnt.\n\nPS: Wil je elke week zulke verhalen ontleed zien? Volg mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#Onderwijs #AI #generatieveAI #kritischdenken #AIgeletterdheid #hogeronderwijs",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7540516845972287488/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-20 21:40",
+  "text": "België telt nog nooit zoveel cyberaanvallen op zo'n korte periode\n\nDat stelt het Centrum voor Cybersecurity België in een stuk van Inass Mouhamou voor VRT NWS. De voorbije weken: MyMinfin offline, de koelinstallaties van 76 supermarkten gehackt en gegevens van meer dan 1 miljoen Vlamingen gestolen via recyclageparken.\n\nVrijdag meldde de FOD Financiën een lek met persoonsgegevens van 600.000 Belgen, bij 27.000 van hen ook het bankrekeningnummer. Zaterdag was Bpost aan de beurt.\n\nExperts linken de golf aan AI-hackingtools zoals Artex. Daarin voeren AI-agents beveiligingstests automatisch uit, waardoor ook onervaren hackers dag en nacht aanvallen kunnen draaien. De hack bij de recyclageparken kwam van een Franse tiener.\n\nHet CCB noemt de gemelde incidenten \"sowieso een onderschatting\". Burgers gaan er best van uit dat hun naam, adres en rijksregisternummer vroeg of laat lekken. Verdachte berichten meld je op Safeonweb.\n\nPS: Elke week zet ik in 'Het masker van AI' zulke ontwikkelingen in perspectief: https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #cybersecurity #AI #Artex #datalek #België",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7540516410360483842/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-20 21:36",
+  "text": "Mistral bewijst dat kleiner ook kan\n\nDe Franse AI-bouwer Mistral lanceerde vorige week Mistral 5 Nano en Mistral 5 Flash, twee open modellen die het samen met NVIDIA trainde.\n\nDe sterkste AI-modellen tellen vandaag vaak meer dan 1.000 miljard parameters. Nano telt er 95 miljard, waarvan er per token slechts 7 miljard actief zijn.\n\nDat verschil heeft praktische gevolgen: Nano draait op één NVIDIA-GPU. Een bedrijf kan het model dus in het eigen datacenter laten lopen, zonder gevoelige data naar een externe dienst te sturen.\n\nFlash is groter, met 422 miljard parameters, en haalt volgens Mistral scores die vergelijkbaar zijn met de recentste modellen van DeepSeek en Qwen.\n\nDe prijs volgt mee: via de API kost Nano 0,105 dollar per miljoen inputtokens. De modelgewichten zijn gratis te downloaden, tenzij je bedrijf meer dan 1 miljard dollar omzet haalt.\n\nPS: Zulke ontwikkelingen ontleed ik elke week in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AImodellen #AI #OpenSource #Mistral #LLM #generatieveAI",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7540515369493504000/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
   "date": "2026-12-19 21:14",
   "text": "Wie wint de prijsoorlog om AI-code?\n\nGoogle lanceerde vrijdag Gemini Helium, een snel en goedkoop model voor bugfixes, codereviews en kantoortaken in meerdere stappen. CNBC bracht het nieuws.\n\nOpvallend is de prijs. Google vraagt 25% minder dan OpenAI en Anthropic voor hun vergelijkbare modellen.\n\nGoogle beweert dat Helium de kosten van sommige codeertaken met 20 tot 30% verlaagt. \n\nDe lancering past in een opvallende ommekeer. Toen agentic coding doorbrak, had Google volgens Melvin Johnson, die de post-training van Gemini leidt, \"echte gaten\".\n\nEind november stond Google voor het eerst dit jaar bovenaan de dagelijkse uitgavenlijst van OpenRouter, een marktplaats voor AI-modellen. Het liet daarmee OpenAI en Anthropic achter zich.\n\nPS: Zulke verschuivingen in de AI-markt ontleed ik wekelijks in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#BigTech #AI #Gemini #Google #generatieveAI #softwareontwikkeling",
   "url": "https://www.linkedin.com/feed/update/urn:li:share:7540147686407184384/",
