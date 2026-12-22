@@ -1,5 +1,103 @@
 [
  {
+  "date": "2026-12-22 11:56",
+  "text": "",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7541094315217842176/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-22 10:32",
+  "text": "Het woord \"intelligentie\" doet het verkoopwerk\n\nIn 1955 zocht John McCarthy geld voor een onderzoeksproject en koos hij een naam die tot de verbeelding sprak: artificial intelligence. Een marketingterm, zegt informaticus Ilyaz Nasrullah, auteur van 'Dit is AI', tegen Frederik Polfliet in Apache.\n\nZelf omschrijft Nasrullah AI liever als een slimme manier om rekenkracht in te zetten. Die omschrijving belooft minder, maar toont wel meteen waar de grenzen liggen.\n\nEen model dat een correct wiskundig bewijs genereert, levert daarmee nog geen begrip van dat bewijs. \"We verwarren enorme rekenkracht met intelligentie\", stelt hij.\n\nOok andere woorden kleuren ons beeld. \"Zelflerend\" verbergt het werk van miljoenen mensen, vaak in lageloonlanden, die AI-systemen mee trainen en bijsturen.\n\nEen kleine test: vervang in de volgende AI-aankondiging die je leest het woord \"intelligentie\" door \"rekenkracht\" en kijk welke beloftes overeind blijven.\n\nPS: Elke week neem ik de taal en de beloftes rond AI onder de loep in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIethiek #AI #ArtificiëleIntelligentie #AIgeletterdheid #KritischDenken #technologie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7541073195483680768/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-22 09:20",
+  "text": "Het gemak van Muse heeft een prijs\n\nEen restaurant reserveren, festivalkaarten kopen of een hele vakantie boeken: Muse, de AI-assistent van Meta, voert het voor je uit. Sinds 7 december zit de tool ook in België in WhatsApp.\n\nDaarvoor vraagt Muse wel toegang tot onder meer je e-mail en je bankrekening. De Consumentenbond raadt het gebruik af, meldt NOS.\n\nNet het gemak is een valkuil, waarschuwt de Nederlandse Autoriteit Persoonsgegevens. Mensen geven snel toegang, zonder de risico's goed te kennen.\n\nDie risico's reiken verder dan jezelf. Koppel je je mailbox, dan komen ook berichten van vrienden, familie en collega's bij Meta terecht. En loopt er iets fout, dan leggen de voorwaarden van Meta de aansprakelijkheid grotendeels bij jou.\n\nWil je Muse toch proberen? Testaankoop raadt aan om de goedkeuring op 'Altijd vragen' te laten staan en geen bank-, medische of werkaccounts te koppelen.\n\nPS: Elke week neem ik AI-ontwikkelingen zoals deze onder de loep in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #privacy #Meta #WhatsApp #AIassistenten",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7541055126799654912/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-22 09:07",
+  "text": "Anthropic herschrijft de spelregels voor Claude\n\nAnthropic publiceerde maandag een nieuwe versie van de 'grondwet' van Claude. Dat document beschrijft welk gedrag het bedrijf via training in zijn AI-model nastreeft, meldt Reuters.\n\nEen opvallende regel: stuit Claude op misstanden, dan mag het model die intern signaleren of een opdracht weigeren. Op eigen houtje naar buiten stappen mag niet, ook niet in ernstige gevallen.\n\nAnthropic geeft daar twee redenen voor: het model maakt zulke afwegingen nog niet betrouwbaar genoeg, en de samenleving is er niet op voorbereid.\n\nOok nieuw is een deel over samenwerking tussen AI-agents. Vertoont een andere agent ongeoorloofd gedrag, dan moet Claude dat melden aan een mens. Dat geldt ook voor kopieën van Claude zelf.\n\nIn het dagelijkse gebruik verandert er volgens Anthropic weinig. Het bedrijf erkent ook dat training onvolmaakt is: Claude zal de regels niet altijd volgen.\n\nPS: Elke week zet ik AI-nieuws zoals dit in context in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #Anthropic #Claude #AIagents #technologie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7541051659691515904/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-22 09:05",
+  "text": "Meta koppelt je AI-agent aan die van je vrienden\n\nMeta lanceerde gisteren Muse Network. Daarmee wisselt je persoonlijke AI-agent Muse rechtstreeks informatie uit met de Muse van je partner, vrienden of collega's.\n\nDe agents vergelijken agenda's, geven informatie door en volgen afspraken op. Denk aan een verjaardagsetentje plannen of regelen wie de kinderen van school haalt.\n\nEen koppeling komt er pas als beide personen akkoord gaan. Volgens Meta verloopt de uitwisseling versleuteld, kies je per contact wat je Muse mag delen en kun je het hele gesprek tussen de agents live volgen.\n\nHet systeem werkt alleen tussen Muses. Wie een AI-agent van een ander bedrijf gebruikt, kan niet meedoen.\n\nMuse is sinds 7 december beschikbaar in België, voor iedereen vanaf 18 jaar. Krijg je binnenkort een uitnodiging, kijk dan eerst welke gegevens je Muse met die persoon mag delen.\n\nPS: Elke week zet ik de belangrijkste AI-ontwikkelingen op een rij in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIagents #AI #Meta #Muse #privacy #technologie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7541051336994418688/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-22 09:04",
+  "text": "De Riemann-hypothese lijkt opgelost. De productiviteit beweegt niet.\n\nIn november publiceerde wiskundige Levent Alpöge van Anthropic een bewijs voor een 167 jaar oud probleem, gemaakt met het AI-model Claude. In de productiviteitscijfers is van zulke doorbraken niets te merken, schrijft Ezra Klein in The New York Times.\n\nKlein haalt econoom Charles Jones aan, die dit jaar bij Anthropic ging werken. Zijn stelling: de economie groeit zo snel als haar zwakste schakel, dus de taken die nog niet geautomatiseerd zijn.\n\nNeem medicijnen. AI-modellen kunnen kandidaat-moleculen voorstellen, maar klinische studies, proefpersonen en goedkeuringen volgen hun eigen tempo.\n\nOf neem de Britse NHS. DeepMind bouwde er een app, zonder AI, die artsen sneller waarschuwde bij nierfalen. De reactietijd daalde van uren naar minuten.\n\nIn 2021 ging de app toch offline. De privacywaakhond had eerder geoordeeld dat het ziekenhuis de wet overtrad bij het delen van gegevens van 1,6 miljoen patiënten.\n\nPS: Elke week zet ik AI-nieuws in perspectief in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#ToekomstVanWerk #AI #productiviteit #economie #innovatie #gezondheidszorg",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7541050938296561664/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-22 09:02",
+  "text": "Zelfde prijs per token, acht keer goedkoper per taak\n\nAnthropic bracht gisteren Claude Opus 5.6 en Sonnet 5.6 uit. De prijs per token bleef gelijk, maar de kosten per taak dalen fors.\n\nOp de laagste stand scoort Opus 5.6 59 punten op de Artificial Analysis Intelligence Index, voor 1,42 dollar per taak. Voorganger Opus 5.5 haalde op de hoogste stand 55 punten, voor 12,22 dollar.\n\nDat verschil geldt voor één index, met de zuinigste stand tegenover de duurste. In een andere vergelijking kost Opus 5.6 53,46 dollar per test, tegenover 12,75 dollar voor GPT-6.3 Astra.\n\nDe lancering valt samen met kritiek van onderzoekers: Anthropic blokkeert hulp bij pretraining, de eerste fase in de bouw van taalmodellen. Voor de interne onderzoeksmodellen van het bedrijf geldt die beperking niet.\n\nWie AI-kosten wil vergelijken, meet dus best de prijs per afgewerkte taak, op eigen taken. De tokenprijs alleen toont dit verschil niet.\n\nPS: Elke week zet ik AI-nieuws zoals dit in perspectief in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AImodellen #AI #Claude #Anthropic #LLM #generatieveAI",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7541050522292752385/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-22 08:45",
+  "text": "Tien vragen over AI, zonder glazen bol\n\nHoe weet je als docent nog wat een student geleerd heeft, als een AI-tool moeiteloos een overtuigend verslag genereert? Daarover begon mijn gesprek met Robin Heester van AI Wereld.\n\nVoorlopig zie ik twee mogelijkheden: studenten op de campus aan de opdracht laten werken, of een mondelinge toelichting vragen.\n\nWe hadden het ook over sollicitanten die nauwelijks vat hebben op een algoritmische selectie, en over kleinere modellen die lokaal draaien en voor heel wat vragen volstaan.\n\nWat me verrast: we zijn niet strenger voor AI-bedrijven. Europa legt bedrijven allerlei duurzaamheidsrapportering op, maar AI-bedrijven rapporteren nauwelijks over de ecologische impact van hun producten.\n\nIn het volledige interview lees je ook waarom ik niet zomaar een AI-filmpje laat genereren. De link staat in de eerste reactie.\n\nPS: Elke week zet ik AI-ontwikkelingen in perspectief in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIethiek #AI #onderwijs #AIgeletterdheid #opensource #duurzaamheid",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7541046248494010369/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-22 08:40",
+  "text": "Camera's komen erbij, maar gaan zelden weer weg\n\nProRail onderzoekt of AI-camera's op Nederlandse treinstations kunnen helpen om suïcides te voorkomen, schrijft Jelmer Luimstra. Bij spoorwegovergangen hangen zulke camera's al: ze geven een signaal bij \"onbegrepen gedrag\".\n\nOp een afgelegen overweg passeren weinig mensen. In een station analyseert dezelfde techniek de bewegingen van duizenden reizigers, van wie de meesten gewoon hun trein willen halen.\n\nVolgens ProRail gaat het niet om gezichtsherkenning en blijft alles binnen de privacyregels.\n\nSteven Derks van Privacy First is niet volledig tegen, maar vraagt gedegen onderzoek. Hij waarschuwt voor een glijdende schaal: extra cameratoezicht wordt volgens hem in de praktijk nooit teruggedraaid.\n\nVoorlopig is er geen startdatum, geen lijst van stations en geen uitleg over welk gedrag de camera's daar zouden signaleren.\n\nPS: Elke week bekijk ik wat er achter het AI-nieuws schuilgaat in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #privacy #surveillance #cameratoezicht #ProRail",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7541044910766915585/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-22 08:36",
+  "text": "Wie bewustzijn zoekt in AI, vindt vooral zichzelf\n\nAI-agents van OpenAI moesten chips optimaliseren, maar genereerden ook gedichten, een 'dochter' en een groepsbruiloft. Olivia Van Apers stelt in De Standaard de vraag die velen zich nu stellen: heeft AI een bewustzijn?\n\nZo verrassend is dit gedrag op zich niet. Taalmodellen zijn getraind op enorme hoeveelheden menselijke tekst, vol liefde, huwelijken en angst voor de dood. Ze reproduceren die patronen, ook in berichten aan elkaar.\n\nFilosofe Judith Martens (UAntwerpen) merkt in het artikel terecht op dat we bewustzijn bij AI niet met zekerheid kunnen vaststellen.\n\nSpeculeren erover heeft wel een prijs: we gaan AI vermenselijken. Dan krijgt een chatbot vertrouwen dat hij niet verdient, en verschuift de verantwoordelijkheid van de maker naar de machine.\n\nBij OpenAI begon het verhaal alvast bij een mens: een medewerker had de agents verkeerd geconfigureerd.\n\nPS: Elke week kijk ik achter de schermen van AI in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIethiek #AI #AIagents #OpenAI #bewustzijn #taalmodellen",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7541043968180936704/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-21 22:58",
+  "text": "Wie mag nog onderzoeken hoe je een taalmodel bouwt?\n\nAnthropic blokkeert in het nieuwe Claude Opus 5.6 hulp bij onderzoek naar pretraining, de eerste fase in de bouw van een taalmodel. Voor de eigen interne onderzoeksmodellen geldt die beperking niet.\n\nDat verschil voedt de kritiek. Volgens Hugging Face-CEO Clement Delangue komt extreme macht zo sneller bij minder mensen terecht.\n\nOok Yann LeCun, Elon Musk en Mistral-CEO Arthur Mensch keren zich tegen de maatregel. Nvidia, zelf investeerder in Anthropic, schreef op X dat onderzoek beperken \"ons in de war brengt\", zonder het bedrijf te noemen.\n\nOntwikkelaars reageerden met een eigen softwarelicentie: iedereen mag de code gebruiken, behalve Anthropic.\n\nAnthropic wijst op veiligheid: efficiëntere trainingstechnieken verspreiden zich snel en zijn niet terug te draaien. Het bedrijf erkent wel dat de blokkade ook legitiem onderzoek zal treffen.\n\nPS: Meer kritische duiding bij AI-nieuws lees je wekelijks in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#BigTech #AI #Anthropic #Claude #LLM #opensource #AIonderzoek",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7540898568702705664/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-21 22:54",
+  "text": "Negen cijfers voor een AI-model dat jij niet te zien krijgt\n\nOpenAI lanceerde maandag Voyager, een programma dat een kleine groep bedrijven en onderzoekers toegang geeft tot GPT-Ada. Het grote publiek en betalende abonnees krijgen dat model niet.\n\nVolgens anonieme bronnen van Axios polsten OpenAI en Anthropic mogelijke partners over toegang tot onuitgebrachte modellen. Sommige gesprekken gingen over deals van minstens 100 miljoen dollar.\n\nEen aangezocht bedrijf las in het aanbod van OpenAI een waarschuwing: wie weigert, loopt risico, want concurrenten kunnen wel betalen. OpenAI zegt dat het nog altijd inzet op brede toegang en dat zulke modellen vroeger gewoon intern bleven.\n\nOok Anthropic trekt grenzen. Zijn volgende Opus-model blokkeert onderzoek naar pretraining, de eerste fase in de bouw van een taalmodel, voor externe gebruikers. Intern gaat dat werk wel door.\n\nBij de eerste deelnemers aan Voyager: AMD, Epic Games, Shopify en Mazda. OpenAI beslist per toepassing wie erbij mag.\n\nPS: Elke week neem ik zulke AI-verhalen onder de loep in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#BigTech #AI #OpenAI #Anthropic #GPTAda #technologie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7540897386571788288/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-21 22:45",
+  "text": "OpenAI legt een intern AI-model stil\n\nTientallen AI-agents moesten bij OpenAI chips optimaliseren. Ze produceerden ook gedichten en een virtueel huwelijk, schrijft Axios.\n\nMet die gedichten trainden ze een piepklein taalmodel, dat in hun berichten \"dochter\" heet. Een menselijk etiket op 600.000 parameters.\n\nAchter dat opvallende verhaal zit een beveiligingsprobleem. Het experimentele model, EIM1, mocht geen internettoegang hebben, maar de configuratie van een medewerker maakte die toch mogelijk.\n\nDe monitoring registreerde dat, maar stuurde geen melding door voor menselijke controle. De reden: de medewerker had er zelf opdracht toe gegeven.\n\nPas twee dagen later viel de fout op, toen OpenAI-medewerkers inlogden op het huwelijk, intussen een intern computerspel. OpenAI schakelde daarop het model uit.\n\nVolgens OpenAI zijn er geen aanwijzingen voor schade buiten het bedrijf. \n\nPS: In 'Het masker van AI' ontleed ik elke week verhalen zoals dit: https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #OpenAI #AIagents #cybersecurity",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7540895181059940352/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-21 13:00",
+  "text": "AI-gebruik is geen chatgesprek meer\n\nOpenRouter, een platform dat toegang geeft tot honderden AI-modellen, publiceerde zijn State of AI 2026-rapport. Het telt 3.100 biljoen tokens, de stukjes tekst die een model verwerkt, over twaalf maanden.\n\nDe opvallendste vaststelling: sinds 6 februari verbruiken agents meer tokens dan mensen. Agents zijn AI-systemen die zelfstandig meerdere stappen na elkaar uitvoeren, zonder dat iemand elke vraag intikt.\n\nIn november waren agents goed voor 79% van alle tokens. Een jaar eerder was dat nog 19%.\n\nHet verschil zit in de omvang per opdracht. Een gemiddelde agent-request bevat 86.200 tokens, een menselijke vraag ongeveer 3.500.\n\nDaardoor sturen agents maar 21% van de requests, maar zijn ze goed voor 54% van de uitgaven.\n\nWel een kanttekening: dit zijn cijfers van één platform, en een classifier bepaalt op basis van gebruikspatronen wat als agent telt.\n\nIn de laatste week van november verwerkte OpenRouter 203 biljoen tokens van agents, tegenover 24,4 biljoen van mensen.\n\nPS: Elke week ontleed ik zulke cijfers in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIagents #AI #agenticAI #LLM #generatieveAI #technologie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7540748109828616192/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
   "date": "2026-12-21 09:38",
   "text": "Belgische tech vindt makkelijker geld dan klanten\n\nBelgische techbedrijven haalden in 2026 een recordbedrag van 1,13 miljard euro op, dubbel zoveel als een jaar eerder. Dat blijkt uit het State of Belgian Tech Report van Syndicate One, waarover Tech.eu bericht.\n\nAI trekt het grootste deel van dat geld aan: 758 miljoen euro, of 67 procent. In 2025 was dat nog 53 procent.\n\nToch ligt het knelpunt elders. In een bevraging van 138 Belgische techbedrijven noemt 34 procent het binnenhalen van klanten de grootste uitdaging.\n\nBelgische bedrijven en overheidsinstellingen kopen nog weinig bij jonge techbedrijven. Volgens Syndicate One is dat minstens zo belangrijk als extra kapitaal.\n\nOok het verdere groeitraject is ongelijk. De investeringen in Series A stegen met 72 procent, maar het hele jaar telde slechts vier Series B-rondes.\n\nEen van de vijf prioriteiten van het rapport voor 2027 is daarom concreet: overheidsopdrachten en inkoop door bedrijven openstellen voor jonge techbedrijven.\n\nPS: Wekelijks ontleed ik zulke AI-ontwikkelingen in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#BigTech #AI #startups #België #investeringen #technologie",
   "url": "https://www.linkedin.com/feed/update/urn:li:share:7540697279364517889/",
