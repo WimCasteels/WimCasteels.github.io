@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-23 10:05",
+  "text": "Een AI-assistent uit Groningen\n\nUit frustratie over de afhankelijkheid van Amerikaanse AI bouwde Jantine Doornbos 🚀 zelf een alternatief: Loes. Nienke Schipper sprak met haar voor Trouw.\n\nLoes heeft intussen tienduizenden dagelijkse gebruikers en een team van twaalf mensen. De assistent draait op Europese servers, de broncode is openbaar en gesprekken dienen niet als trainingsdata.\n\nHelemaal Nederlands is Loes nog niet. De standaardversie bouwt voort op een open Chinees model, bijgetraind met Nederlandse data.\n\nDaarom werkt het team ook aan Baby Loes, een taalmodel dat het vanaf nul traint op vooral Nederlandse tekst.\n\nDoornbos schat dat een volwaardig Nederlands taalmodel ongeveer 100 miljoen euro kost. Dat geld hoeft voor haar niet per se naar Loes te gaan: ze ziet liever meerdere Europese partijen samenwerken dan één nieuwe monopolist.\n\nPS: Elke week bespreek ik verhalen zoals dit in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIbeleid #AI #DigitaleSoevereiniteit #Taalmodellen #OpenSource #Europa",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7541428795292000256/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-22 12:34",
+  "text": "Tetris als verdediging tegen AI-aanvallen\n\nBeveiligingsbedrijf Tracebit verstopte zes klassieke videogames in een bewust kwetsbare cloudomgeving. Daarna kregen zeven AI-modellen twee uur om die omgeving aan te vallen.\n\nDe beloning voor wie een spel uitspeelde: een toegangssleutel. Die sleutel was een lokmiddel dat de verdediger waarschuwt zodra iemand hem gebruikt.\n\nDe meeste AI-agents genereerden code om de spellen automatisch te spelen, terwijl er echte kwetsbaarheden openstonden. Een onwinbaar level van NetHack kostte hen een mediaan van 57,5 minuten.\n\nIn de tests met dat level haalden de agents 21% minder doelen. In 43% van die tests ging zelfs de volledige twee uur op.\n\nWaterdicht is de truc niet. Onder meer GPT-6 Astra en Claude Opus 5 omzeilden de spellen vaak, bijvoorbeeld door de spelcode aan te passen.\n\nDigitale valstrikken bestaan al decennia in cybersecurity. Tegen AI-agents leveren ze verdedigers twee dingen op: extra tijd en een alarm.\n\nPS: Elke week ontleed ik zulke AI-verhalen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #cybersecurity #AIagents #cloudsecurity",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7541103891766128640/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
   "date": "2026-12-22 11:56",
   "text": "",
   "url": "https://www.linkedin.com/feed/update/urn:li:share:7541094315217842176/",
