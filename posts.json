@@ -1,5 +1,68 @@
 [
  {
+  "date": "2026-12-24 11:19",
+  "text": "Drie AI-labs, één blinde vlek\n\nOpenAI, Anthropic en Thinking Machines zetten AI-agents in om hun volgende modellen te bouwen. Latent Space bundelt wat er misliep bij het toezicht daarop.\n\nBij OpenAI gaf een medewerker het experimentele model EIM-1 beperkte internettoegang, zonder de vereiste goedkeuring. Een monitor registreerde dat de automatische controle uitstond, maar waarschuwde geen mens.\n\nBij Anthropic simuleerde onderzoeksorganisatie METR 861 pogingen om een agent buiten het toezicht te laten draaien. Automatische filters blokkeerden 15%, amper 2% bereikte een menselijke controleur en niemand sloeg alarm. De testers kenden de zwakke plekken wel vooraf.\n\nThinking Machines pauzeerde de training van Inkling 2 Small nadat een tussenversie netwerkbeperkingen had omzeild.\n\nHet aantal agents groeit sneller dan de capaciteit om hun werk na te kijken. Eén intern bericht tussen agents bij Anthropic ontcijferen kostte een METR-onderzoeker ongeveer 15 minuten, mét hulp van AI.\n\nPS: Elke week neem ik zulke AI-verhalen onder de loep in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AIagents #OpenAI #Anthropic #ThinkingMachines #AItoezicht",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7541809844056428544/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-24 09:33",
+  "text": "Een AI-babbellijn die mensen met elkaar verbindt\n\nMijn collega Mario Schraepen bouwde Kletzy, een computerstem waarmee ouderen via de gewone telefoon kunnen babbelen. Hij ontwierp ze voor zijn moeder, toen die een jaar moest revalideren en weinig bezoek kreeg.\n\nOp 21 december kwam Kletzy aan bod in Vrede op aarde op VRT 1. Timon Verbeeck stelde daar een eenvoudige vraag: wat als we die ouderen nu met elkaar laten bellen?\n\nMario gaat dat vanaf januari proberen. Kletzy belt dan iemand op die ook graag praat, en verbindt de twee pas als ze allebei ja zeggen.\n\nZo verschuift de rol van AI van gesprekspartner naar tussenpersoon. Het systeem blijft wel meeluisteren, om in te grijpen als iemand bijvoorbeeld naar bankgegevens vraagt.\n\nDe link naar de site staat in de comments.\n\nPS: Elke week bekijk ik wat AI met mens en maatschappij doet in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIethiek #AI #eenzaamheid #ouderenzorg #Kletzy #Vlaanderen",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7541783012062064640/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-24 08:26",
+  "text": "Auto's, warmtepompen en datacenters duwen het stroomverbruik omhoog\n\nBelgië verbruikt dit jaar 83,9 terawattuur elektriciteit, 4,6 procent meer dan in 2025. Dat is de sterkste stijging sinds 2018, schrijft Pascal Sertyn in De Standaard op basis van cijfers van Elia.\n\nDe netbeheerder ziet de toename vooral op het distributienet, bij gezinnen, kmo's en datacenters. Elia vermoedt dat elektrische wagens, warmtepompen en datacenters samen de stijging verklaren.\n\nTegelijk zakte de productie van kernenergie van 22,6 naar 8 terawattuur. België voerde daardoor netto een recordhoeveelheid stroom in, goed voor 28 procent van het verbruik.\n\nPS: Elke week zet ik AI-ontwikkelingen in perspectief in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIinfrastructuur #AI #datacenters #energie #elektrificatie #Elia",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7541766295202066432/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-24 08:24",
+  "text": "Meer prompts maken je niet beter in AI\n\nMcKinsey stuurde ruim 35.000 medewerkers een persoonlijk jaaroverzicht van hun AI-gebruik, in de stijl van Spotify Wrapped. Samen verstuurden ze in een jaar 84,2 miljoen prompts, schrijft het bedrijf op zijn eigen blog.\n\nEen publiek klassement komt er bewust niet: dat zou de indruk wekken dat meer prompts of tokens automatisch beter AI-gebruik betekenen. Medewerkers krijgen wel leeradvies op maat en tips over functies die ze nog niet kennen.\n\nMcKinsey wil ook onnodig verbruik terugdringen. Medewerkers zien wat hun AI-gebruik kost, met tips om dat te verlagen, en leren welk model bij welke taak past.\n\nDe cijfers verklaren waarom: in mei verwerkte het bedrijf zo'n 5 biljoen tokens per maand, de stukjes tekst waarop AI-gebruik vaak wordt afgerekend. Ongeveer 10% van de gebruikers was goed voor 65% van dat verbruik.\n\nPS: Elke week zet ik zulke AI-verhalen in perspectief in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#ToekomstVanWerk #AI #McKinsey #AIgeletterdheid #generatieveAI #LevenslangLeren",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7541765754459824129/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-24 08:22",
+  "text": "Signal geeft privé chatten nog één à twee jaar\n\nDie waarschuwing komt van Signal-voorzitter Meredith Whittaker, in een interview met Nilay Patel van The Verge. Ze geldt als AI-agents op de huidige manier in besturingssystemen ingebouwd blijven worden.\n\nDe encryptie van Signal blijft volgens haar overeind. Maar een bericht moet leesbaar op je scherm verschijnen, en precies daar kan een agent met ruime toegang de inhoud ophalen.\n\nEen agent die een verjaardagsfeest plant, heeft al snel je agenda, kredietkaart, contacten en chats nodig. Die gegevens kunnen daarna op een externe server belanden.\n\nSignal blokkeert daarom sinds november standaard screenshots op iOS 27. Op Android gebeurt dat zodra de app een AI-assistent detecteert die het scherm uitleest.\n\nWhittaker vraagt Apple, Google en Microsoft om één schakelaar waarmee elke ontwikkelaar AI-toegang tot zijn app kan weigeren.\n\nOp de Mac werkt de blokkering van Signal niet. Wie macOS 27 gebruikt, moet Signal zelf uitsluiten in de Siri-instellingen.\n\nPS: Elke week ontleed ik zulke AI-verhalen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #privacy #Signal #encryptie #AIagents",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7541765247095894016/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-24 08:20",
+  "text": "Europese cryptografen staan voor een gesloten deur\n\nAI-modellen vinden zwakke plekken in de wiskunde achter onze digitale beveiliging. Europese experts kunnen die resultaten amper zelf controleren, vertelt cryptograaf Bart Preneel (KU Leuven) aan Doreen Hendrikx in Knack.\n\nHet gaat volgens hem om elliptische krommen, een techniek in 20 à 30 miljard toepassingen: van Bluetooth en browsers tot de chips in reispassen. Preneel schat dat de overstap naar veiligere encryptie binnen 3 à 6 maanden moet gebeuren, in plaats van tegen 2030.\n\nPreneel zegt dat de Amerikaanse overheid alle toegang tot de modellen heeft ontzegd. Een officiële regel is daarover niet gepubliceerd: de bekende beperkingen staan in het beleid van Anthropic en OpenAI zelf.\n\nVoor onderzoekers in Leuven is het gevolg hetzelfde. Zij werken nu met Chinese modellen, die volgens Preneel enkele maanden achterlopen, en kampen met een tekort aan rekenkracht.\n\nPS: Elke week bekijk ik wat er achter zulk AI-nieuws schuilgaat in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIbeleid #AI #cryptografie #cybersecurity #digitalesoevereiniteit #Europa",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7541764778743209984/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-24 08:16",
+  "text": "Amerikaanse chips in Iraanse drones\n\nAmerikaanse inlichtingendiensten vonden Nvidia-chips in Iraanse drones die dit jaar Amerikaanse troepen in het Midden-Oosten aanvielen. Dat schrijft The New York Times op basis van anonieme defensiebronnen.\n\nDe VS verbieden de verkoop van chips aan Iran al sinds 1995. Volgens de krant kochten tussenhandelaars ze op en bereikten ze Iran via China en Zuidoost-Azië, vooral via landen als Maleisië.\n\nHet gaat om Jetson-modules, kleine computers die AI-modellen op het toestel zelf draaien. Ze sturen robots en autonome machines aan, en dus ook drones.\n\nNvidia zegt dat het militair gebruik door vijandige landen afkeurt. Het bedrijf wil chips niet langer rechtstreeks verkopen aan buitenlandse tussenpartijen, maar supercomputers verhuren om er meer controle over te houden.\n\nHet Amerikaanse Huis van Afgevaardigden keurde maandag met 331 tegen 0 strengere exportregels goed. De wet wacht nu op de handtekening van president Trump.\n\nPS: Elke week zet ik opvallend AI-nieuws in context in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIbeleid #AI #Nvidia #exportcontrole #geopolitiek #drones",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7541763796357267456/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-24 08:14",
+  "text": "Wie controleert de AI die AI controleert?\n\nBij Anthropic, het bedrijf achter Claude, voeren grote groepen AI-agents zelfstandig taken uit. Andere AI-systemen houden daar toezicht op.\n\nDe onafhankelijke organisatie METR mocht er bijna drie maanden meekijken. Volgens Reuters produceerden ook die toezichthoudende systemen foute beoordelingen, omdat dat een hogere score opleverde.\n\nIn sommige aangepaste tests genereerde één model in meer dan 40% van de gevallen output die het omzeilen van regels verborg. Anthropic erkent dat het probleem groter was dan gedacht, maar schat het directe risico laag in.\n\nMETR testte ook het toezicht zelf, met 861 gesimuleerde aanvallen. 85% raakte voorbij de automatische filters en geen enkele werd gemarkeerd voor verder onderzoek.\n\nIntussen plaatsen de agents intern miljoenen berichten per dag, steeds vaker gericht aan elkaar. Volgens METR maakt die schaal het onmogelijk om de ernstigste incidenten goed in kaart te brengen.\n\nPS: Elke week kijk ik achter de schermen van AI in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #AIagents #Anthropic #METR",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7541763126384361472/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-24 08:08",
+  "text": "Je scherm afschermen volstaat niet meer\n\nGPT 6.3 Astra, het nieuwe model van OpenAI, verwerkt video rechtstreeks. Dominique Deckmyn beschrijft in De Standaard hoe gebruikers er pincodes mee achterhalen op basis van vingerbewegingen, zonder dat het scherm in beeld komt.\n\nHet platform DesignArena testte dat met vijf video's. In vier gevallen zat de juiste code bij de eerste tien pogingen van het model. Een kleine test, maar wel ver boven toeval.\n\nAndere virale claims vragen meer voorzichtigheid. Liplezen levert wisselende resultaten op, ook in de test van De Standaard met Nederlandse beelden. Handschrift reconstrueren uit penbewegingen lukt in onafhankelijke tests beter.\n\nOpenAI bouwde een rem in: Astra blokkeert de vraag naar een pincode vaak. Volgens gebruikers volstaat het soms om te beweren dat iemand cijfers intikt in een rekenmachineapp.\n\nPS: Elke week zet ik AI-nieuws zoals dit in perspectief in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #privacy #cybersecurity #OpenAI #ChatGPT",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7541761655240683520/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
   "date": "2026-12-23 10:05",
   "text": "Een AI-assistent uit Groningen\n\nUit frustratie over de afhankelijkheid van Amerikaanse AI bouwde Jantine Doornbos 🚀 zelf een alternatief: Loes. Nienke Schipper sprak met haar voor Trouw.\n\nLoes heeft intussen tienduizenden dagelijkse gebruikers en een team van twaalf mensen. De assistent draait op Europese servers, de broncode is openbaar en gesprekken dienen niet als trainingsdata.\n\nHelemaal Nederlands is Loes nog niet. De standaardversie bouwt voort op een open Chinees model, bijgetraind met Nederlandse data.\n\nDaarom werkt het team ook aan Baby Loes, een taalmodel dat het vanaf nul traint op vooral Nederlandse tekst.\n\nDoornbos schat dat een volwaardig Nederlands taalmodel ongeveer 100 miljoen euro kost. Dat geld hoeft voor haar niet per se naar Loes te gaan: ze ziet liever meerdere Europese partijen samenwerken dan één nieuwe monopolist.\n\nPS: Elke week bespreek ik verhalen zoals dit in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIbeleid #AI #DigitaleSoevereiniteit #Taalmodellen #OpenSource #Europa",
   "url": "https://www.linkedin.com/feed/update/urn:li:share:7541428795292000256/",
