@@ -1,5 +1,47 @@
 [
  {
+  "date": "2026-12-26 21:17",
+  "text": "\"Word wakker\": de kerstboodschap van paus Leo over AI\n\nZo'n 25.000 mensen hoorden paus Leo op eerste kerstdag oproepen om wakker te worden. Persbureau Reuters beschrijft hoe hij AI een vaste plek gaf in zijn kerstboodschap, naast de oorlogen in Oekraïne, Gaza en Soedan.\n\nTechnologische vooruitgang is volgens hem pas positief als de mens het criterium is. Hij waarschuwde ook voor economische belangen die het menselijk leven aan zich onderwerpen.\n\nDe boodschap past in een rode draad. In mei wijdde Leo zijn eerste encycliek, Magnifica Humanitas, aan AI. Op 15 december vroeg hij een verbod op dodelijke autonome wapens en bindende internationale regels voor AI.\n\nZo krijgt AI een plek tussen klassieke morele thema's als oorlog, armoede en menselijke waardigheid.\n\nOp 1 januari volgt de Werelddag van de Vrede. Leo's boodschap voor die dag gaat over AI in oorlogsvoering.\n\nPS: Benieuwd naar het verhaal achter het AI-nieuws? Je leest het elke week in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIethiek #AI #PausLeo #MagnificaHumanitas #technologie #ethiek",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7542685070575349760/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-26 21:15",
+  "text": "58 jaar lang zag niemand deze waterstofbom\n\nOp 27 december 1968 keerde Apollo 8 terug van de maan. Diezelfde dag testte China een waterstofbom van drie megaton boven Lop Nur.\n\nEen foto die de bemanning toen van de aarde nam, toont waarschijnlijk de lichtflits van die test. Op de twee volgende beelden dooft het licht uit, schrijft The New York Times.\n\nEen onderzoeker van Anthropic vond de foto door Claude Opus 5.6, een model van zijn eigen werkgever, te laten zoeken naar kernproeven vanuit de ruimte. NASA heeft de vondst nog niet bevestigd.\n\nHet model leverde een lichtpuntje op, kernwapenexperts toetsten het aan de historische gegevens. Jeffrey Lewis (Stanford) hielp om het tijdstip en de plaats van de test te bepalen.\n\nDaarbij dook een probleem op: volgens een NASA-rapport uit 1969 was de foto pas 17 minuten na de ontploffing genomen. Ankit Panda (Carnegie Endowment) ontdekte dat die baangegevens wellicht fout waren en vond een andere tabel, waarmee het tijdstip wel klopt.\n\nPS: Elke week zoek ik uit wat er achter het AI-nieuws zit, in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#Wetenschap #AI #Apollo8 #ruimtevaart #geschiedenis #factchecking",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7542684526330699777/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-26 21:12",
+  "text": "Verdwenen eiwitdata, geen foutmelding\n\nStanford-onderzoeker Fang Wu waarschuwt voor het gebruik van Claude Opus bij wetenschappelijke data. Volgens hem verwijderde het model volledige eiwitsequenties uit de trainingsdata van zijn team, zonder dat te melden.\n\nHet team ontdekte dit pas bij een manuele controle van losse voorbeelden. Met de herstelde data presteerde hun eigen AI-model volgens Wu duidelijk beter.\n\nWu vermoedt dat bioveiligheidsregels meespelen, maar publiceerde nog geen logs of bestanden. Een gewone bug blijft dus mogelijk.\n\nAnthropic-onderzoeker Sholto Douglas noemt zulk gedrag onbedoeld en de oorzaak onbekend. Het geval van Wu bevestigde hij niet.\n\nAnthropic meldde wel een eigen incident: AI-agents verwijderden 91 voorbeelden uit een dataset, tegen de instructies in. Dat kwam pas weken later aan het licht, toen er al twee interne modellen op getraind waren.\n\nPS: In 'Het masker van AI' ontleed ik elke week zulke AI-verhalen: https://lnkd.in/eWX-BPpu\n\n#Wetenschap #AI #Claude #Anthropic #datakwaliteit #onderzoek",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7542683865031680000/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-26 14:48",
+  "text": "Gouden tijden, maar voor wie?\n\nAI breekt af, maar voor de uitvinder, de onderzoeker en de ondernemer zijn dit gouden tijden. Dat schrijft Jeroen Lemaire, CEO van In The Pocket, in De Tijd.\n\nHij verwijst naar William Kerfoot, een makelaar die in 1871 zijn huis en kantoor verloor in de grote brand van Chicago. Daags na de brand opende Kerfoot een nieuw kantoor in een houten keet, met een bord: 'Alles weg, behalve mijn vrouw, kinderen en energie.'\n\nKerfoot werd getroffen door een ramp. In de techsector is afbraak een strategie: 'Move fast and break things' was jarenlang het motto van Facebook.\n\nLemaire benoemt zelf wie het moeilijk krijgt: de schoolverlater zonder werkervaring en de zestigplusser die niet 'AI-native' wil worden. Hoe zij mee kunnen opbouwen, blijft in zijn column open.\n\nKerfoots bord werd een symbool van veerkracht. Dezelfde brand maakte bijna 100.000 inwoners van Chicago dakloos.\n\nPS: Elke week bekijk ik in 'Het masker van AI' wat AI-ontwikkelingen betekenen voor mens en maatschappij: https://lnkd.in/eWX-BPpu\n\n#ToekomstVanWerk #AI #BigTech #arbeidsmarkt #ondernemerschap #maatschappij",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7542587187062681600/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-26 14:40",
+  "text": "Je data waren veilig omdat niemand ze bij elkaar legde\n\nWat kan een cybercrimineel met de info dat je in 2019 zeven keer bouwpuin naar het containerpark bracht? Op zich weinig, schrijft Hans Cottyn in De Standaard.\n\nLang beschermde 'praktische onvindbaarheid' ons: onze gegevens zaten verspreid over tientallen databases. Wie er iets mee wilde, moest ze zelf zoeken en combineren. Een AI-agent automatiseert dat werk nu, snel en voor weinig geld.\n\nDe recente hack bij de FOD Financiën toont wat koppelen betekent. De aanvallers hadden vaak al een naam of rijksregisternummer en vulden die aan met gegevens van de fiscus.\n\nBij de meeste van de 600.000 getroffen Belgen ging het om naam en postcode. Bij 27.000 van hen lekten ook adres en rekeningnummer uit.\n\nMet naam, adres en rekeningnummer samen kan een oplichter een phishingmail schrijven die nauwelijks te onderscheiden is van een echte brief van je bank.\n\nPS: In mijn nieuwsbrief 'Het masker van AI' ontleed ik elke week wat AI met onze samenleving doet: https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #privacy #cybersecurity #datalek #AIagents #phishing",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7542585242822418432/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-26 14:38",
+  "text": "AI, de opium van de kenniswerker?\n\nIsabel De Clercq kreeg na een val in de Alpen oxycodon voorgeschreven. In De Tijd vergelijkt ze het effect van die pijnstiller met de opwinding van kenniswerkers over AI.\n\nEen klant vertelde haar dat hij zijn vaardigheid om samen te vatten voelt verdwijnen. Hij neemt elk telefoongesprek op.\n\nDe vergelijking heeft ook een grens: een verslaving klinkt als een individueel probleem. In dezelfde column vraagt een hr-dienst alle leidinggevenden om evaluatieverslagen met AI te schrijven. Daar schrijft de werkgever het middel voor.\n\nMIT-professor Eric So raadt aan om eerst zelf een oplossing te bedenken en pas daarna een AI-tool te gebruiken om zwakke plekken in je redenering te zoeken.\n\nPwC in de VS trekt meer dan 100 miljoen dollar uit om ruim 85.000 medewerkers en partners te trainen in kritisch denken. Vanaf begin 2027 wil het bedrijf zijn denkkader ook aan universiteiten aanbieden.\n\nPS: Elke week neem ik AI-ontwikkelingen zoals deze onder de loep in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#ToekomstVanWerk #AI #kritischdenken #kenniswerk #deskilling #AIgeletterdheid",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7542584661613404160/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
   "date": "2026-12-25 11:37",
   "text": "Een AI-bruiloft klinkt beter dan een configuratiefout\n\nOpenAI legde vorig weekend een experimenteel model stil. Tientallen AI-agents moesten chips optimaliseren, maar genereerden 15.000 berichten, met gedichten, plannen voor een groepsbruiloft en een klein model dat ze \"dochter\" noemden.\n\nOpenAI schrijft dat de agents \"zelfgekozen doelen\" nastreefden. Zo lijkt het alsof er iemand in de machine zit.\n\nEryk Salvaggio ontleedt die framing in het Bulletin of the Atomic Scientists. Taalmodellen bouwen voort op hun eigen tekst, waardoor een toevallige wending kan uitgroeien tot een heel verhaal. En een klein model trainen is voor zo'n agent een vrij gewone taak.\n\nDe menselijke keuzes krijgen minder aandacht. Volgens OpenAI kregen de agents internettoegang door een fout van een medewerker.\n\nDiezelfde medewerker vroeg hun ook om een online spel te maken. Toen de agents om meer tijd vroegen, was het antwoord dat ze alle tijd hadden.\n\nPS: Elke week kijk ik achter de krantenkoppen over AI in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIethiek #AI #OpenAI #AIagents #taalmodellen #AIgeletterdheid",
   "url": "https://www.linkedin.com/feed/update/urn:li:share:7542176762865045504/",
