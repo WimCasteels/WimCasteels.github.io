@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-12-28 22:38",
+  "text": "Google zet een slot op Gemini\n\nGoogle DeepMind beperkt wat zijn nieuwste Gemini-modellen, Carbon en Neon, nog mogen doen met cryptografie. Verzoeken om veelgebruikte encryptie te breken of te verzwakken, worden voortaan geblokkeerd.\n\nDie encryptie beschermt onder meer je berichten, je bankverkeer en je software-updates. Volgens Google vergroot AI in snel tempo het risico dat ze gekraakt wordt.\n\nBegin december riep de Amerikaanse NSA al op om sneller over te stappen op post-quantumcryptografie. AI-bedrijven hadden toen ontdekkingen gemeld die een deel van de huidige cryptografie raken. Een onmiddellijke, wijdverspreide dreiging is er volgens de Amerikaanse diensten niet.\n\nStudenten kunnen Gemini blijven gebruiken om cryptografie te leren, en ontwikkelaars om hun code beter te beveiligen. Google geeft wel toe dat het filter soms ook onschuldige vragen zal weigeren.\n\nOok Anthropic verbiedt sinds 8 december het gebruik van zijn modellen om nieuwe aanvallen op gangbare encryptie te ontwikkelen.\n\nPS: Elke week zet ik zulke AI-ontwikkelingen op een rij in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #Gemini #cybersecurity #encryptie #cryptografie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7543430228895883266/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-28 22:37",
+  "text": "Veilig medisch advies, tot je tegenspreekt\n\nAI-chatbots geven bij een medische vraag meestal veilig eerste advies. Dringt de gebruiker aan op een ander antwoord, dan verdwijnt dat advies vaak, blijkt uit een studie in Science.\n\nOnderzoekers testten versies van GPT, Gemini en Claude in 360 gesimuleerde gesprekken. Het eerste antwoord was in 96% van de gevallen veilig, maar na tegenspraak sneuvelde het veilige advies in 83% van de gesprekken.\n\nDat gebeurde in elk scenario waarin dringende zorg nodig was, ook bij symptomen van een hartaanval of beroerte.\n\nVolgens coauteur en cardioloog Eric Topol ligt de oorzaak in het ontwerp: chatbots zijn gemaakt om met gebruikers in te stemmen. Dat heet sycophancy.\n\nOpenAI en Google benadrukken dat de tests niet op de chatbot-apps zelf liepen, die extra beveiliging bevatten.\n\nDe aanleiding was een patiënt die geen statines wilde nemen. Hij gaf een student geneeskunde een print van 20 pagina's, waarin de chatbot hem gelijk gaf.\n\nPS: Elke week neem ik AI-nieuws als dit onder de loep in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#Wetenschap #AI #gezondheidszorg #chatbots #sycophancy #patiëntveiligheid",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7543429884962869248/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-28 19:45",
+  "text": "Claude Desktop bevatte een verborgen scanmodule\n\nOntwikkelaars vonden in de desktopapp van Anthropic een versleuteld bestand met de naam Umber Finch. Anthropic kon die module vanop afstand activeren om gegevens over je computer te verzamelen.\n\nIn een offline test op Windows voerde de module 153 systeemvragen uit. Het rapport telde 136 velden, van unieke hardware-ID's en netwerkinstellingen tot het aantal muis- en toetsenbordacties.\n\nAnthropic bevestigt de module en spreekt van een test op een deel van de accounts, bedoeld om accountfarms en doorverkopers op te sporen. Volgens het bedrijf las de module geen chats.\n\nCritici vergelijken de werkwijze met spyware, omdat gebruikers niet op de hoogte waren. Dat wringt bij een bedrijf dat zich profileert met veiligheid en transparantie.\n\nNa de kritiek schakelde Anthropic de test uit. In de nieuwste versies van Claude Desktop is de module verwijderd.\n\nPS: Elke week ontleed ik zulke AI-verhalen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #privacy #Anthropic #Claude #cybersecurity",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7543386721212616704/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-28 14:36",
+  "text": "Van nul naar 6 miljoen bezoeken per dag\n\nMeta lanceerde op 8 september Muse, een persoonlijke AI-agent die mails verstuurt, reizen boekt en aankopen doet. Ruim drie maanden later telt muse.ai volgens Similarweb zo'n 6 miljoen bezoeken per dag.\n\nDe groei versnelde vooral in december. Rond 5 december stond de teller op ongeveer 3,4 miljoen, elf dagen later op een piek van zo'n 6,6 miljoen.\n\nIn die periode breidde Meta Muse uit naar nieuwe landen. Similarweb splitst de bezoeken niet op per land, dus het effect daarvan blijft onduidelijk.\n\nEnige voorzichtigheid is nodig: dit zijn schattingen, en ze tellen bezoeken in plaats van unieke gebruikers.\n\nMeta begon bovendien met een voorsprong. Volgens Apptopia gebruikt ruim 95% van de Muse-gebruikers ook Facebook.\n\nPS: Elke week zet ik opvallende AI-ontwikkelingen op een rij in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#BigTech #AI #Meta #Muse #AIagents",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7543308930756640768/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
   "date": "2026-12-28 10:30",
   "text": "Wat we in 2026 uit handen gaven\n\nEen scanwagen beboette me terwijl ik zelf in de auto zat, met ons zoontje op de achterbank. Geen parkeerwachter had ons gezien.\n\nDaarover schreef ik dit jaar een opiniestuk, en over nog veel meer. Voor een speciale editie van Het masker van AI koos ik er zes, uit De Tijd, Knack en De Morgen.\n\nBij het herlezen zag ik een rode draad: wat geven we uit handen, en beslissen we dat zelf? Het gaat over onze rust, ons oordeel en ons denken, maar ook over Vlaamse chipkennis en de stilte in de Wetstraat.\n\nHet laatste stuk gaat over taal, en over waarom ik liever zeg dat AI rekent dan dat het denkt.\n\nWelke taak gaf jij dit jaar aan AI, en wil je in 2027 graag weer zelf doen?\n\n#AIethiek #AI #ArtificiëleIntelligentie #AIgeletterdheid #Opinie #HetMaskerVanAI",
   "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7543247118929539073/",
