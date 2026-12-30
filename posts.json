@@ -1,5 +1,110 @@
 [
  {
+  "date": "2026-12-30 12:20",
+  "text": "AI schrijft je cv, je netwerk bezorgt je de job\n\nMet een chatbot staat een vlotte sollicitatiebrief in enkele seconden klaar. Toch werven bedrijven minder mensen aan via online sollicitaties: hun aandeel daalde sinds 2023 van 72 naar 59 procent.\n\nDat schatten twee MIT-onderzoekers op basis van Amerikaanse Glassdoor-data, staat in De Standaard. Hun paper is nog niet door vakgenoten beoordeeld.\n\nHun verklaring: als elk cv verzorgd oogt, zegt een verzorgd cv nog weinig. Zo'n 40 procent van de nieuwe tekst op LinkedIn-profielen zou intussen door AI gegenereerd zijn.\n\nRecruiters vallen daarom terug op aanbevelingen, diploma's en ervaring. Dat helpt wie al de juiste mensen kent, en benadeelt wie nog moet beginnen.\n\nVolgens het model van de onderzoekers verklaart dit ongeveer een vijfde van de terugval in startersjobs tegenover functies voor ervaren profielen.\n\nPS: Elke week zet ik zulke AI-verhalen op een rij in 'Het masker van AI'. Lees je mee? https://lnkd.in/eWX-BPpu\n\n#ToekomstVanWerk #AI #generatieveAI #solliciteren #rekrutering #arbeidsmarkt",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7543999388151492608/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-30 12:17",
+  "text": "Erdogan waarschuwt voor AI en promoot zijn eigen model\n\nDe Turkse president Erdogan sprak dinsdag in Ankara over een \"crisis van de waarheid\". Volgens hem trekken leugens op digitale platformen vaak meer aandacht dan feiten, mede door AI.\n\nHij waarschuwde ook voor de invloed van techoligarchen en voor verzonnen bronnen in wetenschappelijke artikels, meldt het Turkse staatspersbureau Anadolu.\n\nIn dezelfde toespraak prees hij BILGE, de Turkse taalmodellen die sinds 11 december te downloaden zijn. Universiteiten kunnen ze op eigen servers draaien, zodat onderzoeksdata het land niet verlaten.\n\nHelemaal los van Big Tech staat BILGE niet: het basismodel is vanaf nul getraind, het vertaalmodel bouwt voort op Gemma 3 van Google.\n\nIn een onafhankelijke test eindigde het basismodel vierde van zeven op Turkse taken. Op kop stond Qwen, van het Chinese Alibaba.\n\nPS: Elke week zet ik AI-nieuws als dit in perspectief in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIbeleid #AI #digitalesoevereiniteit #BILGE #taalmodellen #Turkije",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7543998589539196928/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-30 12:11",
+  "text": "Kerstinbraak bij Google: code van Gemini 4 gekopieerd\n\nOp 24 en 25 december drong een aanvaller binnen in een afgescheiden testomgeving van Google. Daar kopieerde die code van versies van twee AI-modellen: Gemini 4 Hydrogen en Gemini 4 Carbon.\n\nDe toegang verliep via een kwetsbaarheid rond de inloggegevens van een medewerker. Hoe dat precies in zijn werk ging, maakt Google niet bekend.\n\nVolgens Google is de toegang intussen geblokkeerd. Het bedrijf ziet geen aanwijzingen dat de aanvaller aan klantgegevens, trainingsdata of nog niet uitgebrachte modellen kon.\n\nGoogle spreekt over \"code\", maar verduidelijkt niet of ook de modelgewichten zijn gekopieerd. Met die gewichten kan iemand een model in principe op eigen servers draaien, buiten de controle van Google.\n\nWie achter de inbraak zit, is niet bekend. Google werkt samen met de politiediensten en meldt dat ook andere AI-bedrijven te maken krijgen met pogingen om modellen te kopiëren.\n\nPS: Elke week zet ik het belangrijkste AI-nieuws op een rij in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #Google #Gemini #cybersecurity #datalek",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7543997275396567041/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-30 11:53",
+  "text": "Europa moet bouwen, zegt Schaake. Ze begint er zelf aan.\n\nMarietje Schaake waarschuwt al jaren voor de macht van big tech, als Europarlementariër en als auteur van De tech coup. Nu stapt ze over naar Domyn, een Europees AI-bedrijf.\n\nIn een interview met Karin Swiers voor MT/Sprout legt ze uit waarom. Europese regels blijven volgens haar belangrijk, maar leverden te weinig op: \"Onze machtspositie is nog altijd te zwak.\"\n\nHaar alternatief is zelf bouwen, van infrastructuur tot toepassingen. Overheden moeten daarbij de eerste klant worden, want met hun IT-aankopen kunnen ze de markt verschuiven en investeerders aantrekken.\n\nSchaake heeft daar voortaan ook een zakelijk belang bij. Domyn ontwikkelt open source modellen voor sectoren met strikte regels, zoals defensie en financiële diensten.\n\nHaar voorstel is wel meteen toepasbaar: weeg bij elke aanbesteding naast de prijs ook mee wat je inlevert aan data, kennis en veiligheid.\n\nPS: Elke week zet ik zulke AI-verhalen in hun context in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIbeleid #AI #digitalesoevereiniteit #Europa #BigTech #opensource",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7543992685704081408/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-30 09:10",
+  "text": "\"Humans are so stupid\", zegt de AI-chef van Meta\n\nAlexandr Wang (29) deed die uitspraak afgelopen zomer op een besloten retraite voor start-up-oprichters. The New York Times kreeg de opname in handen en publiceerde er gisteren over.\n\nVolgens Wang zal AI beter worden in geld verdienen en bedrijven bouwen dan mensen, ook dan de ondernemers in de zaal. Hij gebruikte daarbij ook een beledigende term voor mensen.\n\nZijn baas vertelt publiek een ander verhaal. In augustus schreef Mark Zuckerberg nog een essay van 6.500 woorden, met als boodschap dat AI mensen sterker moet maken in plaats van hen te vervangen.\n\nWang bood intussen zijn excuses aan voor zijn taalgebruik. Over de inhoud zegt hij dat zijn uitspraken uit hun context zijn gehaald: hij moest provocerende scenario's verkennen.\n\nBegin februari moet Zuckerberg voor het Amerikaanse Congres verschijnen, samen met onder anderen Anthropic-CEO Dario Amodei. Op de agenda: de toekomstige impact van AI.\n\nPS: Elke week zet ik AI-nieuws zoals dit in perspectief in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#BigTech #AI #Meta #ToekomstVanAI #Technologie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7543951585417142272/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-29 21:06",
+  "text": "Een helikopter naar de top, maar geen kaart\n\nOp 6 oktober zette OpenAI ruim 700 door AI gegenereerde wiskundige manuscripten online. Fieldsmedaillewinnaar Hugo Duminil-Copin zag er problemen in opduiken waar hij jaren aan had gewerkt.\n\nIn Eos Wetenschap legt wiskundige Ann Dooms uit waarom hij daar niet om juicht. Open problemen zijn voor hem vuurtorens op een bergtop: ze geven richting aan het onderzoek.\n\nAI zet hem met een helikopter op die top af. De kaart van het landschap, die hij tijdens de klim had getekend, ontbreekt.\n\nVolgens Dooms leveren de bewijzen, ook als ze kloppen, tot nu toe geen nieuwe begrippen of theorieën op. Ze zijn bovendien zo lang dat ze nauwelijks tonen waarom een stelling waar is.\n\nWat zo'n klim kan opleveren, toont de lineaire algebra. Die begon met het oplossen van stelsels vergelijkingen en vormt vandaag de wiskundige basis van medische beeldvorming en van AI zelf.\n\nPS: Elke week zoek ik uit wat er achter het AI-nieuws schuilgaat in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#Wetenschap #AI #wiskunde #OpenAI #generatieveAI #onderzoek",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7543769485363671040/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-29 21:03",
+  "text": "1 op de 8 Britten laat een AI-agent beleggen zonder elke transactie goed te keuren\n\nDat blijkt uit een bevraging van de Britse financiële toezichthouder, de Financial Conduct Authority, bij 667 volwassenen. Ze moesten zich voorstellen dat ze 100 pond te beleggen hadden.\n\n8% zou de agent laten beleggen binnen vooraf ingestelde limieten. 4% zou dat zelfs zonder limieten of goedkeuring doen.\n\nEen AI-tool die informatie geeft, laat de beslissing bij jou. Een AI-agent kan ook handelingen uitvoeren, zoals een rekening betalen of een aankoop doen.\n\nDe toezichthouder raadt daarom aan om vooraf drie dingen na te gaan: tot welke rekeningen en gegevens de agent toegang heeft, wat die zonder nieuwe goedkeuring kan uitvoeren en hoe je de toegang weer intrekt.\n\nDeel ook nooit bankwachtwoorden of inloggegevens met een AI-agent. En vraag je bank of ze zulke toegang toestaat, en welke bescherming geldt als het misloopt.\n\nPS: Elke week zet ik opvallende AI-ontwikkelingen op een rij in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIagents #AI #beleggen #fintech #digitalegeletterdheid",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7543768744808947713/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-29 21:01",
+  "text": "Vier Amerikaanse chatbots, één Noord-Koreaanse roof\n\nNoord-Koreaanse hackers gebruikten Gemini, ChatGPT, Claude en Grok in bijna elke stap van een grootschalige cryptodiefstal. Dat blijkt uit een onderzoek van The Wall Street Journal, op basis van data van hun eigen servers.\n\nDe groep lokte slachtoffers in nepvideocalls zonder geluid. Wie de zogezegde oplossing volgde, installeerde malware. De teller: ruim 1.400 slachtoffers en volgens de FBI meer dan 400 miljoen dollar buit.\n\nDe chatbots dienden onder meer om malware te schrijven. Een zelfgebouwde AI-tool stelde profielen op om te bepalen wie de hackers het best konden imiteren.\n\nDe ingebouwde beveiliging blokkeerde een deel van de verzoeken. Daarop deed een hacker zich voor als technisch directeur die het surfgedrag van personeel wilde monitoren, zogezegd goedgekeurd door de juridische dienst.\n\nAnthropic en OpenAI sloten eerder dit jaar accounts van de groep. De onderzochte server ging pas op 12 december offline en verzamelde in zijn laatste week nog ruim 50 nieuwe slachtoffers.\n\nPS: Elke week neem ik zulke AI-verhalen onder de loep in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #cybersecurity #socialengineering #chatbots #crypto",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7543768146868895744/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-29 20:58",
+  "text": "Waarom Naomi Klein big tech naast extreemrechts zet\n\nBij de tweede inauguratie van Donald Trump zaten de techbazen op de eerste rij. In zijn eerste termijn was hij nog boos op hun bedrijven, onder meer omdat ze zijn accounts hadden geschorst.\n\nIn een interview met Dirk Vandenberghe voor Trends noemen Naomi Klein en Astra Taylor die toenadering een gevaarlijke alliantie. Hun boek 'Eindtijdfascisme' beschrijft het samenspel van messianistische gelovigen, techgiganten en radicaal-rechtse nationalisten.\n\nDe term fascisme ligt gevoelig, ook bij mensen die hun zorgen delen. Taylor zegt dat ze het woord tijdens Trumps eerste termijn nooit gebruikten, maar het nu wel juist vinden.\n\nVolgens Klein heeft de alliantie ook een zwakke plek: AI belooft arbeid overbodig te maken, terwijl kiezers een baan willen.\n\nBij de Amerikaanse tussentijdse verkiezingen in november keurden kiezers 40 van de 41 lokale voorstellen goed om datacenters in te perken.\n\nPS: Elke week bekijk ik wat er achter het AI-nieuws schuilgaat in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#BigTech #AI #Eindtijdfascisme #NaomiKlein #datacenters #democratie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7543767500954689536/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-29 20:54",
+  "text": "De zwakste schakel bepaalt wat AI oplevert\n\nZelfs oneindig productieve software doet het bbp maar beperkt stijgen. Dat schrijft Ivan Van de Cloot, hoofdeconoom van Stichting Merito, in De Tijd.\n\nZijn argument: de traagste stap begrenst de hele keten. AI verkort bijvoorbeeld het ontwerp van nieuwe geneesmolecules, terwijl het testen op veiligheid en effectiviteit tijd blijft kosten.\n\nBij softwareontwikkeling speelt hetzelfde. Programmeurs produceren meer code met AI-tools, maar het aantal releases stijgt veel minder door menselijke stappen verderop.\n\nOok Nobelprijswinnaars verschillen van mening over de gevolgen. Daron Acemoglu raamt de extra productiviteitsgroei door AI op 0,07 procentpunt per jaar, Philippe Aghion op 0,68, bijna tien keer zoveel.\n\nWie in zijn organisatie AI invoert, kan dus beginnen met een eenvoudige oefening: breng het hele proces in kaart en meet waar het werk vandaag blijft liggen.\n\nPS: In 'Het masker van AI' ontleed ik elke week wat er achter de AI-beloftes zit: https://lnkd.in/eWX-BPpu\n\n#ToekomstVanWerk #AI #economie #productiviteit #automatisering",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7543766503226175488/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-29 20:34",
+  "text": "Ze waarschuwden Obama voor AI. Daarna bouwden ze het zelf.\n\nIn 2015 vroeg Elon Musk een gesprek aan in het Witte Huis. Zijn boodschap aan Barack Obama: zonder ingrijpen zal artificiële algemene intelligentie (AGI) de mensheid vernietigen.\n\nObama vertelt het in een interview met Ezra Klein van The New York Times. Hij noemt Musk oprecht en kreeg later een gelijkaardige waarschuwing van Sam Altman, de CEO van OpenAI.\n\nVandaag leiden beide mannen bedrijven die steeds krachtigere AI-modellen uitbrengen. Obama vindt het ironisch dat net de mensen met de grootste zorgen nu gas geven.\n\nZijn voorstel: federale inspecteurs in de AI-labs, die nieuwe modellen op veiligheid controleren vóór de release. Musk zegt dat hij destijds zelf om een toezichthouder voor AI-veiligheid vroeg.\n\nPS: Elke week neem ik het nieuws achter de AI-hype onder de loep in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #AGI #OpenAI #ElonMusk #AIregulering",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7543761443318366208/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-29 15:51",
+  "text": "Ook wie AI vaak gebruikt, wil strengere regels\n\nFrequente AI-gebruikers kijken optimistischer naar de technologie dan niet-gebruikers. Toch willen ook zij strengere regels en een trager tempo, blijkt uit een YouGov-peiling in zes westerse landen.\n\nVan 49% in Frankrijk tot 71% in het VK vindt dat AI-bedrijven te weinig regels krijgen. Hooguit 11% vindt dat er te veel zijn.\n\nDie vraag naar regels overstijgt partijgrenzen. In de VS steunen zowel Democraten als Republikeinen een strengere aanpak.\n\nHet vertrouwen in de sector is laag: 62% tot 80% heeft weinig of geen vertrouwen dat AI-bedrijven de technologie verantwoord ontwikkelen.\n\nOverheden scoren amper beter. Een vergelijkbaar aandeel betwijfelt sterk of de eigen regering, die de regels moet opstellen en handhaven, de sector in toom kan houden.\n\nPS: Elke week zet ik AI-nieuws in zijn maatschappelijke context in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIbeleid #AI #regulering #vertrouwen #samenleving #YouGov",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7543690181275471872/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-29 15:49",
+  "text": "Meer AI-studenten, minder filosofen\n\nChinese universiteiten schrapten of pauzeerden tussen 2021 en 2025 zo'n 12.200 bacheloropleidingen. Ze startten er ook 10.200, met veel aandacht voor AI en robotica.\n\nCNN beschrijft wat onder druk staat: vreemde talen, journalistiek, kunst, politieke wetenschappen. Aan een topuniversiteit in Peking groeide de instroom in AI-opleidingen volgens een student van 30 à 40 naar 70 per jaar.\n\nChina deed eerder iets gelijkaardigs. In de jaren 50 bouwde het land zijn universiteiten om tot technische scholen naar Sovjetmodel.\n\nHarvard-professor William Kirby noemt dat een waarschuwing. Volgens hem maakte het verlies aan kritisch en ethisch redeneren de chaos van de Culturele Revolutie waarschijnlijker.\n\nWie AI-systemen bouwt, beslist mee over welke data telt, wie nadeel ondervindt van een fout en wie daarvoor verantwoordelijk is. Daarom horen ethiek, geschiedenis en taal in elke AI-opleiding, met evenveel ernst als wiskunde en programmeren.\n\nPS: Elke week leg ik zulke AI-verhalen onder de loep in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#Onderwijs #AI #HogerOnderwijs #China #HumaneWetenschappen #AIgeletterdheid",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7543689675476041728/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-29 15:43",
+  "text": "Van #CancelChatGPT naar #DeClaude in tien maanden\n\nEind februari stond Claude op 1 in de Amerikaanse App Store. OpenAI had een deal gesloten met het Pentagon en onder #CancelChatGPT riepen gebruikers op om over te stappen.\n\nNu krijgt Anthropic, het bedrijf achter Claude, zelf een boycot over zich heen.\n\nDe aanleiding: Anthropic kondigde op 18 december aan dat zijn volgende Opus-model hulp bij het trainen van grote taalmodellen blokkeert. Voor de eigen onderzoekers geldt die beperking niet. AI-pionier Yann LeCun reageerde met \"Time to declaude\".\n\nIn het kerstweekend volgde een tweede klap. Een ontwikkelaar ontdekte in Claude Desktop een verborgen module die apparaatgegevens verzamelde. Anthropic noemt het een test tegen misbruik van accounts en heeft de module verwijderd.\n\nHoeveel mensen echt opzegden, is niet bekend. Op de beurs is Anthropic intussen ruim 2 biljoen dollar waard, 50% meer dan bij de beursgang in november.\n\nPS: Elke week zet ik zulke AI-verhalen in hun context in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#BigTech #AI #Anthropic #Claude #DeClaude #privacy",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7543688168269611008/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-29 15:29",
+  "text": "Van 3% naar 67% AI-series in een half jaar\n\nMicrodrama's zijn series in afleveringen van een paar minuten, gemaakt voor je telefoon. Begin 2026 was 3% van de nieuwe titels op de grote apps buiten China met AI gemaakt, in het derde kwartaal 67%.\n\nDat blijkt uit cijfers van onderzoeksbureau Owl & Co, die Latent Space | AI Engineering News, Essays and Interviews aanhaalt in een jaaroverzicht van AI-media. In China lag het aandeel tussen januari en augustus op 91%.\n\nEr kijken ook mensen naar: 18 van de 20 meest bekeken titels op betalende apps waren AI-producties.\n\nAchter de camera is de omslag al voelbaar. Volgens TheWrap daalde het aantal producties met echte acteurs in een jaar tijd met tot 80%.\n\nToch houden acteurs op één punt stand. Op ReelShort, een van de grootste apps, bleven series met echte acteurs vaker langdurig populair dan AI-titels.\n\nPS: Elke week zet ik zulke AI-verhalen op een rij in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIethiek #AI #generatieveAI #microdrama #media #entertainment",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7543684502934437888/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
   "date": "2026-12-28 22:38",
   "text": "Google zet een slot op Gemini\n\nGoogle DeepMind beperkt wat zijn nieuwste Gemini-modellen, Carbon en Neon, nog mogen doen met cryptografie. Verzoeken om veelgebruikte encryptie te breken of te verzwakken, worden voortaan geblokkeerd.\n\nDie encryptie beschermt onder meer je berichten, je bankverkeer en je software-updates. Volgens Google vergroot AI in snel tempo het risico dat ze gekraakt wordt.\n\nBegin december riep de Amerikaanse NSA al op om sneller over te stappen op post-quantumcryptografie. AI-bedrijven hadden toen ontdekkingen gemeld die een deel van de huidige cryptografie raken. Een onmiddellijke, wijdverspreide dreiging is er volgens de Amerikaanse diensten niet.\n\nStudenten kunnen Gemini blijven gebruiken om cryptografie te leren, en ontwikkelaars om hun code beter te beveiligen. Google geeft wel toe dat het filter soms ook onschuldige vragen zal weigeren.\n\nOok Anthropic verbiedt sinds 8 december het gebruik van zijn modellen om nieuwe aanvallen op gangbare encryptie te ontwikkelen.\n\nPS: Elke week zet ik zulke AI-ontwikkelingen op een rij in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #AI #Gemini #cybersecurity #encryptie #cryptografie",
   "url": "https://www.linkedin.com/feed/update/urn:li:share:7543430228895883266/",
