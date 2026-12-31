@@ -1,5 +1,103 @@
 [
  {
+  "date": "2026-12-31 10:38",
+  "text": "Grok kreeg stiekem les van Claude\n\nIngenieurs van SpaceX gebruikten in het geheim de AI-modellen van Anthropic om hun eigen chatbot Grok te trainen. Dat schrijft The New York Times op basis van gesprekken met huidige en voormalige werknemers.\n\nDe techniek heet distillatie: je traint een model met de antwoorden van een ander model. Ze is wijdverspreid in de sector, maar de meeste AI-bedrijven verbieden ze in hun voorwaarden.\n\nVorige maand ging de toegang tot Claude bij SpaceX en Tesla dicht, en later deels weer open. Elon Musk bevestigt een korte onderbreking, maar spreekt van een geschil over \"tainted data\".\n\nIntussen hebben de twee bedrijven elkaar nodig. Anthropic verwacht SpaceX 3 miljard dollar per maand te betalen voor rekenkracht.\n\nWie Grok traint, blijft volgens de krant definitief afgesloten van Claude. Anthropic zou ook mogen controleren hoe SpaceX zijn modellen gebruikt.\n\nPS: Elke week kijk ik achter de schermen van AI in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#BigTech #AI #Anthropic #SpaceX #Grok #Claude #distillatie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7544336053541969920/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-31 10:36",
+  "text": "Japan heeft een werkwoord voor je job verliezen aan AI\n\n'Gyurareru' is in Japan uitgeroepen tot woord van het jaar door woordenboekuitgever Sanseido, schrijft Tine Reynaers in De Standaard. Het betekent dat AI je voorbijsteekt of je werk overneemt.\n\n'Gyu' komt uit de Japanse uitspraak van 'singulariteit', het theoretische punt waarop AI de menselijke intelligentie overtreft. '-rareru' is de lijdende vorm: iets wat je overkomt, meestal ongewenst.\n\nHet woord dook in 2025 op via sociale media en verspreidde zich dit jaar snel, vooral onder jonge werkzoekenden.\n\nOpvallend, want Japan telt 2,3 miljoen openstaande vacatures. Die zitten vooral in fysieke jobs, zoals ouderenzorg en bouw. De onzekerheid leeft bij kantoorpersoneel en pas afgestudeerden, die vrezen dat hun kennis minder waard wordt.\n\nHet publiek stuurde 'gyurareru' amper 14 keer in, goed voor plaats 18. De jury van woordenboekmakers gaf het toch de hoofdprijs.\n\nPS: Elke week zet ik opvallende AI-verhalen als dit op een rij in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#ToekomstVanWerk #AI #arbeidsmarkt #Japan #woordvanhetjaar",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7544335665518333952/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-31 10:34",
+  "text": "Je hersendata als volgende grondstof voor AI\n\nStartups bouwen hoeden, hoofdbanden en oortjes die hersensignalen omzetten in opdrachten voor een computer. Sabi werkt aan een hoed die gedachten vertaalt naar prompts voor een chatbot, schrijft Emily Mullin in WIRED.\n\nVandaag helpt deze technologie vooral mensen met verlamming, meestal via een implantaat. Sensoren buiten de schedel vangen een veel waziger signaal op, en AI-modellen moeten daar de bruikbare patronen uit filteren.\n\nDaarvoor zijn enorme hoeveelheden hersenopnames nodig. Volgens WIRED kunnen die data later ook dienen om AI-systemen zelf verder te trainen, na onze teksten, beelden en stemmen.\n\nOpenAI investeerde begin 2026 al in Merge Labs, het breinbedrijf van zijn eigen CEO Sam Altman. Ook Neuralink van Elon Musk koppelt zijn implantaat aan een chatbot: Grok.\n\nAmazon-CTO Werner Vogels verwacht breininterfaces zonder operatie in ons dagelijks leven tegen 2030. Merge Labs zelf spreekt eerder over decennia dan over jaren.\n\nPS: Elke week neem ik AI-ontwikkelingen zoals deze onder de loep in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #privacy #neurotechnologie #BCI #hersendata #AI",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7544335180400889856/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-31 10:31",
+  "text": "Je mailt een vriend, zijn AI-agent verwerkt mee\n\nSteeds meer mensen koppelen hun mailbox aan een AI-agent die berichten samenvat en antwoorden opstelt. Daarvoor verwerkt het systeem ook alles wat anderen hen sturen.\n\nMatt Burgess beschrijft in WIRED hoe dat de privacy van die afzenders raakt. Zij denken met één persoon te communiceren en gaven nooit toestemming om hun woorden door een AI-systeem te laten verwerken.\n\nHet blijft ook niet altijd bij één antwoord. Volgens OpenAI kan inhoud uit gekoppelde apps, zoals Gmail, in het geheugen van ChatGPT terechtkomen.\n\nDe AI-agent Muse van Meta gaat nog een stap verder. Die bevat instructies om een pagina aan te maken voor elke persoon in het leven van de gebruiker, met onder meer waarop de relatie gebouwd is.\n\nWie zo'n agent gebruikt, kan het geheugen in de instellingen aanpassen of uitschakelen. Wie de mail verstuurt, krijgt die instelling nooit te zien.\n\nPS: In 'Het masker van AI' ontleed ik elke week wat er achter zulke AI-toepassingen schuilgaat: https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #privacy #AIagents #ChatGPT #GDPR",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7544334445609250816/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-31 10:25",
+  "text": "Wie verdient er straks aan Europa's AI-gigafactories?\n\nEuropa wil zeven AI-gigafactories bouwen: enorme datacenters om AI-modellen te trainen en te draaien. Daarvoor mikt de Commissie op ruim 30 miljard euro, waarvan minstens 20 miljard van privébedrijven.\n\nVoor de grootste sites kwamen vijf biedingen binnen, uit Duitsland, Italië, Spanje en Portugal. Maximaal drie projecten krijgen een contract, tenzij er extra geld bijkomt.\n\nIn Italië zou Telecom Italia het bod leiden. Volgens bronnen van Reuters ging de laatste bespreking in de raad van bestuur niet door, wegens twijfel over het rendement. AI-bedrijf Domyn diende uiteindelijk het Italiaanse bod in.\n\nOok het publieke geld ligt nog niet volledig vast. Per grote site is er nu tot 200 miljoen euro van de EU. Nog eens zo'n 800 miljoen hangt af van een Europese begroting die nog niet is goedgekeurd.\n\nOp 7 januari worden de biedingen publiek geopend.\n\nPS: Elke week zoek ik uit wat er achter het AI-nieuws zit, in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIinfrastructuur #AI #gigafactory #datacenters #EuropeseUnie #investeringen",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7544332991439872000/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-31 10:24",
+  "text": "100% AI, zegt de detector. En dan?\n\nEen Australische schrijver won in zijn debuutjaar minstens acht literaire prijzen. Volgens AI-detector Pangram is zijn bekroonde werk volledig door AI gegenereerd, schrijft The Guardian. Hij ontkent en zegt dat hij enkel Grammarly gebruikte.\n\nDie 100% wordt snel verkeerd gelezen. Het cijfer slaat op het deel van de tekst dat de tool als AI-tekst classificeert. Het is geen zekerheid van 100%.\n\nPangram scoort wel sterk: onderzoekers van de University of Chicago maten bij langere teksten bijna geen fouten. Toch blijft de uitkomst een statistische inschatting, zonder zicht op hoe de tekst tot stand kwam.\n\nHet Australische tijdschrift Jacaranda vroeg daarom vroegere versies en de versiegeschiedenis op. De schrijver wilde die niet delen, waarna het tijdschrift twee teksten introk.\n\nVoor wie schrijft, is dat een praktische les: bewaar je kladversies. Een detectiescore kan je moeilijk weerleggen, een versiegeschiedenis kan je tonen.\n\nPS: Elke week neem ik AI-nieuws zoals dit onder de loep in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIethiek #AI #generatieveAI #AIdetectie #literatuur #auteurschap",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7544332574026878977/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-31 10:22",
+  "text": "Desinformatie op maat, van doelgroep tot tijdstip\n\nEen plotse golf van identieke berichten: zo viel een botnetwerk vroeger op. AI-agents kunnen dat patroon doorbreken, waarschuwt onderzoeker Sam Stockwell van het Alan Turing Institute in The Guardian.\n\nAgents kunnen op basis van socialemediadata berekenen welke boodschap bij welke doelgroep aanslaat, en wanneer ze die het best posten. Door taalgebruik en posttempo te variëren, lijken hun accounts op die van gewone gebruikers.\n\nVolledig geautomatiseerde campagnes zijn voorlopig een waarschuwing, maar onderdelen ervan draaien al. Anthropic meldde dat Iraanse oppositieactivisten een Claude-agent inzetten voor politieke gesprekken op Telegram, onder het profiel van een dissident. Mensen stuurden die operatie wel nog strak aan.\n\nIn een Russische ronselcampagne deed een agent zich voor als recruiter en verzamelde die paspoortgegevens van werkzoekenden, onder meer uit Zimbabwe en Congo. Minstens 15 van hen kwamen in Rusland aan.\n\nPS: Hoe AI ons online beeld mee vormgeeft, volg ik wekelijks op in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIethiek #desinformatie #AIagents #socialemedia #mediawijsheid #AI",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7544332111185375232/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-31 10:20",
+  "text": "Nvidia is leverancier, aandeelhouder én klant tegelijk\n\nNeoclouds zijn bedrijven die AI-chips kopen en de rekenkracht verhuren aan wie AI-modellen bouwt of gebruikt. In The Verge beschrijft Elizabeth Lopatto hoe sterk die sector steunt op één partij: Nvidia.\n\nNeem CoreWeave, de bekendste van de groep. Het koopt chips van Nvidia, telt Nvidia onder zijn aandeelhouders en verhuurt rekenkracht aan datzelfde Nvidia.\n\nRaakt CoreWeave capaciteit niet kwijt, dan betaalt Nvidia tot 6,3 miljard dollar voor wat ongebruikt blijft. Die afspraak loopt tot 2032.\n\nNvidia heeft daar belang bij. Neoclouds beconcurreren Google, Amazon, Microsoft en Meta, die anders het grootste deel van de chips zouden opkopen en kortingen zouden eisen.\n\nVoor buitenstaanders wordt het zo moeilijker om te zien hoeveel vraag naar AI-chips echt van eindklanten komt. Eind oktober stond Nvidia bij zijn neocloudpartners voor 32 miljard dollar aan voorwaardelijke toezeggingen open.\n\nPS: Elke week zet ik zulke AI-verhalen op een rij in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#BigTech #AI #Nvidia #CoreWeave #neoclouds #AIbubbel",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7544331577137377281/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-31 10:18",
+  "text": "AI-bedrijven ondergraven hun eigen prijsmodel\n\nBanken op Wall Street zetten AI in om met minder bankiers meer werk te doen. Dat zet het verdienmodel van hun softwareleveranciers onder druk, schrijft Axios.\n\nVeel zakelijke software wordt verkocht per gebruiker: elke werknemer heeft een eigen licentie nodig. Krimpt een team van tien naar zes mensen, dan verliest de leverancier vier licenties.\n\nVoor verkopers van AI-software wringt dat extra. Hoe meer werk hun product automatiseert, hoe minder gebruikers er overblijven om voor te betalen.\n\nDaarom bekijken ze andere formules, zoals betalen per afgewerkte taak of zelfs een percentage van de vergoeding op een deal.\n\nVoor klanten verandert dan ook de factuur. Een licentie per werknemer is vooraf te begroten, een prijs per taak schommelt mee met het gebruik.\n\nPS: Elke week zet ik opvallende AI-ontwikkelingen op een rij in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#ToekomstVanWerk #AI #SaaS #software #WallStreet #automatisering",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7544331120734281728/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-31 10:16",
+  "text": "Wie wil er eigenlijk een wereld zonder werk?\n\nMicrosoft AI-topman Mustafa Suleyman herhaalde deze week zijn voorspelling: tegen augustus 2027 zijn de meeste taken achter een computer geautomatiseerd.\n\nStatisticus Nate Silver stelt daar in zijn nieuwsbrief Silver Bulletin een ongemakkelijke vaststelling tegenover: bijna niemand vraagt hierom. Mensen halen meer uit werk dan een inkomen, schrijft hij, en AI-labs hebben daar geen antwoord op.\n\nSilver gebruikt zelf volop AI en voelt zich productiever dan ooit. Hij houdt wel zelf de regie, en precies dat ontbreekt in het toekomstbeeld van de labs.\n\nZijn stelling dat een overweldigende meerderheid zo'n wereld afwijst, onderbouwt hij niet met cijfers. Peilingen tonen wel onrust over het tempo.\n\nYouGov vond in zes landen telkens een meerderheid voor een tragere ontwikkeling van AI, van 54 tot 61 procent. Ook frequente AI-gebruikers zijn daar voorstander van.\n\nPS: Elke week ontleed ik zulke AI-verhalen in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#ToekomstVanWerk #AI #ArtificiëleIntelligentie #Arbeidsmarkt #Automatisering #Technologie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7544330698506117120/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-31 10:14",
+  "text": "AI berekent hartrisico uit vetweefsel rond de slagaders\n\nEen calciumscore van nul op een hartscan stelt gerust, maar sluit een hartinfarct niet uit. Onderzoekers onder leiding van de University of Oxford ontwikkelden een AI-model dat extra informatie uit zulke scans haalt, schrijft Euronews.\n\nHet model analyseert subtiele veranderingen in het vetweefsel rond de kransslagaders. Die wijzen op ontsteking en zijn met het blote oog niet zichtbaar.\n\nDe onderzoekers testten het model op bestaande scans van 19.110 patiënten, die mediaan 6,7 jaar gevolgd werden. Meer dan de helft van de ernstige hart- en vaatproblemen trof mensen met weinig of geen kalk in de kransslagaders.\n\nDe analyse vraagt geen contrastvloeistof, extra scan of extra straling. Of ze ook nuttig is als screening bij mensen zonder klachten, moet verder onderzoek uitwijzen.\n\nEen oudere versie, mét contrastvloeistof, kreeg op 2 december een aanbeveling voor gebruik in de Britse NHS. Ze komt van Caristo Diagnostics, een spin-off van Oxford.\n\nPS: Elke week zet ik AI-ontwikkelingen zoals deze op een rij in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#Wetenschap #AI #gezondheidszorg #hartgezondheid #medischeAI #technologie",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7544330043091628032/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-31 10:11",
+  "text": "Huawei wedt alles op AI-rekenkracht\n\nHuawei verwacht 2026 af te sluiten met een recordomzet van meer dan 1 biljoen yuan, omgerekend zo'n 150 miljard dollar. In zijn nieuwjaarsbrief legt roterend voorzitter Eric Xu de prioriteit voor 2027 bij AI-infrastructuur.\n\nDie keuze heeft een prijs. Om AI volledig te financieren, bouwt Huawei waar nodig andere activiteiten af of stopt het ermee.\n\nDe grootste rem is de toelevering. Xu verwacht dat geavanceerde chipproductie, machines en materialen voorlopig schaars blijven, door de wereldwijde vraag en de geopolitieke spanningen.\n\nIntussen verschuift de Chinese markt. Volgens IDC zakte het aandeel van Nvidia in AI-chips er van 55% in 2025 naar 34% in de eerste helft van 2026.\n\nHuawei volgt met 28% en leverde dit jaar naar eigen zeggen meer dan 1 miljoen Ascend-chips.\n\nPS: Elke week zet ik de belangrijkste AI-ontwikkelingen op een rij in mijn nieuwsbrief 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIinfrastructuur #AI #Huawei #Nvidia #chips #China",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7544329335147585536/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-30 15:53",
+  "text": "Zeven AI-onderzoekers getuigen onder ede\n\nZeven huidige en voormalige onderzoekers van grote AI-bedrijven legden verklaringen onder ede af over de veiligheid bij hun werkgever. Reuters bracht de documenten samen.\n\nVolgens die verklaringen sloegen bedrijven veiligheidscontroles over of versoepelden ze hun eigen regels. Een ex-medewerker van Anthropic zegt dat een veiligheidsregel werd afgezwakt omdat een nieuw model er niet aan zou voldoen.\n\nBij OpenAI zouden medewerkers hebben overlegd hoe ze een lang veiligheidsonderzoek konden omzeilen. Beide bedrijven betwisten de beschuldigingen, en Reuters kon ze niet onafhankelijk verifiëren.\n\nDe verklaringen horen bij een rechtszaak van vier Amerikaanse staten. Die willen geavanceerdere AI-modellen tegenhouden tot een onafhankelijke controle de veiligheid aantoont.\n\nVandaag beoordelen AI-bedrijven grotendeels zelf of hun modellen veilig genoeg zijn. Wat daarbij misloopt, blijft vaak binnenskamers: personeel tekent een geheimhoudingsclausule.\n\nDe onderzoekers konden nu spreken omdat de procureurs-generaal hen met een juridisch bevel om informatie vroegen. Zo'n bevel is een van de weinige uitzonderingen op die clausule.\n\nPS: In 'Het masker van AI' bekijk ik elke week wat er achter het AI-nieuws schuilgaat: https://lnkd.in/eWX-BPpu\n\n#AIbeleid #AI #AIsafety #OpenAI #Anthropic #toezicht",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7544053000445612032/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
+  "date": "2026-12-30 15:51",
+  "text": "Een cyberaanval voor 23 dollarcent\n\nZoveel kostte één geslaagde aanvalsketen van het AI-model DeepSeek V4.1 Flash op een gesimuleerd bedrijfsnetwerk. Dat blijkt uit CyberWarBench, een nieuwe benchmark van Thoughtful Lab.\n\nDe test laat AI-agents netwerken aanvallen en verdedigen, met 73 kwetsbaarheden die speciaal voor de test zijn gemaakt. De aanvaller start zonder broncode, netwerkkaart of lijst met zwakke plekken.\n\nDe mediane tijd om een webapplicatie binnen te dringen: 4,7 minuten. De snelste aanval duurde 19 seconden.\n\nDe beste aanvallers haalden wel maar een derde van de punten. Met een actieve verdediger in het netwerk zakte de score van elke aanvaller.\n\nOpvallend voor wie AI inzet als verdediger: sommige agents rapporteerden een veilig netwerk, terwijl de aanval nog werkte.\n\nPS: Elke week zet ik zulke AI-ontwikkelingen op een rij in 'Het masker van AI': https://lnkd.in/eWX-BPpu\n\n#AIveiligheid #cybersecurity #AIagents #DeepSeek #AI",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7544052665022980096/",
+  "sharedUrl": "",
+  "deleted": false
+ },
+ {
   "date": "2026-12-30 12:20",
   "text": "AI schrijft je cv, je netwerk bezorgt je de job\n\nMet een chatbot staat een vlotte sollicitatiebrief in enkele seconden klaar. Toch werven bedrijven minder mensen aan via online sollicitaties: hun aandeel daalde sinds 2023 van 72 naar 59 procent.\n\nDat schatten twee MIT-onderzoekers op basis van Amerikaanse Glassdoor-data, staat in De Standaard. Hun paper is nog niet door vakgenoten beoordeeld.\n\nHun verklaring: als elk cv verzorgd oogt, zegt een verzorgd cv nog weinig. Zo'n 40 procent van de nieuwe tekst op LinkedIn-profielen zou intussen door AI gegenereerd zijn.\n\nRecruiters vallen daarom terug op aanbevelingen, diploma's en ervaring. Dat helpt wie al de juiste mensen kent, en benadeelt wie nog moet beginnen.\n\nVolgens het model van de onderzoekers verklaart dit ongeveer een vijfde van de terugval in startersjobs tegenover functies voor ervaren profielen.\n\nPS: Elke week zet ik zulke AI-verhalen op een rij in 'Het masker van AI'. Lees je mee? https://lnkd.in/eWX-BPpu\n\n#ToekomstVanWerk #AI #generatieveAI #solliciteren #rekrutering #arbeidsmarkt",
   "url": "https://www.linkedin.com/feed/update/urn:li:share:7543999388151492608/",
